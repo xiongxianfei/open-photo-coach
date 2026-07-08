@@ -7,7 +7,7 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M2
-current_stage: implement
+current_stage: code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -32,4 +32,17 @@ implementation:
       status: clean-with-notes
       findings: none
   M2:
-    status: planned
+    status: review-requested
+    validation:
+      - command: python scripts/validate_lessons.py
+        result: failed-before-implementation
+        evidence: Missing curriculum, techniques, device profiles, and lesson directory detected before M2 content model implementation.
+      - command: python -m py_compile scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson validator syntax check completed successfully.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: M2 content model and curriculum checks satisfied.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: M1 repository-health checks remained satisfied after M2.

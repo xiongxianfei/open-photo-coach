@@ -1,0 +1,32 @@
+{
+  "id": "004-leading-lines",
+  "title": "Leading Lines",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "leading-lines",
+  "learning_goal": "Recognize lines that can guide attention toward the subject.",
+  "phone_action": "Move until paths, railings, shadows, shelves, or edges point toward the subject.",
+  "practice_drill": "Find one ordinary scene with visible lines and shoot from two positions.",
+  "self_check_rubric": [
+    "The strongest line points toward the subject.",
+    "The subject remains the destination of attention.",
+    "The line does not lead out of the frame."
+  ],
+  "common_mistakes": [
+    "Including lines that compete with the subject.",
+    "Standing too high or too far away.",
+    "Letting the line exit the frame before it reaches the subject."
+  ],
+  "review_status": "draft",
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Change height and position before changing lens."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

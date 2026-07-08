@@ -1,0 +1,32 @@
+{
+  "id": "005-foreground-depth",
+  "title": "Foreground Depth",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "foreground-depth",
+  "learning_goal": "Recognize how foreground layers make a flat phone photo feel deeper.",
+  "phone_action": "Place a harmless foreground element near the edge while keeping the subject clear.",
+  "practice_drill": "Shoot a scene once with no foreground and once with a foreground layer.",
+  "self_check_rubric": [
+    "The foreground adds depth rather than clutter.",
+    "The subject remains readable.",
+    "Layering improves the sense of place."
+  ],
+  "common_mistakes": [
+    "Blocking the subject with foreground.",
+    "Adding foreground that has no relationship to the scene.",
+    "Forgetting to tap focus on the subject."
+  ],
+  "review_status": "draft",
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Move closer to the foreground while tapping focus on the main subject."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "010-background-cleanup-lens-choice",
+  "title": "Background Cleanup and Lens Choice",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "background-cleanup-lens-choice",
+  "learning_goal": "Recognize distractions behind the subject and choose a phone-feasible correction.",
+  "phone_action": "Move your position, change subject distance, or choose a phone lens to simplify the background.",
+  "practice_drill": "Shoot one cluttered frame, one moved-position frame, and one lens-choice frame.",
+  "self_check_rubric": [
+    "The subject is easier to separate from the background.",
+    "Distracting objects are removed or reduced.",
+    "Lens choice does not distort the subject unintentionally."
+  ],
+  "common_mistakes": [
+    "Zooming before trying a different position.",
+    "Leaving bright clutter behind the subject.",
+    "Using ultra-wide close to faces or bodies without noticing distortion."
+  ],
+  "review_status": "draft",
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Try moving left, right, closer, or farther before switching lenses."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

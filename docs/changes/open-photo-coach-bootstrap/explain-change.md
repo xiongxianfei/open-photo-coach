@@ -31,3 +31,25 @@ After the repository-health files were added, `python -m py_compile scripts/vali
 - `CODE_OF_CONDUCT.md` and `SECURITY.md` remove template placeholders and reflect privacy and generated-media expectations.
 - `.github/ISSUE_TEMPLATE/` contains lesson request, generated image quality, and bug report templates.
 - `scripts/validate_repo_health.py` validates required M1 files, license markers, README/contributor scope, forbidden first-release surfaces, and obvious committed API-key patterns.
+
+## M2 Rationale
+
+M2 adds the first content model surfaces without adding generated assets, real photos, app code, uploads, or site rendering.
+The milestone covers R5, R6, R12, and R13:
+
+- `content/curriculum.yaml` records the accepted ten-lesson V1 scope across composition plus essential phone light, focus, and exposure foundations.
+- `content/techniques.yaml` separates reusable visual concepts from device execution.
+- `content/device-profiles.yaml` records phone controls as the primary surface and a future dedicated-camera profile as an extension point.
+- `content/lessons/*` contains lesson shells with required metadata, practice, rubric, common mistakes, device notes, and translation-ready metadata.
+- `scripts/validate_lessons.py` validates the M2 schema, duplicate lesson IDs, V1 scope, device profile references, and translation-ready-but-not-operational boundary.
+
+The `.yaml` files are JSON-compatible YAML so the validator can run without adding a Python YAML dependency in the bootstrap slice.
+
+## M2 Validation
+
+`python scripts/validate_lessons.py` was added before the M2 content files and failed against the missing content model.
+After the content model was added, these checks passed:
+
+- `python -m py_compile scripts/validate_lessons.py`
+- `python scripts/validate_lessons.py`
+- `python scripts/validate_repo_health.py`

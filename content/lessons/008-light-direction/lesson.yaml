@@ -1,0 +1,32 @@
+{
+  "id": "008-light-direction",
+  "title": "Light Direction: Front, Side, Backlight",
+  "level": "beginner",
+  "category": "light",
+  "technique": "light-direction",
+  "learning_goal": "Recognize how front, side, and backlight change subject clarity and mood.",
+  "phone_action": "Walk around the subject and compare how light direction changes the face, texture, or silhouette.",
+  "practice_drill": "Shoot the same subject from front light, side light, and backlight positions.",
+  "self_check_rubric": [
+    "The light direction is identifiable.",
+    "Subject detail or silhouette matches the intention.",
+    "Exposure is adjusted for the chosen light."
+  ],
+  "common_mistakes": [
+    "Shooting into backlight without lowering or raising exposure intentionally.",
+    "Ignoring harsh shadows across important details.",
+    "Assuming brighter light is always better."
+  ],
+  "review_status": "draft",
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Tap the subject and adjust exposure after changing light direction."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

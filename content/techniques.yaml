@@ -1,0 +1,54 @@
+{
+  "techniques": [
+    {
+      "id": "clean-lens-focus-exposure",
+      "category": "phone-foundations",
+      "concept": "Start with a clear lens, intentional focus, and adjusted exposure before composition decisions."
+    },
+    {
+      "id": "rule-of-thirds",
+      "category": "composition",
+      "concept": "Place the subject near a grid intersection when off-center balance helps the frame."
+    },
+    {
+      "id": "center-composition-symmetry",
+      "category": "composition",
+      "concept": "Use centered placement when symmetry, directness, or graphic balance supports the subject."
+    },
+    {
+      "id": "leading-lines",
+      "category": "composition",
+      "concept": "Use visible lines to guide attention toward the subject."
+    },
+    {
+      "id": "foreground-depth",
+      "category": "composition",
+      "concept": "Use foreground, middle ground, and background layers to create depth."
+    },
+    {
+      "id": "framing-within-a-frame",
+      "category": "composition",
+      "concept": "Use surrounding shapes to contain or emphasize the subject."
+    },
+    {
+      "id": "negative-space",
+      "category": "composition",
+      "concept": "Leave simple space around the subject to clarify emphasis and mood."
+    },
+    {
+      "id": "light-direction",
+      "category": "light",
+      "concept": "Notice whether light comes from the front, side, or back before choosing the angle."
+    },
+    {
+      "id": "golden-hour-harsh-light",
+      "category": "light",
+      "concept": "Compare soft low-angle light with hard overhead light and choose the tradeoff intentionally."
+    },
+    {
+      "id": "background-cleanup-lens-choice",
+      "category": "composition",
+      "concept": "Move, reframe, or choose a phone lens to reduce distractions behind the subject."
+    }
+  ]
+}

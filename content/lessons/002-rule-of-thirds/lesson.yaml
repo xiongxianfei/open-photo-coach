@@ -1,0 +1,32 @@
+{
+  "id": "002-rule-of-thirds",
+  "title": "Rule of Thirds",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "rule-of-thirds",
+  "learning_goal": "Recognize when off-center subject placement creates a clearer, more balanced frame.",
+  "phone_action": "Turn on the grid and place the main subject near an intersection when the surrounding space supports the story.",
+  "practice_drill": "Shoot one centered frame and one rule-of-thirds frame of the same subject.",
+  "self_check_rubric": [
+    "The subject is easy to identify.",
+    "The empty side of the frame adds useful context.",
+    "The off-center placement feels intentional."
+  ],
+  "common_mistakes": [
+    "Moving the subject off-center without a reason.",
+    "Letting background clutter occupy the extra space.",
+    "Treating the grid as a rule that always wins."
+  ],
+  "review_status": "draft",
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Enable grid lines and reframe before zooming or cropping."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

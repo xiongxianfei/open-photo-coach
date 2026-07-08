@@ -1,0 +1,32 @@
+{
+  "id": "001-clean-lens-focus-exposure",
+  "title": "Clean Lens, Focus, and Exposure",
+  "level": "beginner",
+  "category": "phone-foundations",
+  "technique": "clean-lens-focus-exposure",
+  "learning_goal": "Recognize when softness or brightness problems come from basic phone handling rather than composition.",
+  "phone_action": "Wipe the lens, tap the subject to focus, and adjust exposure before taking the final frame.",
+  "practice_drill": "Photograph the same object three times: untouched lens, cleaned lens with tap focus, and cleaned lens with exposure adjusted.",
+  "self_check_rubric": [
+    "The subject edge is visibly sharp.",
+    "Important highlights are not blown out.",
+    "The final image is cleaner than the first attempt."
+  ],
+  "common_mistakes": [
+    "Composing before checking lens smudges.",
+    "Letting the phone focus on the background.",
+    "Accepting auto exposure when the subject is too bright or too dark."
+  ],
+  "review_status": "draft",
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Use tap-to-focus and the exposure slider if the camera app exposes one."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

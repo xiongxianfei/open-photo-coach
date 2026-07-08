@@ -1,0 +1,32 @@
+{
+  "id": "006-framing-within-a-frame",
+  "title": "Framing Within a Frame",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "framing-within-a-frame",
+  "learning_goal": "Recognize scene elements that can surround and emphasize the subject.",
+  "phone_action": "Use doorways, windows, branches, mirrors, or shadows to frame the subject without hiding it.",
+  "practice_drill": "Shoot one plain frame and one frame-within-a-frame version of the same subject.",
+  "self_check_rubric": [
+    "The frame directs attention inward.",
+    "The subject is not cramped.",
+    "The surrounding shape does not distract."
+  ],
+  "common_mistakes": [
+    "Using a frame that is brighter than the subject.",
+    "Letting the frame cut through the subject.",
+    "Adding a frame when the scene is already busy."
+  ],
+  "review_status": "draft",
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Step forward or backward to control how much of the surrounding frame appears."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}
