@@ -17,7 +17,7 @@
     "Ignoring tilted lines near the edge.",
     "Using symmetry when the background is uneven."
   ],
-  "review_status": "draft",
+  "review_status": "needs-review",
   "device_behavior_dependency": false,
   "device_notes": [
     {

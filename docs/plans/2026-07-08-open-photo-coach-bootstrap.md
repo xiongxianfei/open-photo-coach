@@ -48,13 +48,13 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Current Handoff Summary
 
 - Current milestone: M4
-- Current milestone state: planned
+- Current milestone state: review-requested
 - Last reviewed milestone: M3
 - Review status: code-review M3 r2 clean-with-notes; CR-M3-001 resolved
 - Remaining in-scope implementation milestones: M4, M5
-- Next stage: implement M4
+- Next stage: code-review M4
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not closed.
+- Reason final closeout is or is not ready: M4 requires code-review, and M5, final holistic code-review, explain-change, verify, and PR handoff have not closed.
 
 ## Milestones
 
@@ -185,7 +185,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M4. Seed Lessons and Generated Teaching Assets
 
-- Milestone state: planned
+- Milestone state: review-requested
 - Goal: Add a small complete lesson set that proves the model without creating a full curriculum.
 - Requirements: R5, R6, R7, R8, R14
 - Files/components likely touched:
@@ -206,9 +206,11 @@ The plan assumes generated image files will be small, compressed, and stored dir
   - Add overlays and alt text for each image example.
   - Mark review status for each teaching asset.
 - Validation commands:
+  - `python scripts/check_seed_lessons.py`
   - `python scripts/validate_lessons.py`
   - `python scripts/check_asset_manifest.py`
   - `python scripts/check_alt_text.py`
+  - `python scripts/optimize_images.py --check`
 - Expected observable result: A reviewer can inspect complete lessons that satisfy the learning loop and generated-asset metadata contract.
 - Commit message: `M4: add seed lessons and teaching assets`
 - Milestone closeout:
@@ -300,6 +302,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M3 code-review r1 recorded `changes-requested` with finding CR-M3-001; M3 requires review-resolution.
 - 2026-07-08: M3 review-resolution implemented CR-M3-001 by splitting forbidden-surface fixture filtering from secret scanning and adding direct fixture proof for a secret-like value under `tests/`; M3 returned to `review-requested`.
 - 2026-07-08: M3 code-review r2 recorded `clean-with-notes`; CR-M3-001 resolved and M3 closed.
+- 2026-07-08: M4 implemented three complete seed lessons, six generated educational PNG placeholders, prompt references, overlay metadata, and seed lesson validation.
 
 ## Decision log
 
@@ -310,6 +313,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 | 2026-07-08 | Keep M1 validation in one repository-health script. | M1 only covers repository identity, licensing, contribution guidance, and forbidden first-release surfaces. | Adding lesson or asset validators in M1 was rejected because those belong to later milestones. |
 | 2026-07-08 | Use JSON-compatible YAML for M2 metadata. | It preserves the accepted `.yaml` surfaces without adding a YAML parser dependency in the bootstrap slice. | Adding PyYAML or a custom full YAML parser in M2 was rejected as unnecessary. |
 | 2026-07-08 | Keep M3 asset validation fixture-backed. | Invalid generated-asset cases need durable proof without adding real photos, upload flows, or app code. | Relying only on the empty first manifest was rejected as too weak. |
+| 2026-07-08 | Add a dedicated M4 seed lesson validator. | Broad schema validators could pass while seed lessons still contain shell copy, so M4 needs direct proof of complete lesson loops and asset links. | Relying only on M2/M3 validators for M4 completeness was rejected as too weak. |
 
 ## Surprises and discoveries
 
@@ -317,6 +321,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - The M2 content model can stay dependency-free by treating initial `.yaml` files as JSON-compatible YAML.
 - Repository-health forbidden-surface validation must ignore `tests/` fixtures because M3 deliberately includes forbidden-path fixtures for asset validation.
 - Repository-health secret scanning must still cover `tests/`; CR-M3-001 added a fixture proof that a secret-like value under `tests/` fails validation.
+- The first seed teaching images are controlled generated placeholders rather than real phone captures; labels and provenance notes make that boundary explicit.
 
 ## Validation notes
 
@@ -342,6 +347,13 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: `python scripts/validate_repo_health.py` passed after CR-M3-001 resolution.
 - 2026-07-08: `python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check && python scripts/validate_lessons.py` passed after CR-M3-001 resolution.
 - 2026-07-08: `python -m py_compile scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py` passed after CR-M3-001 resolution.
+- 2026-07-08: `python scripts/check_seed_lessons.py` failed before M4 implementation as expected, detecting shell lesson copy, missing overlays, missing generated assets, and draft review statuses.
+- 2026-07-08: `python scripts/check_seed_lessons.py` passed after M4.
+- 2026-07-08: `python scripts/validate_lessons.py` passed after M4.
+- 2026-07-08: `python scripts/check_asset_manifest.py` passed after M4.
+- 2026-07-08: `python scripts/check_alt_text.py` passed after M4.
+- 2026-07-08: `python scripts/optimize_images.py --check` passed after M4.
+- 2026-07-08: `python -m py_compile scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py` passed after M4.
 
 ## Outcome and retrospective
 
@@ -350,4 +362,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for implement M4.
+- Ready for code-review M4.

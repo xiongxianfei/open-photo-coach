@@ -17,7 +17,7 @@
     "Letting the phone focus on the background.",
     "Accepting auto exposure when the subject is too bright or too dark."
   ],
-  "review_status": "draft",
+  "review_status": "needs-review",
   "device_behavior_dependency": false,
   "device_notes": [
     {

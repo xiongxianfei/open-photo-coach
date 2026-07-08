@@ -1,0 +1,18 @@
+{
+  "overlay_schema_version": 1,
+  "lesson_id": "003-center-composition-symmetry",
+  "asset_ids": [
+    "opc-003-symmetry-before",
+    "opc-003-symmetry-after"
+  ],
+  "marks": [
+    {
+      "type": "center-axis",
+      "description": "Align the strongest subject axis with the center of the frame."
+    },
+    {
+      "type": "edge-spacing",
+      "description": "Check that left and right spacing feel intentionally balanced."
+    }
+  ]
+}

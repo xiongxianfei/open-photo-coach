@@ -1,5 +1,14 @@
 {
   "lesson_id": "001-clean-lens-focus-exposure",
-  "overlays": [],
-  "notes": "Annotation overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-001-focus-exposure-overlay",
+      "asset_ids": [
+        "opc-001-focus-exposure-before",
+        "opc-001-focus-exposure-after"
+      ],
+      "teaching_point": "Mark the intended focus target and the bright distraction that should be controlled before capture."
+    }
+  ],
+  "notes": "Overlay text must explain focus and exposure changes without relying only on color."
 }

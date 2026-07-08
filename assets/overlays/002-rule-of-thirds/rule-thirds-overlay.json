@@ -1,0 +1,18 @@
+{
+  "overlay_schema_version": 1,
+  "lesson_id": "002-rule-of-thirds",
+  "asset_ids": [
+    "opc-002-rule-thirds-before",
+    "opc-002-rule-thirds-after"
+  ],
+  "marks": [
+    {
+      "type": "thirds-grid",
+      "description": "Divide the frame into thirds to compare subject placement."
+    },
+    {
+      "type": "subject-position",
+      "description": "Place the subject near an intersection only when the remaining space helps the frame."
+    }
+  ]
+}

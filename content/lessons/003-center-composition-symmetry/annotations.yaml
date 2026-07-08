@@ -1,5 +1,14 @@
 {
   "lesson_id": "003-center-composition-symmetry",
-  "overlays": [],
-  "notes": "Symmetry overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-003-symmetry-overlay",
+      "asset_ids": [
+        "opc-003-symmetry-before",
+        "opc-003-symmetry-after"
+      ],
+      "teaching_point": "Show the center axis and side spacing that make a centered composition feel deliberate."
+    }
+  ],
+  "notes": "Overlay text must explain the symmetry cue and the risk of a static frame."
 }

@@ -81,6 +81,7 @@ After implementation, these checks passed:
 - `python scripts/check_asset_manifest.py`
 - `python scripts/check_alt_text.py`
 - `python scripts/optimize_images.py --check`
+- `python -m py_compile scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py`
 - `python scripts/validate_lessons.py`
 - `python scripts/validate_repo_health.py`
 
@@ -107,3 +108,29 @@ After the CR-M3-001 fix, these checks passed:
 - `python scripts/validate_repo_health.py`
 - `python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check && python scripts/validate_lessons.py`
 - `python -m py_compile scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py`
+
+## M4 Rationale
+
+M4 turns the first three lesson shells into complete starter lessons that exercise the content model:
+
+- `001-clean-lens-focus-exposure` teaches lens cleaning, tap focus, and exposure adjustment as a pre-composition quality check.
+- `002-rule-of-thirds` teaches off-center subject placement only when the surrounding frame space has a purpose.
+- `003-center-composition-symmetry` teaches deliberate center placement and balanced frame edges.
+
+Each seed lesson now includes concept explanation, good/bad example discussion, phone action, practice drill, self-check rubric, common mistakes, annotations, prompts, and `needs-review` status.
+The generated teaching assets are small controlled PNG placeholders with prompt references, CC BY 4.0 license notes, provenance notes, educational alt text, and generated-example labels.
+They are intentionally not presented as real phone captures or device-physics evidence.
+
+M4 also adds `scripts/check_seed_lessons.py` because broad schema validation could pass while a seed lesson still contained shell copy.
+The seed validator directly checks that the first three lessons have completed lesson sections, supporting exercise/rubric copy, overlay references, at least two generated assets per lesson, prompt-backed image files, and review statuses ready for M4 review.
+
+## M4 Validation
+
+`python scripts/check_seed_lessons.py` was added first and failed against the existing shell state, proving it detects incomplete seed lessons and missing generated assets.
+After the lessons, prompts, overlays, manifest entries, and generated PNG placeholders were added, these checks passed:
+
+- `python scripts/check_seed_lessons.py`
+- `python scripts/validate_lessons.py`
+- `python scripts/check_asset_manifest.py`
+- `python scripts/check_alt_text.py`
+- `python scripts/optimize_images.py --check`

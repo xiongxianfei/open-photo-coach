@@ -17,7 +17,7 @@
     "Letting background clutter occupy the extra space.",
     "Treating the grid as a rule that always wins."
   ],
-  "review_status": "draft",
+  "review_status": "needs-review",
   "device_behavior_dependency": false,
   "device_notes": [
     {

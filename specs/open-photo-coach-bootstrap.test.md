@@ -81,6 +81,7 @@ Migration testing is not required because no prior content model exists.
 | CMD3 | `python scripts/check_asset_manifest.py` | planned-for-implementation | implementer | M3 | M3 code-review | Non-zero exit blocks milestone closeout. | Fails if no manifest checks are discovered after M3. | terminal output and CI log | Local read-only asset/metadata checks. |
 | CMD4 | `python scripts/check_alt_text.py` | planned-for-implementation | implementer | M3 | M3 code-review | Non-zero exit blocks milestone closeout. | Fails if no alt-text checks are discovered after M3. | terminal output and CI log | Local read-only content checks. |
 | CMD5 | `python scripts/optimize_images.py --check` | planned-for-implementation | implementer | M3 | M4 code-review | Non-zero exit blocks generated-asset closeout. | Passes with explicit no-image message before M4; fails after M4 if image checks are missing. | terminal output and CI log | Check mode only; no file writes. |
+| CMD6 | `python scripts/check_seed_lessons.py` | planned-for-implementation | implementer | M4 | M4 code-review | Non-zero exit blocks seed lesson closeout. | Fails if the first three seed lessons, prompt-backed assets, or overlays are incomplete. | terminal output and CI log | Local read-only lesson and manifest checks. |
 
 ## Milestone proof map
 
@@ -89,7 +90,7 @@ Migration testing is not required because no prior content model exists.
 | M1 | T1, T2 | none | CMD1 | terminal output, changed files | M1 code-review | Establishes repo health and licensing. |
 | M2 | T3, T4, T8, T9 | none | CMD2 | terminal output, fixtures | M2 code-review | Establishes content model. |
 | M3 | T5, T6, T7, T10, T11 | none | CMD2, CMD3, CMD4 | terminal output, invalid fixtures | M3 code-review | Establishes validation boundary. |
-| M4 | T12, T13, T14 | MQA1, MQA2 | CMD2, CMD3, CMD4, CMD5 | terminal output, lesson files, asset metadata | M4 code-review | Proves seed lessons and generated assets. |
+| M4 | T12, T13, T14 | MQA1, MQA2 | CMD2, CMD3, CMD4, CMD5, CMD6 | terminal output, lesson files, asset metadata | M4 code-review | Proves seed lessons and generated assets. |
 | M5 | T15, T16 | MQA1, MQA2, MQA3 | CMD1, CMD2, CMD3, CMD4, CMD5 | terminal output, final diff inspection | M5 code-review | Proves first release coherence. |
 
 ## Test cases
@@ -124,13 +125,13 @@ Migration testing is not required because no prior content model exists.
 
 - Covers: R5, E4
 - Level: unit
-- Command IDs: CMD2
+- Command IDs: CMD2, CMD6
 - Fixture/setup: Curriculum index after M2.
 - Steps: Validate V1 lesson entries.
 - Expected result: Curriculum includes composition plus clean lens/focus/exposure, light direction, golden hour/harsh light, and background cleanup/lens choice foundations.
 - Failure proves: V1 scope is missing accepted foundations.
 - Evidence artifact: terminal output.
-- Automation location: `scripts/validate_lessons.py`
+- Automation location: `scripts/validate_lessons.py`, `scripts/check_seed_lessons.py`
 - Required by milestone: M2
 
 ### T4. Lesson required fields
@@ -150,13 +151,13 @@ Migration testing is not required because no prior content model exists.
 
 - Covers: R7, R15, E2, EC1
 - Level: unit
-- Command IDs: CMD3
+- Command IDs: CMD3, CMD6
 - Fixture/setup: Valid and invalid asset manifest fixtures.
 - Steps: Validate generated image metadata and prompt references.
 - Expected result: Missing source type, file path, prompt reference, provenance notes, license notes, review status, or alt text fails.
 - Failure proves: Generated assets are not auditable.
 - Evidence artifact: terminal output and fixtures.
-- Automation location: `scripts/check_asset_manifest.py`
+- Automation location: `scripts/check_asset_manifest.py`, `scripts/check_seed_lessons.py`
 - Required by milestone: M3
 
 ### T6. Generated labeling and alt text
@@ -241,39 +242,39 @@ Migration testing is not required because no prior content model exists.
 
 - Covers: R5, R6, E1
 - Level: integration
-- Command IDs: CMD2
+- Command IDs: CMD2, CMD6
 - Fixture/setup: Seed lessons after M4.
 - Steps: Run lesson validation over real seed lesson directories.
 - Expected result: Seed lessons pass schema and curriculum checks.
 - Failure proves: Content model does not work for real lessons.
 - Evidence artifact: terminal output and lesson files.
-- Automation location: `scripts/validate_lessons.py`
+- Automation location: `scripts/validate_lessons.py`, `scripts/check_seed_lessons.py`
 - Required by milestone: M4
 
 ### T13. Seed generated assets integrate with lessons
 
 - Covers: R7, R8, E2
 - Level: integration
-- Command IDs: CMD3
+- Command IDs: CMD3, CMD6
 - Fixture/setup: Seed lesson generated assets and manifest after M4.
 - Steps: Validate all lesson asset references against the manifest.
 - Expected result: Every referenced generated image has prompt traceability, labels, license notes, provenance notes, review status, and alt text.
 - Failure proves: Real lesson assets are not traceable.
 - Evidence artifact: terminal output and asset manifest.
-- Automation location: `scripts/check_asset_manifest.py`
+- Automation location: `scripts/check_asset_manifest.py`, `scripts/check_seed_lessons.py`
 - Required by milestone: M4
 
 ### T14. Manual accessibility and overlay review
 
 - Covers: R14, EC1
 - Level: manual
-- Command IDs: none
+- Command IDs: CMD4, CMD6
 - Fixture/setup: Seed lessons and overlays after M4.
 - Steps: Reviewer checks that alt text explains the learning point and overlays are supplemented by text.
 - Expected result: Lessons can be understood without relying only on image pixels or color.
 - Failure proves: Accessibility is decorative rather than educational.
 - Evidence artifact: review notes in pull request.
-- Automation location: manual
+- Automation location: `scripts/check_alt_text.py`, `scripts/check_seed_lessons.py`, manual
 - Required by milestone: M4
 
 ### T15. Manual generated-media teaching review

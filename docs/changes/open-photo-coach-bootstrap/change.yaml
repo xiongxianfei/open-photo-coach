@@ -7,7 +7,7 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M4
-current_stage: implement
+current_stage: code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -98,3 +98,30 @@ implementation:
       status: clean-with-notes
       findings: none
       resolved_findings: CR-M3-001
+  M4:
+    status: review-requested
+    validation:
+      - command: python scripts/check_seed_lessons.py
+        result: failed-before-implementation
+        evidence: Seed lesson validator detected shell copy, missing overlays, missing generated assets, and draft review statuses before M4 implementation.
+      - command: python scripts/check_seed_lessons.py
+        result: passed
+        evidence: M4 starter lessons and generated assets are complete.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson schema and curriculum validation passed after M4 seed lesson completion.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Seed generated asset metadata, prompt references, labels, license notes, provenance notes, review status, and file paths passed validation.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Seed asset and overlay educational alt text passed validation.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Seed generated PNG assets are below the direct-Git size threshold.
+      - command: python -m py_compile scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py
+        result: passed
+        evidence: M4 seed lesson and repository validation scripts compiled successfully.
+    review:
+      status: review-requested
+      findings: pending
