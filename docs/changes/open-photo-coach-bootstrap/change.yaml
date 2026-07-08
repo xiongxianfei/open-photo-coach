@@ -6,8 +6,8 @@ spec: specs/open-photo-coach-bootstrap.md
 architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
-current_milestone: M2
-current_stage: code-review
+current_milestone: M3
+current_stage: implement
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -32,7 +32,7 @@ implementation:
       status: clean-with-notes
       findings: none
   M2:
-    status: review-requested
+    status: closed
     validation:
       - command: python scripts/validate_lessons.py
         result: failed-before-implementation
@@ -46,3 +46,9 @@ implementation:
       - command: python scripts/validate_repo_health.py
         result: passed
         evidence: M1 repository-health checks remained satisfied after M2.
+    review:
+      record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m2-r1.md
+      status: clean-with-notes
+      findings: none
+  M3:
+    status: planned

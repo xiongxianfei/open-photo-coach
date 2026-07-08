@@ -47,14 +47,14 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ## Current Handoff Summary
 
-- Current milestone: M2
-- Current milestone state: review-requested
-- Last reviewed milestone: M1
-- Review status: code-review M1 clean-with-notes
-- Remaining in-scope implementation milestones: M2, M3, M4, M5
-- Next stage: code-review M2
+- Current milestone: M3
+- Current milestone state: planned
+- Last reviewed milestone: M2
+- Review status: code-review M2 clean-with-notes
+- Remaining in-scope implementation milestones: M3, M4, M5
+- Next stage: implement M3
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M2, M3, M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not happened.
+- Reason final closeout is or is not ready: M3, M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not happened.
 
 ## Milestones
 
@@ -98,7 +98,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M2. Content Model and Curriculum Index
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Add the first content schema surfaces, curriculum index, technique index, device profiles, and V1 lesson shells.
 - Requirements: R5, R6, R12, R13
 - Files/components likely touched:
@@ -295,6 +295,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M1 implemented repository health, licensing, contribution guidance, issue templates, and repository-health validation.
 - 2026-07-08: M1 code-review r1 recorded `clean-with-notes` with no material findings; M1 closed.
 - 2026-07-08: M2 implemented curriculum, technique index, device profiles, ten lesson shells, and lesson validation.
+- 2026-07-08: M2 code-review r1 recorded `clean-with-notes` with no material findings; M2 closed.
 
 ## Decision log
 
@@ -327,4 +328,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for code-review M2.
+- Ready for implement M3.
