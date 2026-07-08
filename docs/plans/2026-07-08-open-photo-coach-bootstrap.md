@@ -52,9 +52,9 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - Last reviewed milestone: M5
 - Review status: final holistic code-review r1 clean-with-notes
 - Remaining in-scope implementation milestones: none
-- Next stage: explain-change
+- Next stage: verify
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: explain-change, verify, and PR handoff have not closed.
+- Reason final closeout is or is not ready: verify and PR handoff have not closed.
 
 ## Milestones
 
@@ -319,6 +319,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M5 implemented the aggregate `validate_all.py` command, local Markdown link validation, release readiness documentation, CI aggregate validation, and M5 proof-map updates.
 - 2026-07-08: M5 code-review r1 recorded `clean-with-notes` with no material findings; M5 closed.
 - 2026-07-08: Final holistic code-review r1 reviewed the complete bootstrap diff and recorded `clean-with-notes` with no material findings.
+- 2026-07-08: Explain-change refreshed `docs/changes/open-photo-coach-bootstrap/explain-change.md` from the final reviewed diff and handed off to verify.
 
 ## Decision log
 
@@ -386,4 +387,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for explain-change.
+- Ready for verify.

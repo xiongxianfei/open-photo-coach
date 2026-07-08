@@ -7,7 +7,7 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M5
-current_stage: explain-change
+current_stage: verify
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -166,3 +166,7 @@ final_reviews:
       - command: python scripts/validate_all.py
         result: passed
         evidence: Final holistic review passed the aggregate bootstrap validation command.
+explain_change:
+  artifact: docs/changes/open-photo-coach-bootstrap/explain-change.md
+  status: complete
+  next_stage: verify
