@@ -19,6 +19,8 @@ jobs:
           python-version: "3.12"
       - name: Repository health
         run: python scripts/validate_repo_health.py
+      - name: Repository health fixtures
+        run: python scripts/check_repo_health_fixtures.py
       - name: Lessons
         run: python scripts/validate_lessons.py
       - name: Asset manifest

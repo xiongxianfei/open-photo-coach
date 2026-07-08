@@ -53,8 +53,8 @@ def contains(text: str, needle: str) -> bool:
     return needle.lower() in text.lower()
 
 
-def iter_repo_files() -> list[Path]:
-    ignored_roots = {".git", ".agents", "tests"}
+def iter_repo_files(ignored_roots: set[str] | None = None) -> list[Path]:
+    ignored_roots = ignored_roots or {".git", ".agents"}
     files: list[Path] = []
     for path in ROOT.rglob("*"):
         if any(part in ignored_roots for part in path.relative_to(ROOT).parts):
@@ -132,7 +132,7 @@ def validate_issue_templates(errors: list[str]) -> None:
 
 
 def validate_forbidden_surfaces(errors: list[str]) -> None:
-    for path in iter_repo_files():
+    for path in iter_repo_files(ignored_roots={".git", ".agents", "tests"}):
         rel = path.relative_to(ROOT)
         parts = set(rel.parts)
         if rel.parts[:2] == ("docs", "proposals"):

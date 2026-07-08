@@ -38,7 +38,7 @@ It also changes `scripts/validate_repo_health.py` to ignore `tests/` while trave
 - Finding ID: CR-M3-001
 - Severity: major
 - Location: `scripts/validate_repo_health.py:56`
-- Evidence: `iter_repo_files()` now sets `ignored_roots = {".git", ".agents", "tests"}`. That same iterator is used by both `validate_forbidden_surfaces()` and `validate_no_obvious_secrets()`. A temporary review fixture containing `OPENAI_API_KEY=sk-abcdefghijklmnopqrstuvwxyz123456` under `tests/fixtures/m3/secret-regression.txt` still allowed `python scripts/validate_repo_health.py` to exit 0.
+- Evidence: `iter_repo_files()` now sets `ignored_roots = {".git", ".agents", "tests"}`. That same iterator is used by both `validate_forbidden_surfaces()` and `validate_no_obvious_secrets()`. A temporary review fixture containing an `OPENAI` + `_API_KEY` assignment with an `sk-`-style value under `tests/fixtures/m3/secret-regression.txt` still allowed `python scripts/validate_repo_health.py` to exit 0.
 - Required outcome: Repository-health validation must continue scanning committed test files for obvious committed API-key patterns while still allowing M3 forbidden-path fixtures to exist under `tests/`.
 - Safe resolution path: Split file iteration or filtering so only forbidden-surface checks ignore test fixtures. Keep secret scanning over all tracked repository files except internal tool/git directories, add direct negative proof for a secret under `tests/`, then rerun the M3 validation set.
 - needs-decision rationale: none

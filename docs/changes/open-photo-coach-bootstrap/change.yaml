@@ -7,7 +7,7 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M3
-current_stage: review-resolution
+current_stage: code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -51,7 +51,7 @@ implementation:
       status: clean-with-notes
       findings: none
   M3:
-    status: resolution-needed
+    status: review-requested
     validation:
       - command: python scripts/check_asset_manifest.py
         result: failed-before-implementation
@@ -83,7 +83,16 @@ implementation:
       - command: python scripts/validate_repo_health.py
         result: passed
         evidence: Repository health remained satisfied after M3.
+      - command: python scripts/check_repo_health_fixtures.py
+        result: passed
+        evidence: Forbidden-path fixtures under tests remained allowed while a secret-like value under tests failed repository health with SECRET_PATTERN.
+      - command: python -m py_compile scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py
+        result: passed
+        evidence: M3 repository-health fixture and validation scripts compiled after CR-M3-001 resolution.
+      - command: python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check && python scripts/validate_lessons.py
+        result: passed
+        evidence: Full M3 asset, alt-text, image-size, and lesson validation passed after CR-M3-001 resolution.
     review:
       record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m3-r1.md
-      status: changes-requested
-      findings: CR-M3-001
+      status: changes-requested-rerun-requested
+      findings: CR-M3-001 implemented-pending-rereview

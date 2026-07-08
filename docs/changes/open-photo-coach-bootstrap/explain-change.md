@@ -85,3 +85,25 @@ After implementation, these checks passed:
 - `python scripts/validate_repo_health.py`
 
 Temporary negative proof also confirmed that asset-manifest fixtures reject invalid cases, oversized generated files fail image-size checks, weak alt text fails, and device-behavior lessons must be deferred.
+
+## M3 Review-Resolution Rationale
+
+Code-review M3 r1 found that repository-health validation ignored all files under `tests/`, which allowed forbidden-path fixtures but also removed secret scanning from test files.
+The resolution separates those concerns:
+
+- `scripts/validate_repo_health.py` now lets each check choose its ignored roots.
+- Forbidden-surface validation ignores `tests/` because M3 intentionally stores rejected path fixtures there.
+- Secret scanning uses the default repository file surface and therefore includes committed test files while still excluding internal `.git` and `.agents` directories.
+- `scripts/check_repo_health_fixtures.py` copies the repository into temporary workspaces and proves both sides directly: forbidden-path fixtures under `tests/` do not fail repository health, and a constructed secret-like value under `tests/` does fail with `SECRET_PATTERN`.
+- `.github/workflows/validate-content.yml` runs the repository-health fixture proof in CI alongside the regular repository health check.
+
+The review evidence note was also rewritten to avoid storing a literal fake key assignment in tracked documentation, so the broader scanner can run over docs without tripping on its own regression description.
+
+## M3 Review-Resolution Validation
+
+After the CR-M3-001 fix, these checks passed:
+
+- `python scripts/check_repo_health_fixtures.py`
+- `python scripts/validate_repo_health.py`
+- `python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check && python scripts/validate_lessons.py`
+- `python -m py_compile scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py`

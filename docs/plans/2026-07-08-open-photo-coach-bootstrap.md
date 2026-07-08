@@ -48,13 +48,13 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Current Handoff Summary
 
 - Current milestone: M3
-- Current milestone state: resolution-needed
-- Last reviewed milestone: M2
-- Review status: code-review M3 changes-requested
+- Current milestone state: review-requested
+- Last reviewed milestone: M3
+- Review status: CR-M3-001 implemented; code-review M3 rerun requested
 - Remaining in-scope implementation milestones: M3, M4, M5
-- Next stage: review-resolution M3
+- Next stage: code-review M3 rerun
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: CR-M3-001 is open, and M3, M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not happened.
+- Reason final closeout is or is not ready: CR-M3-001 requires code-review rerun, and M3, M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not closed.
 
 ## Milestones
 
@@ -137,7 +137,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M3. Generated Asset Metadata and Validation
 
-- Milestone state: resolution-needed
+- Milestone state: review-requested
 - Goal: Add generated-asset manifests, prompt traceability, overlay metadata, and validation scripts.
 - Requirements: R7, R8, R9, R10, R11, R14, R15
 - Files/components likely touched:
@@ -298,6 +298,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M2 code-review r1 recorded `clean-with-notes` with no material findings; M2 closed.
 - 2026-07-08: M3 implemented generated-asset manifest schema, prompt placement, overlay metadata, fixture-backed asset validation, alt-text validation, image-size check mode, device-behavior deferral validation, and content validation workflow.
 - 2026-07-08: M3 code-review r1 recorded `changes-requested` with finding CR-M3-001; M3 requires review-resolution.
+- 2026-07-08: M3 review-resolution implemented CR-M3-001 by splitting forbidden-surface fixture filtering from secret scanning and adding direct fixture proof for a secret-like value under `tests/`; M3 returned to `review-requested`.
 
 ## Decision log
 
@@ -313,7 +314,8 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 - The template README and contributor files were generic enough that the repository-health validator caught missing scope markers before implementation.
 - The M2 content model can stay dependency-free by treating initial `.yaml` files as JSON-compatible YAML.
-- Repository-health validation must ignore `tests/` fixtures because M3 deliberately includes forbidden-path fixtures for asset validation.
+- Repository-health forbidden-surface validation must ignore `tests/` fixtures because M3 deliberately includes forbidden-path fixtures for asset validation.
+- Repository-health secret scanning must still cover `tests/`; CR-M3-001 added a fixture proof that a secret-like value under `tests/` fails validation.
 
 ## Validation notes
 
@@ -335,6 +337,10 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: `python scripts/validate_lessons.py` passed after M3.
 - 2026-07-08: `python scripts/validate_repo_health.py` passed after M3.
 - 2026-07-08: Temporary negative proof confirmed missing prompt, real-capture wording, forbidden real-photo path, oversized generated asset, weak alt text, and non-deferred device-behavior lessons fail validation.
+- 2026-07-08: `python scripts/check_repo_health_fixtures.py` passed after CR-M3-001 resolution, proving forbidden-path fixtures under `tests/` are allowed while a secret-like value under `tests/` fails repository health with `SECRET_PATTERN`.
+- 2026-07-08: `python scripts/validate_repo_health.py` passed after CR-M3-001 resolution.
+- 2026-07-08: `python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check && python scripts/validate_lessons.py` passed after CR-M3-001 resolution.
+- 2026-07-08: `python -m py_compile scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py` passed after CR-M3-001 resolution.
 
 ## Outcome and retrospective
 
@@ -343,4 +349,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for review-resolution M3.
+- Ready for code-review M3 rerun.
