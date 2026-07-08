@@ -125,13 +125,13 @@ Migration testing is not required because no prior content model exists.
 
 - Covers: R5, E4
 - Level: unit
-- Command IDs: CMD2, CMD6
+- Command IDs: CMD2
 - Fixture/setup: Curriculum index after M2.
 - Steps: Validate V1 lesson entries.
 - Expected result: Curriculum includes composition plus clean lens/focus/exposure, light direction, golden hour/harsh light, and background cleanup/lens choice foundations.
 - Failure proves: V1 scope is missing accepted foundations.
 - Evidence artifact: terminal output.
-- Automation location: `scripts/validate_lessons.py`, `scripts/check_seed_lessons.py`
+- Automation location: `scripts/validate_lessons.py`
 - Required by milestone: M2
 
 ### T4. Lesson required fields
@@ -151,13 +151,13 @@ Migration testing is not required because no prior content model exists.
 
 - Covers: R7, R15, E2, EC1
 - Level: unit
-- Command IDs: CMD3, CMD6
+- Command IDs: CMD3
 - Fixture/setup: Valid and invalid asset manifest fixtures.
 - Steps: Validate generated image metadata and prompt references.
 - Expected result: Missing source type, file path, prompt reference, provenance notes, license notes, review status, or alt text fails.
 - Failure proves: Generated assets are not auditable.
 - Evidence artifact: terminal output and fixtures.
-- Automation location: `scripts/check_asset_manifest.py`, `scripts/check_seed_lessons.py`
+- Automation location: `scripts/check_asset_manifest.py`
 - Required by milestone: M3
 
 ### T6. Generated labeling and alt text

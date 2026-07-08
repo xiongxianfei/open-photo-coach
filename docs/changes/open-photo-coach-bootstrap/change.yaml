@@ -7,7 +7,7 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M4
-current_stage: review-resolution
+current_stage: code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -99,7 +99,7 @@ implementation:
       findings: none
       resolved_findings: CR-M3-001
   M4:
-    status: resolution-needed
+    status: review-requested
     validation:
       - command: python scripts/check_seed_lessons.py
         result: failed-before-implementation
@@ -122,7 +122,10 @@ implementation:
       - command: python -m py_compile scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py
         result: passed
         evidence: M4 seed lesson and repository validation scripts compiled successfully.
+      - command: python scripts/check_seed_lessons.py && python scripts/validate_lessons.py && python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check
+        result: passed
+        evidence: M4 validation set passed after CR-M4-001 test-spec command mapping resolution.
     review:
       record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m4-r1.md
-      status: changes-requested
-      findings: CR-M4-001
+      status: changes-requested-rerun-requested
+      findings: CR-M4-001 implemented-pending-rereview

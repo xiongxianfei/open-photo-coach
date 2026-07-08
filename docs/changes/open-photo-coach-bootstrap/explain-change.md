@@ -134,3 +134,14 @@ After the lessons, prompts, overlays, manifest entries, and generated PNG placeh
 - `python scripts/check_asset_manifest.py`
 - `python scripts/check_alt_text.py`
 - `python scripts/optimize_images.py --check`
+
+## M4 Review-Resolution Rationale
+
+Code-review M4 r1 found that `specs/open-photo-coach-bootstrap.test.md` attached the new M4-only CMD6 seed lesson validator to T3 and T5, which are M2/M3 proof rows.
+The resolution restores the milestone boundary:
+
+- T3 uses only CMD2 and `scripts/validate_lessons.py`.
+- T5 uses only CMD3 and `scripts/check_asset_manifest.py`.
+- T12, T13, and T14 retain CMD6 because they are the M4 seed lesson proof cases.
+
+After the mapping fix, the M4 validation set passed again.
