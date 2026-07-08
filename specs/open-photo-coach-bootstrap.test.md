@@ -82,6 +82,7 @@ Migration testing is not required because no prior content model exists.
 | CMD4 | `python scripts/check_alt_text.py` | planned-for-implementation | implementer | M3 | M3 code-review | Non-zero exit blocks milestone closeout. | Fails if no alt-text checks are discovered after M3. | terminal output and CI log | Local read-only content checks. |
 | CMD5 | `python scripts/optimize_images.py --check` | planned-for-implementation | implementer | M3 | M4 code-review | Non-zero exit blocks generated-asset closeout. | Passes with explicit no-image message before M4; fails after M4 if image checks are missing. | terminal output and CI log | Check mode only; no file writes. |
 | CMD6 | `python scripts/check_seed_lessons.py` | planned-for-implementation | implementer | M4 | M4 code-review | Non-zero exit blocks seed lesson closeout. | Fails if the first three seed lessons, prompt-backed assets, or overlays are incomplete. | terminal output and CI log | Local read-only lesson and manifest checks. |
+| CMD7 | `python scripts/validate_all.py` | planned-for-implementation | implementer | M5 | M5 code-review | Non-zero exit blocks documentation-release readiness. | Fails if any underlying bootstrap validator fails. | terminal output and CI log | Local read-only aggregate validation. |
 
 ## Milestone proof map
 
@@ -91,7 +92,7 @@ Migration testing is not required because no prior content model exists.
 | M2 | T3, T4, T8, T9 | none | CMD2 | terminal output, fixtures | M2 code-review | Establishes content model. |
 | M3 | T5, T6, T7, T10, T11 | none | CMD2, CMD3, CMD4 | terminal output, invalid fixtures | M3 code-review | Establishes validation boundary. |
 | M4 | T12, T13, T14 | MQA1, MQA2 | CMD2, CMD3, CMD4, CMD5, CMD6 | terminal output, lesson files, asset metadata | M4 code-review | Proves seed lessons and generated assets. |
-| M5 | T15, T16 | MQA1, MQA2, MQA3 | CMD1, CMD2, CMD3, CMD4, CMD5 | terminal output, final diff inspection | M5 code-review | Proves first release coherence. |
+| M5 | T15, T16 | MQA1, MQA2, MQA3 | CMD1, CMD2, CMD3, CMD4, CMD5, CMD7 | terminal output, final diff inspection | M5 code-review | Proves first release coherence. |
 
 ## Test cases
 
@@ -294,13 +295,13 @@ Migration testing is not required because no prior content model exists.
 
 - Covers: R1-R17
 - Level: smoke
-- Command IDs: CMD1, CMD2, CMD3, CMD4, CMD5
+- Command IDs: CMD1, CMD2, CMD3, CMD4, CMD5, CMD7
 - Fixture/setup: Repository after M5.
 - Steps: Run all validation commands and manually inspect first-release scope.
 - Expected result: All validators pass and repository has no app, upload, critique, real-photo sample, or site surface.
 - Failure proves: First-release repository is not coherent or scope-safe.
 - Evidence artifact: terminal output and final review notes.
-- Automation location: validation commands and manual review
+- Automation location: validation commands, `scripts/validate_all.py`, and manual review
 - Required by milestone: M5
 
 ## Fixtures and data
@@ -357,7 +358,7 @@ None.
 
 ## Next artifacts
 
-- `implement M1`
+- `code-review M5`
 
 ## Follow-on artifacts
 
@@ -365,4 +366,4 @@ None yet.
 
 ## Readiness
 
-Approved by test-spec-review r1 and ready for implement M1.
+Approved by test-spec-review r1 and updated through M5 implementation handoff.

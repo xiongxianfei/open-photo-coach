@@ -48,13 +48,13 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Current Handoff Summary
 
 - Current milestone: M5
-- Current milestone state: planned
+- Current milestone state: review-requested
 - Last reviewed milestone: M4
 - Review status: code-review M4 r2 clean-with-notes; CR-M4-001 resolved
 - Remaining in-scope implementation milestones: M5
-- Next stage: implement M5
+- Next stage: code-review M5
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M5, final holistic code-review, explain-change, verify, and PR handoff have not closed.
+- Reason final closeout is or is not ready: M5 code-review, final holistic code-review, explain-change, verify, and PR handoff have not closed.
 
 ## Milestones
 
@@ -226,7 +226,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M5. Documentation Release Readiness
 
-- Milestone state: planned
+- Milestone state: review-requested
 - Goal: Ensure the documentation-only repository is internally coherent and ready for final lifecycle closeout.
 - Requirements: R1-R17
 - Files/components likely touched:
@@ -247,10 +247,14 @@ The plan assumes generated image files will be small, compressed, and stored dir
   - Confirm no app, upload, critique, real-photo, or site surfaces exist.
   - Confirm plan and lifecycle records are ready for explain-change and verify.
 - Validation commands:
+  - `python scripts/validate_all.py`
   - `python scripts/validate_repo_health.py`
+  - `python scripts/check_repo_health_fixtures.py`
   - `python scripts/validate_lessons.py`
+  - `python scripts/check_seed_lessons.py`
   - `python scripts/check_asset_manifest.py`
   - `python scripts/check_alt_text.py`
+  - `python scripts/optimize_images.py --check`
 - Expected observable result: The repository can be reviewed as a coherent documentation-only OpenPhotoCoach bootstrap.
 - Commit message: `M5: prepare documentation release readiness`
 - Milestone closeout:
@@ -266,10 +270,14 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ## Validation plan
 
+- `python scripts/validate_all.py`: aggregate documentation-release readiness command for all bootstrap validators.
 - `python scripts/validate_repo_health.py`: required repository files, license surfaces, and excluded first-release surfaces.
+- `python scripts/check_repo_health_fixtures.py`: repository-health fixture proof for forbidden path filtering, secret scanning, and broken local Markdown links.
 - `python scripts/validate_lessons.py`: lesson schema, stable IDs, curriculum references, device profiles, and required lesson fields.
+- `python scripts/check_seed_lessons.py`: seed lesson completeness and lesson-to-asset linkage.
 - `python scripts/check_asset_manifest.py`: generated-asset source type, prompt references, license notes, provenance notes, review status, file paths, and file-size threshold.
 - `python scripts/check_alt_text.py`: educational alt text for images and overlays.
+- `python scripts/optimize_images.py --check`: generated image size checks in read-only mode.
 - Manual review: confirm generated examples are labeled and not presented as real phone captures.
 
 ## Risks and recovery
@@ -306,6 +314,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M4 code-review r1 recorded `changes-requested` with finding CR-M4-001; M4 requires review-resolution.
 - 2026-07-08: M4 review-resolution implemented CR-M4-001 by restoring CMD6 to M4-only test cases and rerunning the M4 validation set.
 - 2026-07-08: M4 code-review r2 recorded `clean-with-notes`; CR-M4-001 resolved and M4 closed.
+- 2026-07-08: M5 implemented the aggregate `validate_all.py` command, local Markdown link validation, release readiness documentation, CI aggregate validation, and M5 proof-map updates.
 
 ## Decision log
 
@@ -317,6 +326,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 | 2026-07-08 | Use JSON-compatible YAML for M2 metadata. | It preserves the accepted `.yaml` surfaces without adding a YAML parser dependency in the bootstrap slice. | Adding PyYAML or a custom full YAML parser in M2 was rejected as unnecessary. |
 | 2026-07-08 | Keep M3 asset validation fixture-backed. | Invalid generated-asset cases need durable proof without adding real photos, upload flows, or app code. | Relying only on the empty first manifest was rejected as too weak. |
 | 2026-07-08 | Add a dedicated M4 seed lesson validator. | Broad schema validators could pass while seed lessons still contain shell copy, so M4 needs direct proof of complete lesson loops and asset links. | Relying only on M2/M3 validators for M4 completeness was rejected as too weak. |
+| 2026-07-08 | Add a full M5 validation command. | Release readiness needs one command that proves repository health, fixtures, lessons, seed content, assets, alt text, and generated-image size checks together. | Relying on reviewers to manually chain validators was rejected as less repeatable. |
 
 ## Surprises and discoveries
 
@@ -325,6 +335,8 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - Repository-health forbidden-surface validation must ignore `tests/` fixtures because M3 deliberately includes forbidden-path fixtures for asset validation.
 - Repository-health secret scanning must still cover `tests/`; CR-M3-001 added a fixture proof that a secret-like value under `tests/` fails validation.
 - The first seed teaching images are controlled generated placeholders rather than real phone captures; labels and provenance notes make that boundary explicit.
+- M5 can aggregate existing validators without adding runtime app, upload, critique, real-photo, or site surfaces.
+- `py_compile` creates untracked `__pycache__` bytecode, so repository-health file iteration excludes generated Python cache directories while keeping tracked source and test files in scope.
 
 ## Validation notes
 
@@ -358,6 +370,10 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: `python scripts/optimize_images.py --check` passed after M4.
 - 2026-07-08: `python -m py_compile scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py` passed after M4.
 - 2026-07-08: `python scripts/check_seed_lessons.py && python scripts/validate_lessons.py && python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check` passed after CR-M4-001 resolution.
+- 2026-07-08: `python scripts/validate_all.py` failed before M5 implementation as expected because the aggregate validator did not exist.
+- 2026-07-08: `python -m py_compile scripts/validate_all.py scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py` passed after M5.
+- 2026-07-08: `python scripts/validate_all.py` initially failed after `py_compile` because generated `__pycache__` bytecode was included in repository file iteration; M5 updated repository-health iteration to ignore generated Python cache directories.
+- 2026-07-08: `python scripts/validate_all.py` passed after M5, including repository health, repository-health fixtures for forbidden paths, secret scanning, and broken links, lesson validation, seed lesson validation, asset manifest validation, alt-text validation, and generated image size checks.
 
 ## Outcome and retrospective
 
@@ -366,4 +382,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for implement M5.
+- Ready for code-review M5.

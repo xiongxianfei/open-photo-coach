@@ -31,3 +31,5 @@ jobs:
         run: python scripts/check_alt_text.py
       - name: Generated image sizes
         run: python scripts/optimize_images.py --check
+      - name: Full bootstrap validation
+        run: python scripts/validate_all.py

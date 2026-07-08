@@ -63,6 +63,21 @@ def main() -> int:
                 + result.stdout
             )
 
+    with tempfile.TemporaryDirectory() as td:
+        repo = Path(td) / "repo"
+        copy_repo(repo)
+        broken_link_path = repo / "docs/broken-link-fixture.md"
+        broken_link_path.write_text(
+            "# Broken link fixture\n\nSee [missing](missing-target.md).\n",
+            encoding="utf-8",
+        )
+        result = run_repo_health(repo)
+        if result.returncode == 0 or "BROKEN_LINK" not in result.stdout:
+            failures.append(
+                "broken local Markdown links must fail repository health:\n"
+                + result.stdout
+            )
+
     if failures:
         print("Repository-health fixture validation failed:")
         for failure in failures:

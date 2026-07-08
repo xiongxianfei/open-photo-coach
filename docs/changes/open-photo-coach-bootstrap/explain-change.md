@@ -145,3 +145,26 @@ The resolution restores the milestone boundary:
 - T12, T13, and T14 retain CMD6 because they are the M4 seed lesson proof cases.
 
 After the mapping fix, the M4 validation set passed again.
+
+## M5 Rationale
+
+M5 prepares the documentation-only bootstrap for review as one coherent release slice.
+It does not add an app, website renderer, upload flow, critique feature, real-photo storage, or professional-device module.
+
+The milestone adds:
+
+- `scripts/validate_all.py`, an aggregate read-only validation command for repository health, repository-health fixtures, lessons, seed lessons, asset metadata, alt text, and generated image sizes;
+- local Markdown link validation inside `scripts/validate_repo_health.py`;
+- a repository-health fixture proving broken local Markdown links fail validation;
+- `docs/release-readiness.md`, which records the documentation-only release boundary and reviewer expectations;
+- README and CI references to the full validation command;
+- M5 proof-map updates that add CMD7 without changing T3, T5, or M4-only CMD6 ownership;
+- a generated-cache exclusion in repository-health file iteration so local `py_compile` output does not affect source validation.
+
+## M5 Validation
+
+`python scripts/validate_all.py` failed before implementation because the aggregate command did not exist.
+After M5 implementation, these checks passed:
+
+- `python -m py_compile scripts/validate_all.py scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py`
+- `python scripts/validate_all.py`

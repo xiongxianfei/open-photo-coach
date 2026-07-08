@@ -40,6 +40,8 @@ SECRET_PATTERNS = [
     re.compile(r"OPENAI_API_KEY\s*=\s*['\"]?[A-Za-z0-9_-]{20,}"),
 ]
 
+MARKDOWN_LINK_RE = re.compile(r"!?\[[^\]]+\]\(([^)]+)\)")
+
 
 def read(path: str) -> str:
     return (ROOT / path).read_text(encoding="utf-8")
@@ -54,7 +56,7 @@ def contains(text: str, needle: str) -> bool:
 
 
 def iter_repo_files(ignored_roots: set[str] | None = None) -> list[Path]:
-    ignored_roots = ignored_roots or {".git", ".agents"}
+    ignored_roots = (ignored_roots or {".git", ".agents"}) | {"__pycache__"}
     files: list[Path] = []
     for path in ROOT.rglob("*"):
         if any(part in ignored_roots for part in path.relative_to(ROOT).parts):
@@ -159,6 +161,29 @@ def validate_no_obvious_secrets(errors: list[str]) -> None:
                 fail(errors, "SECRET_PATTERN", f"{rel} contains a possible committed API key")
 
 
+def validate_markdown_links(errors: list[str]) -> None:
+    for path in iter_repo_files():
+        if path.suffix.lower() != ".md":
+            continue
+        rel = path.relative_to(ROOT)
+        text = path.read_text(encoding="utf-8")
+        for match in MARKDOWN_LINK_RE.finditer(text):
+            target = match.group(1).strip()
+            if not target or target.startswith(("#", "http://", "https://", "mailto:")):
+                continue
+            target = target.split("#", 1)[0]
+            if target.startswith("<") and target.endswith(">"):
+                target = target[1:-1]
+            target_path = (path.parent / target).resolve()
+            try:
+                target_path.relative_to(ROOT)
+            except ValueError:
+                fail(errors, "BROKEN_LINK", f"{rel} links outside repository: {target}")
+                continue
+            if not target_path.exists():
+                fail(errors, "BROKEN_LINK", f"{rel} links to missing path: {target}")
+
+
 def main() -> int:
     errors: list[str] = []
     validate_required_files(errors)
@@ -168,6 +193,7 @@ def main() -> int:
     validate_issue_templates(errors)
     validate_forbidden_surfaces(errors)
     validate_no_obvious_secrets(errors)
+    validate_markdown_links(errors)
 
     if errors:
         print("Repository health validation failed:")

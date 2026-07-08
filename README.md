@@ -47,7 +47,15 @@ Teaching-content pull requests use normal GitHub review before merge.
 
 ## Validation
 
-Run the M1 repository-health checks with:
+Run the full bootstrap validation set with:
+
+```sh
+python scripts/validate_all.py
+```
+
+For the release boundary and review checklist, see [docs/release-readiness.md](docs/release-readiness.md).
+
+Run only the repository-health checks with:
 
 ```sh
 python scripts/validate_repo_health.py

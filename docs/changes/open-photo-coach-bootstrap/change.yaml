@@ -7,7 +7,7 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M5
-current_stage: implement
+current_stage: code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -131,3 +131,21 @@ implementation:
       status: clean-with-notes
       findings: none
       resolved_findings: CR-M4-001
+  M5:
+    status: review-requested
+    validation:
+      - command: python scripts/validate_all.py
+        result: failed-before-implementation
+        evidence: Aggregate validation command was missing before M5 implementation.
+      - command: python -m py_compile scripts/validate_all.py scripts/validate_repo_health.py
+        result: passed
+        evidence: M5 aggregate and repository-health validators compiled successfully.
+      - command: python scripts/validate_all.py
+        result: failed-during-implementation
+        evidence: Aggregate validation included generated __pycache__ bytecode after py_compile; repository-health file iteration was updated to ignore generated Python cache directories.
+      - command: python -m py_compile scripts/validate_all.py scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py
+        result: passed
+        evidence: Full validation script set compiled successfully after the generated-cache exclusion.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Full bootstrap validation passed across repository health, forbidden-path, secret-scanning, broken-link fixtures, lessons, seed lessons, assets, alt text, and generated image sizes.
