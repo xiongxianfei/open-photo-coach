@@ -47,20 +47,20 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ## Current Handoff Summary
 
-- Current milestone: M1
-- Current milestone state: review-requested
-- Last reviewed milestone: test-spec
-- Review status: test-spec-review approved
-- Remaining in-scope implementation milestones: M1 pending code-review, M2, M3, M4, M5
-- Next stage: code-review M1
+- Current milestone: M2
+- Current milestone state: planned
+- Last reviewed milestone: M1
+- Review status: code-review M1 clean-with-notes
+- Remaining in-scope implementation milestones: M2, M3, M4, M5
+- Next stage: implement M2
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: implementation, code review, explain-change, verify, and PR handoff have not happened.
+- Reason final closeout is or is not ready: M2, M3, M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not happened.
 
 ## Milestones
 
 ### M1. Repository Health and Licensing
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Establish the documentation-only repository foundation, licenses, and contributor-facing guidance.
 - Requirements: R1, R2, R3, R4, R16, R17
 - Files/components likely touched:
@@ -293,6 +293,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: Plan created from accepted proposal, approved spec, and approved architecture.
 - 2026-07-08: Test specification reviewed and approved for implementation handoff.
 - 2026-07-08: M1 implemented repository health, licensing, contribution guidance, issue templates, and repository-health validation.
+- 2026-07-08: M1 code-review r1 recorded `clean-with-notes` with no material findings; M1 closed.
 
 ## Decision log
 
@@ -319,4 +320,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for code-review M1.
+- Ready for implement M2.
