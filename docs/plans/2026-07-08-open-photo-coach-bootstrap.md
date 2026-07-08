@@ -48,13 +48,13 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Current Handoff Summary
 
 - Current milestone: M5
-- Current milestone state: review-requested
-- Last reviewed milestone: M4
-- Review status: code-review M4 r2 clean-with-notes; CR-M4-001 resolved
-- Remaining in-scope implementation milestones: M5
-- Next stage: code-review M5
+- Current milestone state: closed
+- Last reviewed milestone: M5
+- Review status: code-review M5 r1 clean-with-notes
+- Remaining in-scope implementation milestones: none
+- Next stage: final holistic code-review
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M5 code-review, final holistic code-review, explain-change, verify, and PR handoff have not closed.
+- Reason final closeout is or is not ready: final holistic code-review, explain-change, verify, and PR handoff have not closed.
 
 ## Milestones
 
@@ -226,7 +226,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M5. Documentation Release Readiness
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Ensure the documentation-only repository is internally coherent and ready for final lifecycle closeout.
 - Requirements: R1-R17
 - Files/components likely touched:
@@ -263,6 +263,8 @@ The plan assumes generated image files will be small, compressed, and stored dir
   - decision log updated if needed
   - validation notes updated
   - milestone committed
+  - code-review M5 r1 clean-with-notes
+  - milestone closed
 - Risks:
   - Final validation may expose cross-milestone inconsistencies.
 - Rollback/recovery:
@@ -315,6 +317,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M4 review-resolution implemented CR-M4-001 by restoring CMD6 to M4-only test cases and rerunning the M4 validation set.
 - 2026-07-08: M4 code-review r2 recorded `clean-with-notes`; CR-M4-001 resolved and M4 closed.
 - 2026-07-08: M5 implemented the aggregate `validate_all.py` command, local Markdown link validation, release readiness documentation, CI aggregate validation, and M5 proof-map updates.
+- 2026-07-08: M5 code-review r1 recorded `clean-with-notes` with no material findings; M5 closed.
 
 ## Decision log
 
@@ -382,4 +385,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for code-review M5.
+- Ready for final holistic code-review.

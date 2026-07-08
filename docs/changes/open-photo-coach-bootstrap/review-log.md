@@ -16,3 +16,4 @@
 | 2026-07-08 | code-review M3 r2 | `docs/changes/open-photo-coach-bootstrap/reviews/code-review-m3-r2.md` | clean-with-notes | none; CR-M3-001 resolved | M3 review-resolution rerun closed; ready for implement M4. |
 | 2026-07-08 | code-review M4 r1 | `docs/changes/open-photo-coach-bootstrap/reviews/code-review-m4-r1.md` | changes-requested | CR-M4-001 | M4 test spec command mapping attaches CMD6 to earlier milestone tests; review-resolution required. |
 | 2026-07-08 | code-review M4 r2 | `docs/changes/open-photo-coach-bootstrap/reviews/code-review-m4-r2.md` | clean-with-notes | none; CR-M4-001 resolved | M4 review-resolution rerun closed; ready for implement M5. |
+| 2026-07-08 | code-review M5 r1 | `docs/changes/open-photo-coach-bootstrap/reviews/code-review-m5-r1.md` | clean-with-notes | none | M5 documentation release readiness review closed; ready for final holistic code-review. |

@@ -7,7 +7,7 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M5
-current_stage: code-review
+current_stage: final-holistic-code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -132,7 +132,7 @@ implementation:
       findings: none
       resolved_findings: CR-M4-001
   M5:
-    status: review-requested
+    status: closed
     validation:
       - command: python scripts/validate_all.py
         result: failed-before-implementation
@@ -149,3 +149,7 @@ implementation:
       - command: python scripts/validate_all.py
         result: passed
         evidence: Full bootstrap validation passed across repository health, forbidden-path, secret-scanning, broken-link fixtures, lessons, seed lessons, assets, alt text, and generated image sizes.
+    review:
+      record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m5-r1.md
+      status: clean-with-notes
+      findings: none
