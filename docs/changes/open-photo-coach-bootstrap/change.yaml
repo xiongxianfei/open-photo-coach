@@ -7,13 +7,14 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M5
-current_stage: final-holistic-code-review
+current_stage: explain-change
 review_status:
   proposal_review: approved
   spec_review: approved
   architecture_review: approved
   plan_review: approved
   test_spec_review: approved
+  final_holistic_code_review: clean-with-notes
 implementation:
   M1:
     status: closed
@@ -153,3 +154,15 @@ implementation:
       record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m5-r1.md
       status: clean-with-notes
       findings: none
+final_reviews:
+  code_review:
+    record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-final-r1.md
+    status: clean-with-notes
+    findings: none
+    validation:
+      - command: python -m py_compile scripts/validate_all.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/check_seed_lessons.py
+        result: passed
+        evidence: Final holistic review compiled all validation scripts successfully.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Final holistic review passed the aggregate bootstrap validation command.
