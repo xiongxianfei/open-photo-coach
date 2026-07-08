@@ -48,13 +48,13 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Current Handoff Summary
 
 - Current milestone: M3
-- Current milestone state: review-requested
+- Current milestone state: resolution-needed
 - Last reviewed milestone: M2
-- Review status: code-review M2 clean-with-notes
+- Review status: code-review M3 changes-requested
 - Remaining in-scope implementation milestones: M3, M4, M5
-- Next stage: code-review M3
+- Next stage: review-resolution M3
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M3, M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not happened.
+- Reason final closeout is or is not ready: CR-M3-001 is open, and M3, M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not happened.
 
 ## Milestones
 
@@ -137,7 +137,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M3. Generated Asset Metadata and Validation
 
-- Milestone state: review-requested
+- Milestone state: resolution-needed
 - Goal: Add generated-asset manifests, prompt traceability, overlay metadata, and validation scripts.
 - Requirements: R7, R8, R9, R10, R11, R14, R15
 - Files/components likely touched:
@@ -297,6 +297,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M2 implemented curriculum, technique index, device profiles, ten lesson shells, and lesson validation.
 - 2026-07-08: M2 code-review r1 recorded `clean-with-notes` with no material findings; M2 closed.
 - 2026-07-08: M3 implemented generated-asset manifest schema, prompt placement, overlay metadata, fixture-backed asset validation, alt-text validation, image-size check mode, device-behavior deferral validation, and content validation workflow.
+- 2026-07-08: M3 code-review r1 recorded `changes-requested` with finding CR-M3-001; M3 requires review-resolution.
 
 ## Decision log
 
@@ -342,4 +343,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for code-review M3.
+- Ready for review-resolution M3.
