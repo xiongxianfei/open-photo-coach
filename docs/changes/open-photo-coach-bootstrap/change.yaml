@@ -1,13 +1,13 @@
 change_id: open-photo-coach-bootstrap
 title: Bootstrap OpenPhotoCoach
-status: active
+status: complete
 proposal: docs/proposals/2026-07-08-open-photo-coach-bootstrap.md
 spec: specs/open-photo-coach-bootstrap.md
 architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M5
-current_stage: pr
+current_stage: complete
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -194,3 +194,11 @@ verify:
     - command: repository file scan for files larger than 250 KB outside .git and .agents
       result: passed
       evidence: No oversized repository files were found.
+pr:
+  status: opened
+  url: https://github.com/xiongxianfei/open-photo-coach/pull/1
+  branch_ready_source: docs/changes/open-photo-coach-bootstrap/verify-report.md
+  pr_body_ready: true
+  pr_open_ready: true
+  hosted_ci_status: passed
+  hosted_ci_evidence: https://github.com/xiongxianfei/open-photo-coach/actions/runs/28981419287/job/86000832198

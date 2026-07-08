@@ -2,9 +2,9 @@
 
 ## Status
 
-- Status: active
-- Plan lifecycle state: active
-- Terminal disposition: not-applicable
+- Status: done
+- Plan lifecycle state: done
+- Terminal disposition: pr-opened
 
 ## Purpose / big picture
 
@@ -52,9 +52,9 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - Last reviewed milestone: M5
 - Review status: final holistic code-review r1 clean-with-notes
 - Remaining in-scope implementation milestones: none
-- Next stage: pr
-- Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: PR handoff has not closed.
+- Next stage: none
+- Final closeout readiness: complete
+- Reason final closeout is or is not ready: PR handoff opened https://github.com/xiongxianfei/open-photo-coach/pull/1 and hosted validation passed.
 
 ## Milestones
 
@@ -322,6 +322,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: Explain-change refreshed `docs/changes/open-photo-coach-bootstrap/explain-change.md` from the final reviewed diff and handed off to verify.
 - 2026-07-08: CI-maintenance reviewed `.github/workflows/validate-content.yml` with no findings.
 - 2026-07-08: Verify completed with local branch-ready evidence and handed off to PR.
+- 2026-07-08: PR handoff opened https://github.com/xiongxianfei/open-photo-coach/pull/1, hosted validation passed, and completed the bootstrap workflow.
 
 ## Decision log
 
@@ -384,9 +385,9 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ## Outcome and retrospective
 
-- To be filled after lifecycle closeout.
+- Bootstrap workflow completed with PR https://github.com/xiongxianfei/open-photo-coach/pull/1.
 
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for PR handoff.
+- PR handoff complete.

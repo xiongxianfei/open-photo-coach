@@ -2,9 +2,7 @@
 
 ## Active
 
-| Plan | State | Current milestone | Next stage |
-|---|---|---|---|
-| [OpenPhotoCoach Bootstrap](plans/2026-07-08-open-photo-coach-bootstrap.md) | active | M5 closed | pr |
+None.
 
 ## Blocked
 
@@ -12,4 +10,6 @@ None.
 
 ## Done (recent)
 
-None.
+| Plan | State | Result |
+|---|---|---|
+| [OpenPhotoCoach Bootstrap](plans/2026-07-08-open-photo-coach-bootstrap.md) | done | PR opened: https://github.com/xiongxianfei/open-photo-coach/pull/1 |
