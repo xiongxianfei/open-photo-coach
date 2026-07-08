@@ -48,11 +48,11 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Current Handoff Summary
 
 - Current milestone: M3
-- Current milestone state: planned
+- Current milestone state: review-requested
 - Last reviewed milestone: M2
 - Review status: code-review M2 clean-with-notes
 - Remaining in-scope implementation milestones: M3, M4, M5
-- Next stage: implement M3
+- Next stage: code-review M3
 - Final closeout readiness: not-ready
 - Reason final closeout is or is not ready: M3, M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not happened.
 
@@ -137,7 +137,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M3. Generated Asset Metadata and Validation
 
-- Milestone state: planned
+- Milestone state: review-requested
 - Goal: Add generated-asset manifests, prompt traceability, overlay metadata, and validation scripts.
 - Requirements: R7, R8, R9, R10, R11, R14, R15
 - Files/components likely touched:
@@ -296,6 +296,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M1 code-review r1 recorded `clean-with-notes` with no material findings; M1 closed.
 - 2026-07-08: M2 implemented curriculum, technique index, device profiles, ten lesson shells, and lesson validation.
 - 2026-07-08: M2 code-review r1 recorded `clean-with-notes` with no material findings; M2 closed.
+- 2026-07-08: M3 implemented generated-asset manifest schema, prompt placement, overlay metadata, fixture-backed asset validation, alt-text validation, image-size check mode, device-behavior deferral validation, and content validation workflow.
 
 ## Decision log
 
@@ -305,11 +306,13 @@ The plan assumes generated image files will be small, compressed, and stored dir
 | 2026-07-08 | Put validation before seed lessons. | Generated assets and lessons should be checked by contract before content expands. | Writing seed content first was rejected because it would rely on manual consistency. |
 | 2026-07-08 | Keep M1 validation in one repository-health script. | M1 only covers repository identity, licensing, contribution guidance, and forbidden first-release surfaces. | Adding lesson or asset validators in M1 was rejected because those belong to later milestones. |
 | 2026-07-08 | Use JSON-compatible YAML for M2 metadata. | It preserves the accepted `.yaml` surfaces without adding a YAML parser dependency in the bootstrap slice. | Adding PyYAML or a custom full YAML parser in M2 was rejected as unnecessary. |
+| 2026-07-08 | Keep M3 asset validation fixture-backed. | Invalid generated-asset cases need durable proof without adding real photos, upload flows, or app code. | Relying only on the empty first manifest was rejected as too weak. |
 
 ## Surprises and discoveries
 
 - The template README and contributor files were generic enough that the repository-health validator caught missing scope markers before implementation.
 - The M2 content model can stay dependency-free by treating initial `.yaml` files as JSON-compatible YAML.
+- Repository-health validation must ignore `tests/` fixtures because M3 deliberately includes forbidden-path fixtures for asset validation.
 
 ## Validation notes
 
@@ -320,6 +323,17 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: `python -m py_compile scripts/validate_lessons.py` passed.
 - 2026-07-08: `python scripts/validate_lessons.py` passed with `Lesson validation passed: M2 content model and curriculum checks satisfied.`
 - 2026-07-08: `python scripts/validate_repo_health.py` passed after M2.
+- 2026-07-08: `python scripts/check_asset_manifest.py` failed before M3 metadata implementation as expected, detecting missing manifest and fixtures.
+- 2026-07-08: `python scripts/check_alt_text.py` failed before M3 metadata implementation as expected, detecting missing manifest.
+- 2026-07-08: `python scripts/optimize_images.py --check` failed before M3 metadata implementation as expected, detecting missing generated asset directory.
+- 2026-07-08: `python scripts/validate_lessons.py` failed before M3 lesson validation update as expected, detecting missing `device_behavior_dependency`.
+- 2026-07-08: `python -m py_compile scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py scripts/validate_repo_health.py` passed.
+- 2026-07-08: `python scripts/check_asset_manifest.py` passed.
+- 2026-07-08: `python scripts/check_alt_text.py` passed.
+- 2026-07-08: `python scripts/optimize_images.py --check` passed.
+- 2026-07-08: `python scripts/validate_lessons.py` passed after M3.
+- 2026-07-08: `python scripts/validate_repo_health.py` passed after M3.
+- 2026-07-08: Temporary negative proof confirmed missing prompt, real-capture wording, forbidden real-photo path, oversized generated asset, weak alt text, and non-deferred device-behavior lessons fail validation.
 
 ## Outcome and retrospective
 
@@ -328,4 +342,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for implement M3.
+- Ready for code-review M3.

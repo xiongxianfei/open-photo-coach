@@ -18,6 +18,7 @@
     "Adding a frame when the scene is already busy."
   ],
   "review_status": "draft",
+  "device_behavior_dependency": false,
   "device_notes": [
     {
       "device_profile": "phone",

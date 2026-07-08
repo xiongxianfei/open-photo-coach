@@ -18,6 +18,7 @@
     "Waiting for golden hour when shade would solve the problem."
   ],
   "review_status": "draft",
+  "device_behavior_dependency": false,
   "device_notes": [
     {
       "device_profile": "phone",

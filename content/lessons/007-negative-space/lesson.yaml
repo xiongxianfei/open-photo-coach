@@ -18,6 +18,7 @@
     "Using negative space when context is needed."
   ],
   "review_status": "draft",
+  "device_behavior_dependency": false,
   "device_notes": [
     {
       "device_profile": "phone",

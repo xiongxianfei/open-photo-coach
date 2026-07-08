@@ -1,0 +1,23 @@
+{
+  "manifest_schema_version": 1,
+  "settings": {
+    "max_generated_asset_bytes": 250000,
+    "allowed_source_types": [
+      "generated"
+    ],
+    "content_license": "CC BY 4.0"
+  },
+  "assets": [],
+  "overlays": [
+    {
+      "id": "overlay-schema-placeholder",
+      "file_path": "assets/overlays/overlay-schema-placeholder.json",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ],
+      "alt_text": "Overlay metadata placeholder showing how a future composition frame overlay explains subject placement.",
+      "text_equivalent": "Future overlays must describe the composition, subject emphasis, and frame guidance in text, not only with color or lines.",
+      "review_status": "draft"
+    }
+  ]
+}

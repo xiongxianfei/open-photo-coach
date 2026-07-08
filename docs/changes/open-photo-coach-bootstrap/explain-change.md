@@ -53,3 +53,35 @@ After the content model was added, these checks passed:
 - `python -m py_compile scripts/validate_lessons.py`
 - `python scripts/validate_lessons.py`
 - `python scripts/validate_repo_health.py`
+
+## M3 Rationale
+
+M3 adds generated-asset governance without adding seed generated teaching images yet.
+The milestone covers R7, R8, R9, R10, R11, R14, and R15:
+
+- `assets/manifests/assets.yaml` defines generated-asset settings, direct-Git size threshold, and overlay metadata.
+- `assets/generated/`, `assets/overlays/`, and `assets/thumbnails/` establish tracked storage locations.
+- `content/lessons/002-rule-of-thirds/prompts/README.md` documents prompt placement before concrete prompt files arrive in M4.
+- `scripts/check_asset_manifest.py` validates generated source type, prompt references, provenance notes, CC BY 4.0 license notes, review status, labels, real-capture wording, forbidden storage paths, and file-size threshold.
+- `scripts/check_alt_text.py` validates educational alt text and text equivalents for assets and overlays.
+- `scripts/optimize_images.py --check` validates generated image file sizes in check-only mode.
+- `scripts/validate_lessons.py` now rejects device-behavior-dependent lessons unless they are deferred.
+- `.github/workflows/validate-content.yml` wires repository, lesson, asset, alt-text, and image-size validation into GitHub Actions without secrets.
+
+M3 uses durable fixture cases under `tests/fixtures/m3/asset-manifest/` so invalid generated-asset cases are checked without adding real photos, upload flows, or app code.
+Repository-health validation ignores `tests/` because forbidden-path fixtures intentionally include rejected paths; asset validation owns those fixture assertions.
+
+## M3 Validation
+
+The M3 validators were added before the manifest, directories, and updated lesson fields existed.
+They failed as expected on missing M3 surfaces.
+After implementation, these checks passed:
+
+- `python -m py_compile scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py scripts/validate_repo_health.py`
+- `python scripts/check_asset_manifest.py`
+- `python scripts/check_alt_text.py`
+- `python scripts/optimize_images.py --check`
+- `python scripts/validate_lessons.py`
+- `python scripts/validate_repo_health.py`
+
+Temporary negative proof also confirmed that asset-manifest fixtures reject invalid cases, oversized generated files fail image-size checks, weak alt text fails, and device-behavior lessons must be deferred.

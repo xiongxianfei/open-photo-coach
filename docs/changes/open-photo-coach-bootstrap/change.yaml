@@ -7,7 +7,7 @@ architecture: docs/architecture/system/architecture.md
 plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
 test_spec: specs/open-photo-coach-bootstrap.test.md
 current_milestone: M3
-current_stage: implement
+current_stage: code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -51,4 +51,35 @@ implementation:
       status: clean-with-notes
       findings: none
   M3:
-    status: planned
+    status: review-requested
+    validation:
+      - command: python scripts/check_asset_manifest.py
+        result: failed-before-implementation
+        evidence: Missing asset manifest and M3 asset-manifest fixtures detected before M3 implementation.
+      - command: python scripts/check_alt_text.py
+        result: failed-before-implementation
+        evidence: Missing asset manifest detected before M3 implementation.
+      - command: python scripts/optimize_images.py --check
+        result: failed-before-implementation
+        evidence: Missing generated asset directory detected before M3 implementation.
+      - command: python scripts/validate_lessons.py
+        result: failed-before-implementation
+        evidence: Missing device_behavior_dependency field detected before M3 lesson validation update.
+      - command: python -m py_compile scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py scripts/validate_repo_health.py
+        result: passed
+        evidence: M3 validation scripts compiled successfully.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Generated-asset metadata checks and fixture expectations satisfied.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Educational alt-text checks satisfied.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: No generated image files are present before M4 seed assets; check mode passed.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson validation passed with device-behavior deferral field.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Repository health remained satisfied after M3.

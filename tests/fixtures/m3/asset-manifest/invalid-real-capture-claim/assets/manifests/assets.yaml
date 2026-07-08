@@ -1,0 +1,22 @@
+{
+  "settings": {
+    "max_generated_asset_bytes": 250000
+  },
+  "assets": [
+    {
+      "id": "real-capture-claim",
+      "source_type": "generated",
+      "file_path": "assets/generated/real-capture-claim.png",
+      "prompt_reference": "content/lessons/002-rule-of-thirds/prompts/real-capture-claim.md",
+      "provenance_notes": "Generated educational example described as a real phone capture.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "draft",
+      "alt_text": "Generated educational composition example showing subject placement in the frame.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ]
+    }
+  ],
+  "overlays": []
+}

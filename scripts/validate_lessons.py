@@ -25,6 +25,7 @@ REQUIRED_LESSON_FIELDS = [
     "self_check_rubric",
     "common_mistakes",
     "review_status",
+    "device_behavior_dependency",
 ]
 
 REQUIRED_V1_TECHNIQUES = [
@@ -190,6 +191,8 @@ def validate_lesson(
         fail(errors, "LESSON_REVIEW_STATUS", f"{lesson_yaml.relative_to(ROOT)} has invalid review_status")
     if known_techniques and lesson.get("technique") not in known_techniques:
         fail(errors, "LESSON_TECHNIQUE", f"{lesson_yaml.relative_to(ROOT)} references unknown technique")
+    if lesson.get("device_behavior_dependency") is True and lesson.get("review_status") != "deferred":
+        fail(errors, "DEVICE_BEHAVIOR_DEFERRAL", f"{lesson_yaml.relative_to(ROOT)} must be deferred until a real-sample policy exists")
 
     device_notes = lesson.get("device_notes")
     if not isinstance(device_notes, list) or not device_notes:

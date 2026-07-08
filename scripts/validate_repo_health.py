@@ -54,7 +54,7 @@ def contains(text: str, needle: str) -> bool:
 
 
 def iter_repo_files() -> list[Path]:
-    ignored_roots = {".git", ".agents"}
+    ignored_roots = {".git", ".agents", "tests"}
     files: list[Path] = []
     for path in ROOT.rglob("*"):
         if any(part in ignored_roots for part in path.relative_to(ROOT).parts):

@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "max_generated_asset_bytes": 250000
+  },
+  "assets": [
+    {
+      "id": "valid-generated-rule-thirds",
+      "source_type": "generated",
+      "file_path": "assets/generated/valid-generated-rule-thirds.png",
+      "prompt_reference": "content/lessons/002-rule-of-thirds/prompts/valid-generated-rule-thirds.md",
+      "provenance_notes": "Generated educational example for controlled rule-of-thirds instruction.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "draft",
+      "alt_text": "Generated educational composition example showing subject placement near a rule-of-thirds frame intersection.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ]
+    }
+  ],
+  "overlays": [
+    {
+      "id": "valid-rule-thirds-overlay",
+      "file_path": "assets/overlays/valid-rule-thirds-overlay.json",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ],
+      "alt_text": "Overlay showing the frame grid and subject placement for a composition lesson.",
+      "text_equivalent": "The overlay marks a rule-of-thirds grid and explains that the subject sits near an intersection.",
+      "review_status": "draft"
+    }
+  ]
+}
