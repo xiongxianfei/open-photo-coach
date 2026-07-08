@@ -14,3 +14,4 @@
 | 2026-07-08 | code-review M2 r1 | `docs/changes/open-photo-coach-bootstrap/reviews/code-review-m2-r1.md` | clean-with-notes | none | M2 content model and curriculum index review closed; ready for implement M3. |
 | 2026-07-08 | code-review M3 r1 | `docs/changes/open-photo-coach-bootstrap/reviews/code-review-m3-r1.md` | changes-requested | CR-M3-001 | M3 weakens secret scanning for test files; review-resolution required before re-review. |
 | 2026-07-08 | code-review M3 r2 | `docs/changes/open-photo-coach-bootstrap/reviews/code-review-m3-r2.md` | clean-with-notes | none; CR-M3-001 resolved | M3 review-resolution rerun closed; ready for implement M4. |
+| 2026-07-08 | code-review M4 r1 | `docs/changes/open-photo-coach-bootstrap/reviews/code-review-m4-r1.md` | changes-requested | CR-M4-001 | M4 test spec command mapping attaches CMD6 to earlier milestone tests; review-resolution required. |

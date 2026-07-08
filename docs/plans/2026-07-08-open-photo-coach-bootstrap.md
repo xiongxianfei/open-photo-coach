@@ -48,13 +48,13 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Current Handoff Summary
 
 - Current milestone: M4
-- Current milestone state: review-requested
-- Last reviewed milestone: M3
-- Review status: code-review M3 r2 clean-with-notes; CR-M3-001 resolved
+- Current milestone state: resolution-needed
+- Last reviewed milestone: M4
+- Review status: code-review M4 changes-requested; CR-M4-001 open
 - Remaining in-scope implementation milestones: M4, M5
-- Next stage: code-review M4
+- Next stage: review-resolution M4
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M4 requires code-review, and M5, final holistic code-review, explain-change, verify, and PR handoff have not closed.
+- Reason final closeout is or is not ready: CR-M4-001 is open, and M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not closed.
 
 ## Milestones
 
@@ -185,7 +185,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M4. Seed Lessons and Generated Teaching Assets
 
-- Milestone state: review-requested
+- Milestone state: resolution-needed
 - Goal: Add a small complete lesson set that proves the model without creating a full curriculum.
 - Requirements: R5, R6, R7, R8, R14
 - Files/components likely touched:
@@ -303,6 +303,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M3 review-resolution implemented CR-M3-001 by splitting forbidden-surface fixture filtering from secret scanning and adding direct fixture proof for a secret-like value under `tests/`; M3 returned to `review-requested`.
 - 2026-07-08: M3 code-review r2 recorded `clean-with-notes`; CR-M3-001 resolved and M3 closed.
 - 2026-07-08: M4 implemented three complete seed lessons, six generated educational PNG placeholders, prompt references, overlay metadata, and seed lesson validation.
+- 2026-07-08: M4 code-review r1 recorded `changes-requested` with finding CR-M4-001; M4 requires review-resolution.
 
 ## Decision log
 
@@ -362,4 +363,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for code-review M4.
+- Ready for review-resolution M4.
