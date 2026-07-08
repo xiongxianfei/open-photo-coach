@@ -1,0 +1,12 @@
+# Review Log: open-photo-coach-bootstrap
+
+| Date | Review | Artifact | Status | Findings | Notes |
+|---|---|---|---|---|---|
+| 2026-07-08 | proposal-review r1 | `docs/changes/open-photo-coach-bootstrap/reviews/proposal-review-r1.md` | changes-requested | PR-001, PR-002 | Proposal direction fits vision, but governance handling and do-nothing option need revision before acceptance. |
+| 2026-07-08 | proposal-review r1 resolution | `docs/changes/open-photo-coach-bootstrap/review-resolution.md` | resolved | PR-001, PR-002 | Proposal revised to scope PR review as normal GitHub practice and add the do-nothing option. |
+| 2026-07-08 | proposal-review r2 | `docs/changes/open-photo-coach-bootstrap/reviews/proposal-review-r2.md` | approved | none | Prior findings are resolved; proposal is ready for owner acceptance before spec. |
+| 2026-07-08 | owner acceptance | `docs/proposals/2026-07-08-open-photo-coach-bootstrap.md` | accepted | none | Owner approved the proposal and it is ready for specification. |
+| 2026-07-08 | spec-review r1 | `docs/changes/open-photo-coach-bootstrap/reviews/spec-review-r1.md` | approved | none | Spec is approved; architecture assessment recorded as required. |
+| 2026-07-08 | architecture-review r1 | `docs/changes/open-photo-coach-bootstrap/reviews/architecture-review-r1.md` | approved | none | Canonical architecture package approved and ready for planning. |
+| 2026-07-08 | plan-review r1 | `docs/changes/open-photo-coach-bootstrap/reviews/plan-review-r1.md` | approved | none | Plan approved and ready for test-spec. |
+| 2026-07-08 | test-spec-review r1 | `docs/changes/open-photo-coach-bootstrap/reviews/test-spec-review-r1.md` | approved | none | Test spec approved and implementation handoff is allowed. |

@@ -1,0 +1,322 @@
+# OpenPhotoCoach Bootstrap Plan
+
+## Status
+
+- Status: active
+- Plan lifecycle state: active
+- Terminal disposition: not-applicable
+
+## Purpose / big picture
+
+This plan sequences the accepted OpenPhotoCoach bootstrap into reviewable implementation milestones.
+It keeps repository health, content contracts, generated-asset traceability, validation, and seed lessons separated so each slice can be implemented and reviewed safely.
+
+## Source artifacts
+
+- Proposal: `docs/proposals/2026-07-08-open-photo-coach-bootstrap.md`
+- Spec: `specs/open-photo-coach-bootstrap.md`
+- Architecture: `docs/architecture/system/architecture.md`
+- Test spec: `specs/open-photo-coach-bootstrap.test.md`
+
+## Context and orientation
+
+The repository is currently a template plus accepted lifecycle artifacts.
+The first public release is documentation-only.
+There is no app, backend, upload surface, public site, real-phone sample library, or production image-generation automation.
+
+Generated teaching images are allowed only as tracked educational assets with prompt and metadata traceability.
+The plan assumes generated image files will be small, compressed, and stored directly in Git.
+
+## Non-goals
+
+- Build a production app, static site, backend, upload flow, or AI critique flow.
+- Store real phone photos in the first repository slice.
+- Add professional-camera lessons in V1.
+- Generate the full image set before the content model and validation surfaces exist.
+- Perform brand or trademark review.
+
+## Requirements covered
+
+| Requirement | Milestone |
+|---|---|
+| R1, R2, R3, R4, R16, R17 | M1 |
+| R5, R6, R12, R13 | M2 |
+| R7, R8, R9, R10, R11, R14, R15 | M3 |
+| R5, R6, R7, R8, R14 | M4 |
+| R1-R17 | M5 |
+
+## Current Handoff Summary
+
+- Current milestone: M1
+- Current milestone state: review-requested
+- Last reviewed milestone: test-spec
+- Review status: test-spec-review approved
+- Remaining in-scope implementation milestones: M1 pending code-review, M2, M3, M4, M5
+- Next stage: code-review M1
+- Final closeout readiness: not-ready
+- Reason final closeout is or is not ready: implementation, code review, explain-change, verify, and PR handoff have not happened.
+
+## Milestones
+
+### M1. Repository Health and Licensing
+
+- Milestone state: review-requested
+- Goal: Establish the documentation-only repository foundation, licenses, and contributor-facing guidance.
+- Requirements: R1, R2, R3, R4, R16, R17
+- Files/components likely touched:
+  - `README.md`
+  - `LICENSE`
+  - `CONTENT_LICENSE.md`
+  - `CONTRIBUTING.md`
+  - `CODE_OF_CONDUCT.md`
+  - `SECURITY.md`
+  - `.github/ISSUE_TEMPLATE/`
+- Dependencies:
+  - Accepted proposal and approved spec.
+- Tests to add/update:
+  - Repository-health validation for required files and license markers.
+- Implementation steps:
+  - Replace remaining template README content with OpenPhotoCoach bootstrap content.
+  - Add Apache-2.0 code license.
+  - Add CC BY 4.0 content license summary.
+  - Add contribution and security guidance that names normal GitHub review before merging teaching-content pull requests.
+  - Add issue templates for lesson requests, generated-image quality issues, and bugs.
+- Validation commands:
+  - `python scripts/validate_repo_health.py`
+- Expected observable result: A reviewer can identify the project, licensing, contribution path, and documentation-only first release from repository files.
+- Commit message: `M1: establish repository health and licensing`
+- Milestone closeout:
+  - validation passed
+  - progress updated
+  - decision log updated if needed
+  - validation notes updated
+  - milestone committed
+- Risks:
+  - License wording may overpromise legal coverage.
+- Rollback/recovery:
+  - Revert repository health files and revise wording before reattempting.
+
+### M2. Content Model and Curriculum Index
+
+- Milestone state: planned
+- Goal: Add the first content schema surfaces, curriculum index, technique index, device profiles, and V1 lesson shells.
+- Requirements: R5, R6, R12, R13
+- Files/components likely touched:
+  - `content/curriculum.yaml`
+  - `content/techniques.yaml`
+  - `content/device-profiles.yaml`
+  - `content/lessons/*/lesson.md`
+  - `content/lessons/*/lesson.yaml`
+  - `content/lessons/*/exercises.md`
+  - `content/lessons/*/rubric.md`
+  - `content/lessons/*/annotations.yaml`
+- Dependencies:
+  - M1 repository foundation.
+- Tests to add/update:
+  - Lesson schema validation.
+  - Duplicate lesson ID validation.
+- Implementation steps:
+  - Define V1 curriculum entries for the ten accepted lessons.
+  - Add phone and future-device profile structure.
+  - Add translation-ready fields without operational translation content.
+  - Add lesson shells with required metadata fields.
+- Validation commands:
+  - `python scripts/validate_lessons.py`
+- Expected observable result: A reviewer can inspect curriculum and lesson metadata and find required fields and V1 scope.
+- Commit message: `M2: add content model and curriculum index`
+- Milestone closeout:
+  - validation passed
+  - progress updated
+  - decision log updated if needed
+  - validation notes updated
+  - milestone committed
+- Risks:
+  - Schema may become too broad before seed content proves it.
+- Rollback/recovery:
+  - Narrow optional fields and keep only spec-required lesson metadata.
+
+### M3. Generated Asset Metadata and Validation
+
+- Milestone state: planned
+- Goal: Add generated-asset manifests, prompt traceability, overlay metadata, and validation scripts.
+- Requirements: R7, R8, R9, R10, R11, R14, R15
+- Files/components likely touched:
+  - `assets/generated/`
+  - `assets/overlays/`
+  - `assets/thumbnails/`
+  - `assets/manifests/assets.yaml`
+  - `content/lessons/*/prompts/`
+  - `scripts/validate_lessons.py`
+  - `scripts/check_alt_text.py`
+  - `scripts/check_asset_manifest.py`
+  - `scripts/optimize_images.py`
+  - `.github/workflows/validate-content.yml`
+- Dependencies:
+  - M2 content model.
+- Tests to add/update:
+  - Generated-asset metadata validation.
+  - Prompt-reference validation.
+  - Alt-text validation.
+  - Generated-image source-label validation.
+  - Excluded-surface validation for uploads, AI critique, face analysis, and real phone samples.
+  - File-size validation with an explicit threshold.
+- Implementation steps:
+  - Define asset manifest format.
+  - Define prompt file placement and references.
+  - Add scripts for lesson, asset, alt text, and size checks.
+  - Add GitHub workflow entry point for validation.
+  - Define generated-asset size threshold in validation configuration.
+- Validation commands:
+  - `python scripts/check_asset_manifest.py`
+  - `python scripts/check_alt_text.py`
+  - `python scripts/validate_lessons.py`
+- Expected observable result: Invalid generated-asset references, missing alt text, broken prompts, forbidden surfaces, and oversized generated assets fail validation.
+- Commit message: `M3: add generated asset validation`
+- Milestone closeout:
+  - validation passed
+  - progress updated
+  - decision log updated if needed
+  - validation notes updated
+  - milestone committed
+- Risks:
+  - Validation may rely on assumptions not represented in schema.
+- Rollback/recovery:
+  - Add fixtures and tighten validation to schema-owned fields only.
+
+### M4. Seed Lessons and Generated Teaching Assets
+
+- Milestone state: planned
+- Goal: Add a small complete lesson set that proves the model without creating a full curriculum.
+- Requirements: R5, R6, R7, R8, R14
+- Files/components likely touched:
+  - `content/lessons/001-clean-lens-focus-exposure/`
+  - `content/lessons/002-rule-of-thirds/`
+  - `content/lessons/003-center-composition-symmetry/`
+  - `assets/generated/`
+  - `assets/overlays/`
+  - `assets/manifests/assets.yaml`
+- Dependencies:
+  - M2 content model.
+  - M3 generated-asset validation.
+- Tests to add/update:
+  - Validation fixtures for complete lessons and rejected generated-image metadata.
+- Implementation steps:
+  - Add three complete starter lessons from the V1 curriculum.
+  - Add generated-image prompts and placeholder or generated assets only after metadata is ready.
+  - Add overlays and alt text for each image example.
+  - Mark review status for each teaching asset.
+- Validation commands:
+  - `python scripts/validate_lessons.py`
+  - `python scripts/check_asset_manifest.py`
+  - `python scripts/check_alt_text.py`
+- Expected observable result: A reviewer can inspect complete lessons that satisfy the learning loop and generated-asset metadata contract.
+- Commit message: `M4: add seed lessons and teaching assets`
+- Milestone closeout:
+  - validation passed
+  - progress updated
+  - decision log updated if needed
+  - validation notes updated
+  - milestone committed
+- Risks:
+  - Seed lessons may be visually incomplete if generated assets are delayed.
+- Rollback/recovery:
+  - Keep lesson shells and defer image files while retaining prompt and metadata validation.
+
+### M5. Documentation Release Readiness
+
+- Milestone state: planned
+- Goal: Ensure the documentation-only repository is internally coherent and ready for final lifecycle closeout.
+- Requirements: R1-R17
+- Files/components likely touched:
+  - `README.md`
+  - `docs/`
+  - `content/`
+  - `assets/`
+  - `scripts/`
+  - `.github/`
+- Dependencies:
+  - M1 through M4.
+- Tests to add/update:
+  - End-to-end content validation command.
+  - Link and repository health validation.
+- Implementation steps:
+  - Run the complete validation set.
+  - Update documentation that describes the first-release scope and non-goals.
+  - Confirm no app, upload, critique, real-photo, or site surfaces exist.
+  - Confirm plan and lifecycle records are ready for explain-change and verify.
+- Validation commands:
+  - `python scripts/validate_repo_health.py`
+  - `python scripts/validate_lessons.py`
+  - `python scripts/check_asset_manifest.py`
+  - `python scripts/check_alt_text.py`
+- Expected observable result: The repository can be reviewed as a coherent documentation-only OpenPhotoCoach bootstrap.
+- Commit message: `M5: prepare documentation release readiness`
+- Milestone closeout:
+  - validation passed
+  - progress updated
+  - decision log updated if needed
+  - validation notes updated
+  - milestone committed
+- Risks:
+  - Final validation may expose cross-milestone inconsistencies.
+- Rollback/recovery:
+  - Reopen the affected milestone and rerun validation after correction.
+
+## Validation plan
+
+- `python scripts/validate_repo_health.py`: required repository files, license surfaces, and excluded first-release surfaces.
+- `python scripts/validate_lessons.py`: lesson schema, stable IDs, curriculum references, device profiles, and required lesson fields.
+- `python scripts/check_asset_manifest.py`: generated-asset source type, prompt references, license notes, provenance notes, review status, file paths, and file-size threshold.
+- `python scripts/check_alt_text.py`: educational alt text for images and overlays.
+- Manual review: confirm generated examples are labeled and not presented as real phone captures.
+
+## Risks and recovery
+
+- Risk: generated images stored directly in Git make the repository too large.
+  - Recovery: reject large originals, optimize images, reduce lesson asset count, or defer assets.
+- Risk: validation scripts diverge from schema expectations.
+  - Recovery: add fixtures and make schemas the source for validation fields.
+- Risk: documentation-only scope is accidentally expanded into app or upload work.
+  - Recovery: remove out-of-scope surfaces and update validation to catch them.
+- Risk: first lesson scope becomes too broad.
+  - Recovery: keep only three complete seed lessons and leave remaining V1 entries as curriculum index records.
+
+## Dependencies
+
+- Proposal accepted and proposal-review r2 approved.
+- Spec approved and spec-review r1 approved.
+- Architecture approved and architecture-review r1 approved.
+- Test specification authored and test-spec-review r1 approved.
+
+## Progress
+
+- 2026-07-08: Plan created from accepted proposal, approved spec, and approved architecture.
+- 2026-07-08: Test specification reviewed and approved for implementation handoff.
+- 2026-07-08: M1 implemented repository health, licensing, contribution guidance, issue templates, and repository-health validation.
+
+## Decision log
+
+| Date | Decision | Reason | Alternatives rejected |
+| --- | --- | --- | --- |
+| 2026-07-08 | Split work into five milestones. | Repository health, schema, validation, seed content, and release readiness have different review surfaces and failure modes. | One large bootstrap milestone was rejected as too broad. |
+| 2026-07-08 | Put validation before seed lessons. | Generated assets and lessons should be checked by contract before content expands. | Writing seed content first was rejected because it would rely on manual consistency. |
+| 2026-07-08 | Keep M1 validation in one repository-health script. | M1 only covers repository identity, licensing, contribution guidance, and forbidden first-release surfaces. | Adding lesson or asset validators in M1 was rejected because those belong to later milestones. |
+
+## Surprises and discoveries
+
+- The template README and contributor files were generic enough that the repository-health validator caught missing scope markers before implementation.
+
+## Validation notes
+
+- 2026-07-08: `python scripts/validate_repo_health.py` failed before implementation as expected, detecting missing M1 files and template wording.
+- 2026-07-08: `python -m py_compile scripts/validate_repo_health.py` passed.
+- 2026-07-08: `python scripts/validate_repo_health.py` passed with `Repository health validation passed: M1 checks discovered and satisfied.`
+
+## Outcome and retrospective
+
+- To be filled after lifecycle closeout.
+
+## Readiness
+
+- See `Current Handoff Summary`.
+- Ready for code-review M1.

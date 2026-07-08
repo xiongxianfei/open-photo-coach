@@ -1,14 +1,21 @@
 # Security Policy
 
-## Reporting a vulnerability
+OpenPhotoCoach does not collect, store, or process user photos in the first release.
+The first repository slice is documentation-only and should not include API keys, image-generation secrets, upload services, backends, or personalized critique workflows.
 
-Please do not report security vulnerabilities in public issues.
+## Reporting a Vulnerability
 
-Send reports to `<SECURITY_EMAIL>` and include:
+Please do not report security vulnerabilities in public issues if the report contains sensitive details.
 
-- affected version or commit
-- reproduction steps
-- potential impact
-- suggested mitigation, if known
+Send the report through the repository's private security reporting channel if enabled, or contact a maintainer privately.
+Include:
 
-Maintainers will acknowledge the report and follow up as appropriate.
+- affected file or commit;
+- reproduction steps;
+- potential impact;
+- suggested mitigation, if known.
+
+## Secrets
+
+Do not commit API keys or generated-image service credentials.
+Future automation that requires secrets must use explicitly approved GitHub Actions secrets.

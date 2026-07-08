@@ -1,0 +1,13 @@
+C4Context
+  title OpenPhotoCoach Bootstrap - System Context
+
+  Person(learner, "Phone photography learner", "Reads lessons and practices with their own phone")
+  Person(contributor, "Contributor", "Authors lessons, prompts, overlays, and generated teaching assets")
+  Person(maintainer, "Maintainer / reviewer", "Reviews content quality, metadata, accessibility, and validation output")
+  System(repo, "OpenPhotoCoach repository", "Documentation-first photography learning content system")
+  System_Ext(github, "GitHub", "Repository hosting, pull requests, and validation workflows")
+
+  Rel(learner, repo, "Reads lessons")
+  Rel(contributor, repo, "Contributes content")
+  Rel(maintainer, repo, "Reviews and maintains")
+  Rel(repo, github, "Hosted and validated on")

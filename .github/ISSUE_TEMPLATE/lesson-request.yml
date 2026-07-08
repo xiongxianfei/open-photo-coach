@@ -1,0 +1,27 @@
+name: OpenPhotoCoach lesson request
+description: Suggest a phone-first photography lesson or practice drill.
+title: "[Lesson]: "
+labels:
+  - lesson
+body:
+  - type: textarea
+    id: learner-need
+    attributes:
+      label: Learner need
+      description: What should an OpenPhotoCoach learner be able to see, choose, or explain after this lesson?
+    validations:
+      required: true
+  - type: textarea
+    id: phone-action
+    attributes:
+      label: Phone action
+      description: What practical phone action should the lesson teach?
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This is documentation-only and does not require user uploads, AI critique, real phone photo storage, or an app.
+          required: true

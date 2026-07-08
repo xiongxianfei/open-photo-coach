@@ -1,0 +1,29 @@
+change_id: open-photo-coach-bootstrap
+title: Bootstrap OpenPhotoCoach
+status: active
+proposal: docs/proposals/2026-07-08-open-photo-coach-bootstrap.md
+spec: specs/open-photo-coach-bootstrap.md
+architecture: docs/architecture/system/architecture.md
+plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
+test_spec: specs/open-photo-coach-bootstrap.test.md
+current_milestone: M1
+current_stage: code-review
+review_status:
+  proposal_review: approved
+  spec_review: approved
+  architecture_review: approved
+  plan_review: approved
+  test_spec_review: approved
+implementation:
+  M1:
+    status: review-requested
+    validation:
+      - command: python scripts/validate_repo_health.py
+        result: failed-before-implementation
+        evidence: Missing M1 files and template wording detected before repository-health implementation.
+      - command: python -m py_compile scripts/validate_repo_health.py
+        result: passed
+        evidence: Validator syntax check completed successfully.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: M1 repository-health checks discovered and satisfied.
