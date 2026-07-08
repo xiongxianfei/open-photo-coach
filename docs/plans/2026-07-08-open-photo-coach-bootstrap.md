@@ -47,14 +47,14 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ## Current Handoff Summary
 
-- Current milestone: M4
-- Current milestone state: review-requested
+- Current milestone: M5
+- Current milestone state: planned
 - Last reviewed milestone: M4
-- Review status: CR-M4-001 implemented; code-review M4 rerun requested
-- Remaining in-scope implementation milestones: M4, M5
-- Next stage: code-review M4 rerun
+- Review status: code-review M4 r2 clean-with-notes; CR-M4-001 resolved
+- Remaining in-scope implementation milestones: M5
+- Next stage: implement M5
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: CR-M4-001 requires code-review rerun, and M4, M5, final holistic code-review, explain-change, verify, and PR handoff have not closed.
+- Reason final closeout is or is not ready: M5, final holistic code-review, explain-change, verify, and PR handoff have not closed.
 
 ## Milestones
 
@@ -185,7 +185,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 
 ### M4. Seed Lessons and Generated Teaching Assets
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Add a small complete lesson set that proves the model without creating a full curriculum.
 - Requirements: R5, R6, R7, R8, R14
 - Files/components likely touched:
@@ -305,6 +305,7 @@ The plan assumes generated image files will be small, compressed, and stored dir
 - 2026-07-08: M4 implemented three complete seed lessons, six generated educational PNG placeholders, prompt references, overlay metadata, and seed lesson validation.
 - 2026-07-08: M4 code-review r1 recorded `changes-requested` with finding CR-M4-001; M4 requires review-resolution.
 - 2026-07-08: M4 review-resolution implemented CR-M4-001 by restoring CMD6 to M4-only test cases and rerunning the M4 validation set.
+- 2026-07-08: M4 code-review r2 recorded `clean-with-notes`; CR-M4-001 resolved and M4 closed.
 
 ## Decision log
 
@@ -365,4 +366,4 @@ The plan assumes generated image files will be small, compressed, and stored dir
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for code-review M4 rerun.
+- Ready for implement M5.
