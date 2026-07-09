@@ -4,20 +4,17 @@
 
 - Skill: verify
 - Status: completed
-- Artifacts changed: `docs/changes/add-foundation-extension-lessons/verify-report.md`, `docs/changes/add-foundation-extension-lessons/change.yaml`, `docs/plans/2026-07-09-add-foundation-extension-lessons.md`, `docs/plan.md`
+- Artifacts changed: `docs/changes/add-foundation-extension-lessons/verify-report.md`
 - Open blockers: none
 - Next stage: pr
-- Validation: local validation passed; hosted CI not observed
-- Readiness: branch-ready for PR handoff from tracked committed state; PR body/open readiness not claimed
+- Validation: local validation passed on current tracked branch state; hosted CI not observed
+- Readiness: branch-ready for PR handoff from current tracked committed state; PR body/open readiness not claimed
 
 ## Verification Verdict
 
 Ready for PR handoff.
 
-The implementation, tests, generated assets, manifest metadata, lifecycle artifacts, code reviews, and durable explain-change artifact are coherent and current in tracked branch state.
-
-The local worktree still has an unstaged root `README.md` modification that predates this change.
-That file is outside the committed foundation-extension change pack and must not be included in the PR unless separately intended.
+The implementation, tests, generated assets, manifest metadata, root project orientation update, lifecycle artifacts, code reviews, and durable explain-change artifact are coherent and current in tracked branch state.
 
 ## Traceability
 
@@ -25,7 +22,7 @@ That file is outside the committed foundation-extension change pack and must not
 |---|---|---|---|---|
 | R1-R6 | T1, T9, T13 | `learn/011-*.md` through `learn/017-*.md`; `content/lessons/011-*` through `017-*` | `python scripts/check_foundation_extensions.py`; direct file-count check for lesson pages and content-model files | pass |
 | R2-R3 | T2 | `learn/README.md`, `content/curriculum.yaml` | Foundation-extension validation; plan/index state inspection | pass |
-| R4 | T2, MQA4 | Root `README.md` not touched by committed change | `git status --short` shows only unrelated unstaged root `README.md`; no committed root README change in this feature range | pass |
+| R4 | T2, MQA4 | `README.md` | Root README remains project-oriented and points learners toward the lesson path; `python scripts/validate_repo_health.py` and `python scripts/validate_all.py` passed after the committed README curriculum-map update | pass |
 | R7-R12 | T3, T5, T10 | `assets/generated/011-*`, `012-*`, `013-*`, `017-*`; `assets/overlays/011-*`, `012-*`, `013-*`, `017-*`; `assets/manifests/assets.yaml` | Asset map probe; manifest, alt-text, image-size, and extension validation | pass |
 | R13-R19 | T6, T7 | Learner and content-model lesson files for 011-017 | Final code review and extension validation; all required lesson headings present | pass |
 | R20-R21 | T4, T8 | Lessons 014-016 | Extension validation and direct caveat scan for timing, motion, and editing | pass |
@@ -48,7 +45,7 @@ That file is outside the committed foundation-extension change pack and must not
 | Validation evidence | pass | Fresh local targeted and aggregate commands passed during verify. |
 | Drift detection | pass | Spec, test spec, plan, explain-change, change metadata, and final diff describe the same documentation-only curriculum expansion. |
 | Risk closure | pass | Generated assets remain `needs-review`; motion/editing exact device behavior and real-phone samples are deferred; no forbidden product surfaces exist. |
-| Release readiness | concern | Local branch state is ready for PR handoff, but hosted CI has not been observed and root `README.md` remains an unrelated unstaged local change. |
+| Release readiness | concern | Local branch state is ready for PR handoff, but hosted CI has not been observed. |
 
 ## Commands Run
 
@@ -66,8 +63,8 @@ Working directory:
 | `python scripts/check_alt_text.py` | pass | Alt-text validation passed. |
 | `python scripts/optimize_images.py --check` | pass | Image optimization check passed. |
 | `python scripts/check_v1_lessons.py` | pass | V1 lesson completion validation passed. |
-| `python scripts/validate_repo_health.py` | pass | Repository health validation passed. |
-| `python scripts/validate_all.py` | pass | Full validation passed. |
+| `python scripts/validate_repo_health.py` | pass | Repository health validation passed after the root README curriculum-map update. |
+| `python scripts/validate_all.py` | pass | Full validation passed after the root README curriculum-map update. |
 | `git diff --check 0e0191e..HEAD` | pass | No whitespace errors. |
 | `git diff --check` | pass | No whitespace errors in local unstaged diff. |
 
@@ -91,7 +88,8 @@ The following surfaces agree:
 - `docs/changes/add-foundation-extension-lessons/reviews/code-review-final-r1.md` records clean final code review.
 - `docs/changes/add-foundation-extension-lessons/review-resolution.md` records the single proposal-review finding as resolved.
 
-After this verify report, the workflow state is updated to hand off to `pr`.
+This report was refreshed after the committed root README curriculum-map update.
+The active workflow state remains handed off to `pr`.
 
 ## Remaining Risks
 
@@ -104,6 +102,6 @@ Hosted CI must still run on PR before merge confidence can include remote CI evi
 
 ## Readiness
 
-Branch-ready for PR handoff from tracked committed state.
+Branch-ready for PR handoff from current tracked committed state.
 
 Not PR-body-ready or PR-open-ready; those belong to the `pr` stage.
