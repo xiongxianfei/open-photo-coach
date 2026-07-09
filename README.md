@@ -17,6 +17,15 @@ The repository does not include an app, website, upload service, backend, person
 There are no user photo uploads in the first release.
 Core learning stays no-upload: learners practice with their own phone, but this project does not collect or store their photos.
 
+## Where to Start
+
+| You are... | Start here | Why |
+|---|---|---|
+| Learning photography with a phone | [Learn OpenPhotoCoach](learn/README.md) | Follow the ten V1 lessons, compare images, practice, and self-review privately. |
+| Adding or reviewing lesson content | [Contributing](CONTRIBUTING.md) and `content/` | Work with structured lesson source, prompts, rubrics, annotations, and metadata. |
+| Checking repository structure | [Project Map](docs/project-map.md) | See the current repository layout, validation surfaces, CI, boundaries, and known gaps. |
+| Checking release boundaries | [Release Readiness](docs/release-readiness.md) | Confirm the documentation-only, no-upload first-release scope. |
+
 ## Start Learning
 
 Start here: [Learn OpenPhotoCoach](learn/README.md).
@@ -141,6 +150,8 @@ Teaching-content pull requests use normal GitHub review before merge.
 | `scripts/` | Maintainers | Validation tools for lessons, assets, links, metadata, and repository health. |
 | `docs/` | Maintainers | Vision support, proposals, architecture, plans, reviews, release readiness, and change records. |
 | `specs/` | Maintainers | Requirements and test specification. |
+
+For a fuller current-state orientation, see [docs/project-map.md](docs/project-map.md).
 
 ## Validation
 
