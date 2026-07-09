@@ -17,7 +17,7 @@
     "Adding foreground that has no relationship to the scene.",
     "Forgetting to tap focus on the subject."
   ],
-  "review_status": "draft",
+  "review_status": "needs-review",
   "device_behavior_dependency": false,
   "device_notes": [
     {

@@ -7,7 +7,7 @@ architecture: docs/changes/complete-v1-learner-lessons/architecture-assessment.m
 plan: docs/plans/2026-07-09-complete-v1-learner-lessons.md
 test_spec: specs/complete-v1-learner-lessons.test.md
 current_milestone: M2
-current_stage: implement
+current_stage: code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -59,7 +59,30 @@ implementation:
       findings: none
       resolved_findings: CR-M1-001, CR-M1-002
   M2:
-    status: planned
+    status: implemented
+    validation:
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: V1 completion contract passed after adding learner pages, generated pairs, annotated PNGs, prompts, and metadata for lessons 004-007.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson schema and curriculum validation passed for completed composition structure lessons.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Generated asset and overlay manifest metadata passed for lessons 004-007.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Educational alt text and overlay text equivalents passed for new composition assets.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Generated base images and annotated PNGs remain under the 10 MB asset size limit.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate repository validation passed after M2 implementation.
+    review:
+      record: pending
+      status: pending-code-review
+      findings: pending
   M3:
     status: planned
   M4:
@@ -71,7 +94,7 @@ final_reviews:
 explain_change:
   artifact: docs/changes/complete-v1-learner-lessons/explain-change.md
   status: m1-drafted
-  next_stage: implement
+  next_stage: code-review
 verify:
   status: pending
 pr:

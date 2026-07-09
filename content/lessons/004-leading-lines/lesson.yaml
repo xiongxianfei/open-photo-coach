@@ -17,7 +17,7 @@
     "Standing too high or too far away.",
     "Letting the line exit the frame before it reaches the subject."
   ],
-  "review_status": "draft",
+  "review_status": "needs-review",
   "device_behavior_dependency": false,
   "device_notes": [
     {

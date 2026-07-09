@@ -64,14 +64,14 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M2. Composition Structure Lessons
-- Current milestone state: planned
+- Current milestone state: implemented
 - Last reviewed milestone: M1
-- Review status: code-review m1 r3 clean-with-notes
-- Remaining in-scope implementation milestones: M2, M3, M4
+- Review status: pending code-review for M2
+- Remaining in-scope implementation milestones: M3, M4
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: implement
+- Next stage: code-review
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: M2-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: M2 code-review, M3-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
 
 ## Milestones
 
@@ -106,7 +106,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ### M2. Composition Structure Lessons
 
-- Milestone state: planned
+- Milestone state: implemented
 - Goal: Complete lessons 004-007 with generated examples, annotated PNGs, phone actions, drills, rubrics, common mistakes, prompts, and metadata.
 - Requirements: R1-R12, R17-R29, R31-R33, R35
 - Lessons:
@@ -145,6 +145,13 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 - Validation commands:
   - `python scripts/validate_all.py`
   - New targeted V1 completion validator command.
+- Validation evidence:
+  - `python scripts/check_v1_lessons.py` passed.
+  - `python scripts/validate_lessons.py` passed.
+  - `python scripts/check_asset_manifest.py` passed.
+  - `python scripts/check_alt_text.py` passed.
+  - `python scripts/optimize_images.py --check` passed.
+  - `python scripts/validate_all.py` passed.
 - Expected observable result: learners can complete the four composition structure lessons using examples, annotations, and private practice.
 - Risks:
   - Generated images may look attractive but not teach one clear instructional variable.

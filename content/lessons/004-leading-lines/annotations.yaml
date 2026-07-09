@@ -1,5 +1,14 @@
 {
   "lesson_id": "004-leading-lines",
-  "overlays": [],
-  "notes": "Leading-line overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-004-leading-lines-annotated",
+      "asset_ids": [
+        "opc-004-leading-lines-before",
+        "opc-004-leading-lines-after"
+      ],
+      "teaching_point": "Mark the subject as the line endpoint and show the walkway structure that guides attention toward it."
+    }
+  ],
+  "notes": "Overlay text explains line direction and subject endpoint without relying only on color."
 }

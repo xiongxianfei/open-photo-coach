@@ -1,5 +1,14 @@
 {
   "lesson_id": "006-framing-within-a-frame",
-  "overlays": [],
-  "notes": "Framing overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-006-framing-annotated",
+      "asset_ids": [
+        "opc-006-framing-before",
+        "opc-006-framing-after"
+      ],
+      "teaching_point": "Mark the environmental frame and the subject area so the learner can judge whether the frame contains attention."
+    }
+  ],
+  "notes": "Overlay pairs the frame outline with text explanation so the teaching point is clear without relying only on color."
 }

@@ -17,7 +17,7 @@
     "Letting the frame cut through the subject.",
     "Adding a frame when the scene is already busy."
   ],
-  "review_status": "draft",
+  "review_status": "needs-review",
   "device_behavior_dependency": false,
   "device_notes": [
     {
