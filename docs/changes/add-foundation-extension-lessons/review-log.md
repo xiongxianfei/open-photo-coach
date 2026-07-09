@@ -8,3 +8,4 @@
 | 2026-07-09 | plan-review | 1 | [plan-review-r1.md](reviews/plan-review-r1.md) | approved | none | Plan is approved and ready for test-spec authoring. |
 | 2026-07-09 | test-spec-review | 1 | [test-spec-review-r1.md](reviews/test-spec-review-r1.md) | approved | none | Test spec is approved and implementation handoff is allowed for M1. |
 | 2026-07-09 | code-review | 1 | [code-review-m1-r1.md](reviews/code-review-m1-r1.md) | clean-with-notes | none | M1 is closed; proceed to M2 implementation. |
+| 2026-07-09 | code-review | 1 | [code-review-m2-r1.md](reviews/code-review-m2-r1.md) | clean-with-notes | none | M2 is closed; proceed to M3 implementation. |

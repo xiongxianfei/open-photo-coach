@@ -66,15 +66,15 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ## Current Handoff Summary
 
-- Current milestone: M2. Viewpoint, Story, and Hierarchy Lessons
-- Current milestone state: review-requested
-- Last reviewed milestone: M1. Extension Contract and Navigation Validation
-- Review status: M2 implementation complete; awaiting code-review for M2.
-- Remaining in-scope implementation milestones: M2, M3, M4
+- Current milestone: M3. Timing, Motion, and Editing Lessons
+- Current milestone state: planned
+- Last reviewed milestone: M2. Viewpoint, Story, and Hierarchy Lessons
+- Review status: M2 code-review R1 recorded `clean-with-notes`; no review-resolution required.
+- Remaining in-scope implementation milestones: M3, M4
 - Remaining completion gates after implementation milestones: final holistic code-review, explain-change, verify, PR handoff
-- Next stage: code-review M2
+- Next stage: implement M3
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M2 is implemented but not reviewed; M3-M4 have not started.
+- Reason final closeout is or is not ready: M2 is closed; M3-M4 have not started.
 
 ## Milestones
 
@@ -127,7 +127,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ### M2. Viewpoint, Story, and Hierarchy Lessons
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Complete lessons 011-013 with generated educational examples, phone actions, drills, rubrics, diagnostics, reshoot guidance, related links, rule-breaking guidance, prompts, and metadata.
 - Requirements: R1-R15, R22-R30
 - Lessons:
@@ -175,6 +175,9 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
   - Added technique metadata for the three new lesson techniques so existing lesson validation recognizes the content-model files.
   - Updated `learn/README.md` to link lessons 011-013 now that the learner pages exist while leaving lessons 014-017 unlinked until later milestones.
   - Root `README.md` was already modified before this milestone and remains unaffected by this implementation.
+- Review closeout:
+  - Code-review M2 R1 recorded `clean-with-notes`; no material findings and no review-resolution required.
+  - M2 is closed and the active handoff moves to M3.
 - Expected observable result: learners can practice viewpoint, shot-size storytelling, and hierarchy decisions without upload or app runtime.
 - Risks:
   - Generated examples may drift into attractive scenes without a single clear teaching variable.
@@ -317,6 +320,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | M1 implemented and moved to review-requested after targeted and aggregate validation passed. |
 | 2026-07-09 | M1 code-review recorded `clean-with-notes`; M1 closed and M2 implementation is next. |
 | 2026-07-09 | M2 implemented lessons 011-013 with generated educational diagrams, annotations, prompt files, manifest metadata, and validation evidence; M2 moved to review-requested. |
+| 2026-07-09 | M2 code-review recorded `clean-with-notes`; M2 closed and M3 implementation is next. |
 
 ## Decision log
 
@@ -370,6 +374,6 @@ Not started.
 
 ## Readiness
 
-M2 is ready for code-review.
+M3 is ready for implementation.
 
-The plan is not ready for M3 implementation until M2 receives code-review and any required review-resolution closes.
+The plan is not ready for final closeout until M3-M4 are implemented and reviewed.
