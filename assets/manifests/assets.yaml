@@ -123,6 +123,36 @@
       "alt_text": "Overlay marking the central frame axis and balanced edge spacing for a symmetry composition lesson.",
       "text_equivalent": "The overlay shows the vertical center axis and equal side spacing that make a centered composition feel deliberate.",
       "review_status": "needs-review"
+    },
+    {
+      "id": "opc-001-focus-exposure-annotated",
+      "file_path": "assets/overlays/001-clean-lens-focus-exposure/focus-exposure-annotated.svg",
+      "lesson_refs": [
+        "001-clean-lens-focus-exposure"
+      ],
+      "alt_text": "Annotated overlay showing the subject focus ring, bright exposure distraction, and phone correction guide inside the frame.",
+      "text_equivalent": "The overlay marks the subject as the focus target, identifies the bright exposure distraction, and shows that the learner should lower exposure slightly after tapping to focus.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-002-rule-thirds-annotated",
+      "file_path": "assets/overlays/002-rule-of-thirds/rule-thirds-annotated.svg",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ],
+      "alt_text": "Annotated overlay showing blue rule-of-thirds composition lines, the subject near an intersection, and useful frame space.",
+      "text_equivalent": "The overlay divides the frame into thirds, marks the subject near a composition intersection, and explains that the open space should support the subject instead of becoming clutter.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-003-symmetry-annotated",
+      "file_path": "assets/overlays/003-center-composition-symmetry/symmetry-annotated.svg",
+      "lesson_refs": [
+        "003-center-composition-symmetry"
+      ],
+      "alt_text": "Annotated overlay showing the center composition axis, subject placement, balanced frame edges, and distraction checks.",
+      "text_equivalent": "The overlay marks the vertical center line through the subject, shows balanced spacing on both frame edges, and warns the learner to remove edge distractions before shooting.",
+      "review_status": "needs-review"
     }
   ]
 }

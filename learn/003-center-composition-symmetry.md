@@ -15,6 +15,18 @@ The subject is almost centered, but the side spacing and background balance feel
 
 The subject sits on the center line, and the frame edges are balanced enough to support the choice.
 
+## Annotated Explanation
+
+![Annotated symmetry diagram showing a center axis, centered subject, balanced frame edges, and edge distraction warnings.](../assets/overlays/003-center-composition-symmetry/symmetry-annotated.svg)
+
+Look at:
+
+- the blue center line running through the subject;
+- the yellow ring showing that the centered subject is intentional;
+- the matching side guides, which help check whether the frame edges feel balanced.
+
+Phone action: stand square to the subject, align the strongest axis with the grid, and scan the edges before pressing the shutter.
+
 ## What Changed
 
 - The camera position became more square to the subject.

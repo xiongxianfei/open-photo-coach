@@ -15,6 +15,18 @@ The subject is centered, but the surrounding space does not add much context or 
 
 The subject is near a grid intersection, and the open side of the frame has a purpose.
 
+## Annotated Explanation
+
+![Annotated rule-of-thirds diagram showing grid lines, a subject near an intersection, and useful open space.](../assets/overlays/002-rule-of-thirds/rule-thirds-annotated.svg)
+
+Look at:
+
+- the blue grid lines dividing the frame into thirds;
+- the yellow ring where the subject sits near an intersection;
+- the open side of the frame, which gives the viewer a reason to look across the image.
+
+Phone action: turn on grid lines, place the subject near one useful intersection, then check that the remaining space is clean or meaningful.
+
 ## What Changed
 
 - The subject moved off center.

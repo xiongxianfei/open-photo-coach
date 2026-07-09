@@ -15,6 +15,18 @@ The subject is harder to inspect because the edge is soft and the bright area pu
 
 The subject edge is clearer, and the bright distraction is less dominant.
 
+## Annotated Explanation
+
+![Annotated focus and exposure diagram marking the subject focus ring, bright distraction, and exposure correction.](../assets/overlays/001-clean-lens-focus-exposure/focus-exposure-annotated.svg)
+
+Look at:
+
+- the yellow focus ring around the subject;
+- the red box around the bright distraction;
+- the blue guide showing that exposure should be lowered slightly.
+
+Phone action: tap the subject first, then lower exposure only enough to keep the brightest area from taking over the frame.
+
 ## What Changed
 
 - The lens/focus problem was handled before judging composition.

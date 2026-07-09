@@ -22,7 +22,7 @@ Core learning stays no-upload: learners practice with their own phone, but this 
 Start here: [Learn OpenPhotoCoach](learn/README.md).
 
 The `learn/` pages are the learner-facing interface.
-They show clear lesson pages with example images, what to notice, phone actions, practice drills, self-check rubrics, and common mistakes.
+They show clear lesson pages with example images, annotated diagrams, reference lines, what to notice, phone actions, practice drills, self-check rubrics, and common mistakes.
 
 The `content/`, `assets/`, `scripts/`, `specs/`, and `docs/changes/` folders are mostly for contributors and maintainers.
 

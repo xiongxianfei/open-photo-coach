@@ -51,6 +51,7 @@ The first repository slice therefore had to create a maintainable educational co
 | `content/lessons/*/prompts/*` | Added prompt files for generated seed examples. | Keep generated assets traceable and reviewable. | Proposal G-05, G-06; Spec R7, R8. | `CMD3`, `CMD6`. |
 | `assets/generated/*` | Added six small generated educational PNG placeholders for the first three lessons. | Provide controlled teaching examples while staying below direct-Git size limits. | Proposal G-03; Spec R7-R9. | `CMD3`, `CMD5`, `CMD6`. |
 | `assets/manifests/assets.yaml`, `assets/overlays/*` | Added source labels, prompt refs, provenance, license notes, review status, alt text, overlays, and text equivalents. | Make generated examples transparent, accessible, and auditable. | Spec R7, R8, R14. | `CMD3`, `CMD4`, `CMD6`. |
+| `learn/*`, `assets/overlays/*-annotated.svg` | Added learner-facing annotated SVG diagrams with guide lines, subject markers, distraction markers, and phone-action cues for the first three lessons. | Make the generated examples easier to understand by showing exactly where to look and which visual decision to practice. | Vision learning loop; README learner workflow; Spec R6, R14. | `python scripts/validate_all.py`. |
 | `scripts/validate_repo_health.py` | Added checks for required files, scope markers, licenses, forbidden first-release paths, obvious secrets, and local Markdown links. | Make repository-level scope and hygiene enforceable. | Spec R1, R2, R3, R4, R10, R16, R17. | `CMD1`, `CMD7`. |
 | `scripts/validate_lessons.py` | Added schema, curriculum, technique, device-profile, translation, duplicate-ID, and device-behavior checks. | Enforce lesson contracts and future-device separation. | Spec R5, R6, R11, R12, R13, R15. | `CMD2`. |
 | `scripts/check_asset_manifest.py` | Added generated-asset metadata, prompt, license, label, real-capture wording, forbidden path, and size checks with fixtures. | Enforce generated-media governance and asset traceability. | Spec R7, R8, R9, R10, R15. | `CMD3`. |
@@ -92,6 +93,12 @@ Reviewer-side direct checks also inspected:
 
 Hosted CI status is not claimed by this artifact.
 Final verification is not claimed by this artifact.
+
+After PR review feedback that learners could not easily understand the generated pictures, the learner-facing pages were updated with annotated SVG diagrams and reference-line explanations. The full local validation command passed again:
+
+```sh
+python scripts/validate_all.py
+```
 
 ## Review Resolution Summary
 
