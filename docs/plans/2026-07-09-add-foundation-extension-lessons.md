@@ -66,21 +66,21 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ## Current Handoff Summary
 
-- Current milestone: M1. Extension Contract and Navigation Validation
-- Current milestone state: review-requested
-- Last reviewed milestone: none
-- Review status: implementation complete; awaiting code-review for M1
-- Remaining in-scope implementation milestones: M1, M2, M3, M4
+- Current milestone: M2. Viewpoint, Story, and Hierarchy Lessons
+- Current milestone state: planned
+- Last reviewed milestone: M1. Extension Contract and Navigation Validation
+- Review status: M1 code-review R1 recorded `clean-with-notes`; no review-resolution required.
+- Remaining in-scope implementation milestones: M2, M3, M4
 - Remaining completion gates after implementation milestones: final holistic code-review, explain-change, verify, PR handoff
-- Next stage: code-review M1
+- Next stage: implement M2
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M1 is implemented but not reviewed; M2-M4 have not started.
+- Reason final closeout is or is not ready: M1 is closed; M2-M4 have not started.
 
 ## Milestones
 
 ### M1. Extension Contract and Navigation Validation
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Add or update validation and navigation structure so the repository can distinguish V1.1 extension shells from completed lessons and expose the Core Foundations versus Foundation Extensions curriculum split.
 - Requirements: R1-R6, R9-R12, R22-R30
 - Files/components likely touched:
@@ -117,6 +117,9 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
   - Added `v1_1_foundation_extensions` metadata to `content/curriculum.yaml`.
   - Wired the new validator into `scripts/validate_all.py`.
   - Root `README.md` was already modified before this milestone and remains unaffected by this implementation.
+- Review closeout:
+  - Code-review M1 R1 recorded `clean-with-notes`; no material findings and no review-resolution required.
+  - M1 is closed and the active handoff moves to M2.
 - Expected observable result: incomplete lessons 011-017 and incorrect curriculum navigation fail before content batches rely on them.
 - Risks:
   - Validation could overfit to exact copy instead of required structure.
@@ -297,6 +300,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 |---|---|
 | 2026-07-09 | Plan created from accepted proposal and approved spec. |
 | 2026-07-09 | M1 implemented and moved to review-requested after targeted and aggregate validation passed. |
+| 2026-07-09 | M1 code-review recorded `clean-with-notes`; M1 closed and M2 implementation is next. |
 
 ## Decision log
 
@@ -332,6 +336,6 @@ Not started.
 
 ## Readiness
 
-M1 is ready for code-review.
+M2 is ready for implementation.
 
-The plan is not ready for M2 implementation until M1 receives code-review and any required review-resolution closes.
+The plan is not ready for final closeout until M2-M4 are implemented and reviewed.

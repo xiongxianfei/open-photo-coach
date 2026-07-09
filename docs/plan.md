@@ -4,7 +4,7 @@
 
 | Plan | State | Next stage |
 |---|---|---|
-| [Add Foundation-Extension Lessons](plans/2026-07-09-add-foundation-extension-lessons.md) | active | code-review M1 |
+| [Add Foundation-Extension Lessons](plans/2026-07-09-add-foundation-extension-lessons.md) | active | implement M2 |
 
 ## Blocked
 
