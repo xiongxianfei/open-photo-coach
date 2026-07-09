@@ -17,7 +17,7 @@ The subject is near a grid intersection, and the open side of the frame has a pu
 
 ## Annotated Explanation
 
-![Annotated rule-of-thirds diagram showing grid lines, a subject near an intersection, and useful open space.](../assets/overlays/002-rule-of-thirds/rule-thirds-annotated.svg)
+![Annotated rule-of-thirds image showing grid lines, a subject near an intersection, and useful open space.](../assets/overlays/002-rule-of-thirds/rule-thirds-annotated.png)
 
 Look at:
 

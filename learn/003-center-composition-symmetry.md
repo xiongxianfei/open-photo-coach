@@ -17,7 +17,7 @@ The subject sits on the center line, and the frame edges are balanced enough to 
 
 ## Annotated Explanation
 
-![Annotated symmetry diagram showing a center axis, centered subject, balanced frame edges, and edge distraction warnings.](../assets/overlays/003-center-composition-symmetry/symmetry-annotated.svg)
+![Annotated symmetry image showing a center axis, centered subject, balanced frame edges, and edge distraction warnings.](../assets/overlays/003-center-composition-symmetry/symmetry-annotated.png)
 
 Look at:
 

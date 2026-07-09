@@ -17,7 +17,7 @@ The subject edge is clearer, and the bright distraction is less dominant.
 
 ## Annotated Explanation
 
-![Annotated focus and exposure diagram marking the subject focus ring, bright distraction, and exposure correction.](../assets/overlays/001-clean-lens-focus-exposure/focus-exposure-annotated.svg)
+![Annotated focus and exposure image marking the subject focus area, bright distraction, and exposure correction.](../assets/overlays/001-clean-lens-focus-exposure/focus-exposure-annotated.png)
 
 Look at:
 

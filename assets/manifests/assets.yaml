@@ -126,32 +126,32 @@
     },
     {
       "id": "opc-001-focus-exposure-annotated",
-      "file_path": "assets/overlays/001-clean-lens-focus-exposure/focus-exposure-annotated.svg",
+      "file_path": "assets/overlays/001-clean-lens-focus-exposure/focus-exposure-annotated.png",
       "lesson_refs": [
         "001-clean-lens-focus-exposure"
       ],
-      "alt_text": "Annotated overlay showing the subject focus ring, bright exposure distraction, and phone correction guide inside the frame.",
-      "text_equivalent": "The overlay marks the subject as the focus target, identifies the bright exposure distraction, and shows that the learner should lower exposure slightly after tapping to focus.",
+      "alt_text": "Annotated generated image showing the subject focus area, bright exposure distraction, and phone correction guide inside the frame.",
+      "text_equivalent": "The annotated image marks the plant as the subject focus target, identifies the bright window as an exposure distraction, and explains that the learner should focus first before lowering exposure slightly.",
       "review_status": "needs-review"
     },
     {
       "id": "opc-002-rule-thirds-annotated",
-      "file_path": "assets/overlays/002-rule-of-thirds/rule-thirds-annotated.svg",
+      "file_path": "assets/overlays/002-rule-of-thirds/rule-thirds-annotated.png",
       "lesson_refs": [
         "002-rule-of-thirds"
       ],
-      "alt_text": "Annotated overlay showing blue rule-of-thirds composition lines, the subject near an intersection, and useful frame space.",
-      "text_equivalent": "The overlay divides the frame into thirds, marks the subject near a composition intersection, and explains that the open space should support the subject instead of becoming clutter.",
+      "alt_text": "Annotated generated image showing blue rule-of-thirds composition lines, the subject near a thirds line, and useful frame space.",
+      "text_equivalent": "The annotated image divides the photo frame into thirds, marks the person as the subject near a composition guide line, and explains that the open path space should support the subject instead of becoming clutter.",
       "review_status": "needs-review"
     },
     {
       "id": "opc-003-symmetry-annotated",
-      "file_path": "assets/overlays/003-center-composition-symmetry/symmetry-annotated.svg",
+      "file_path": "assets/overlays/003-center-composition-symmetry/symmetry-annotated.png",
       "lesson_refs": [
         "003-center-composition-symmetry"
       ],
-      "alt_text": "Annotated overlay showing the center composition axis, subject placement, balanced frame edges, and distraction checks.",
-      "text_equivalent": "The overlay marks the vertical center line through the subject, shows balanced spacing on both frame edges, and warns the learner to remove edge distractions before shooting.",
+      "alt_text": "Annotated generated image showing the center composition axis, subject placement, balanced frame edges, and distraction checks.",
+      "text_equivalent": "The annotated image marks the vertical center line through the plant subject, shows balanced spacing on both frame edges, and warns the learner to check edge distractions before shooting.",
       "review_status": "needs-review"
     }
   ]
