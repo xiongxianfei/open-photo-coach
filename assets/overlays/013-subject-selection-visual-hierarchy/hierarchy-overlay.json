@@ -1,0 +1,18 @@
+{
+  "overlay_schema_version": 1,
+  "lesson_id": "013-subject-selection-visual-hierarchy",
+  "asset_ids": [
+    "opc-013-hierarchy-before",
+    "opc-013-hierarchy-after"
+  ],
+  "marks": [
+    {
+      "type": "competing-elements",
+      "description": "The weak frame gives several objects similar visual priority."
+    },
+    {
+      "type": "primary-secondary-hierarchy",
+      "description": "The improved frame makes one subject primary and keeps support elements quieter."
+    }
+  ]
+}

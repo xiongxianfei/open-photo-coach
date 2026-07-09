@@ -37,3 +37,21 @@ The extension lessons are listed as planned titles rather than links because the
 `scripts/validate_all.py` now includes the foundation-extension validator as part of broad local validation.
 
 Root `README.md` was already modified before this milestone and is unaffected by M1 implementation.
+
+## M2 Rationale
+
+M2 implements the first V1.1 content batch: lessons 011-013 for perspective, shot-size storytelling, and subject hierarchy.
+
+The change adds learner-facing Markdown pages under `learn/` and matching content-model directories under `content/lessons/`.
+Each learner page follows the required extension lesson loop: concept, weak example, improved example, visual explanation, phone action, practice drill, self-check rubric, diagnostic questions, reshoot guidance, common mistakes, related lessons, and when-to-break-the-rule guidance.
+
+The three M2 topics are structural visual decisions, so each lesson includes a weak/improved generated educational example pair and a sparse annotated PNG.
+The assets are deterministic educational diagrams rather than real phone samples.
+This keeps the teaching variable visible and avoids implying exact phone optics, processing, or device behavior.
+
+The new prompt files, asset manifest entries, alt text, overlay text equivalents, review statuses, provenance notes, and license notes keep the generated-asset workflow traceable.
+
+`content/techniques.yaml` now includes the three new lesson techniques so the existing lesson schema validator can recognize the content-model files.
+
+`learn/README.md` now links lessons 011-013 because those learner pages exist.
+Lessons 014-017 remain listed as planned, unlinked extension lessons until their milestones create the pages.

@@ -1,0 +1,14 @@
+{
+  "lesson_id": "013-subject-selection-visual-hierarchy",
+  "overlays": [
+    {
+      "overlay_id": "opc-013-hierarchy-annotated",
+      "asset_ids": [
+        "opc-013-hierarchy-before",
+        "opc-013-hierarchy-after"
+      ],
+      "teaching_point": "Mark primary subject, secondary supports, and distractions so the learner can diagnose visual hierarchy."
+    }
+  ],
+  "notes": "Overlay text equivalents identify primary, secondary, and competing elements without relying only on marker color."
+}

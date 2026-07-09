@@ -1,0 +1,18 @@
+{
+  "overlay_schema_version": 1,
+  "lesson_id": "012-shot-sizes-storytelling",
+  "asset_ids": [
+    "opc-012-shot-sizes-before",
+    "opc-012-shot-sizes-after"
+  ],
+  "marks": [
+    {
+      "type": "overloaded-frame",
+      "description": "The weak frame tries to show context, action, subject, and detail at once."
+    },
+    {
+      "type": "shot-size-sequence",
+      "description": "The improved sequence separates wide, medium, close-up, and detail jobs."
+    }
+  ]
+}

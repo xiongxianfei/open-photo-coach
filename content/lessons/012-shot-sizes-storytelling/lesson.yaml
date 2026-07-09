@@ -1,0 +1,36 @@
+{
+  "id": "012-shot-sizes-storytelling",
+  "title": "Shot Sizes and Visual Storytelling",
+  "level": "beginner",
+  "category": "visual-storytelling",
+  "technique": "shot-sizes-storytelling",
+  "primary_teaching_decision": "Choose wide, medium, close-up, and detail frames based on what the viewer needs to understand or feel.",
+  "learning_goal": "Use shot size as a storytelling decision instead of relying on one overloaded frame.",
+  "phone_action": "Make a four-frame sequence that shows place, action, subject, and detail.",
+  "practice_drill": "Photograph one everyday activity as wide, medium, close-up, and detail frames.",
+  "self_check_rubric": [
+    "The wide frame explains context.",
+    "The medium frame explains action.",
+    "The close-up frame clarifies the subject.",
+    "The detail frame adds a useful clue."
+  ],
+  "common_mistakes": [
+    "Treating shot size as a crop instead of a shooting decision.",
+    "Making every frame from the same distance.",
+    "Using one busy frame to explain everything.",
+    "Making a detail shot that does not support the story."
+  ],
+  "review_status": "needs-review",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Move closer or farther for each shot size before using digital zoom."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

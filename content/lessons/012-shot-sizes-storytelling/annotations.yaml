@@ -1,0 +1,14 @@
+{
+  "lesson_id": "012-shot-sizes-storytelling",
+  "overlays": [
+    {
+      "overlay_id": "opc-012-shot-sizes-annotated",
+      "asset_ids": [
+        "opc-012-shot-sizes-before",
+        "opc-012-shot-sizes-after"
+      ],
+      "teaching_point": "Mark wide, medium, close-up, and detail frames as separate storytelling jobs instead of one overloaded composition."
+    }
+  ],
+  "notes": "Overlay text equivalents name each shot-size role so the lesson does not rely only on colored panels."
+}

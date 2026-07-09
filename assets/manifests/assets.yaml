@@ -287,6 +287,90 @@
       "lesson_refs": [
         "010-background-cleanup-lens-choice"
       ]
+    },
+    {
+      "id": "opc-011-perspective-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/011-perspective-camera-position/before.png",
+      "prompt_reference": "content/lessons/011-perspective-camera-position/prompts/before.md",
+      "provenance_notes": "Generated as a deterministic educational diagram for teaching how standing-height phone position can weaken subject and background separation.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational perspective composition example where an eye-level phone frame lets background bands cut through the subject.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "011-perspective-camera-position"
+      ]
+    },
+    {
+      "id": "opc-011-perspective-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/011-perspective-camera-position/after.png",
+      "prompt_reference": "content/lessons/011-perspective-camera-position/prompts/after.md",
+      "provenance_notes": "Generated as a deterministic educational diagram for teaching how a lower and closer phone position improves subject separation.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational perspective composition example where a lower closer phone frame makes the subject larger and clearer against the background.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "011-perspective-camera-position"
+      ]
+    },
+    {
+      "id": "opc-012-shot-sizes-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/012-shot-sizes-storytelling/before.png",
+      "prompt_reference": "content/lessons/012-shot-sizes-storytelling/prompts/before.md",
+      "provenance_notes": "Generated as a deterministic educational diagram for teaching the limits of one overloaded medium frame.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational shot-size composition example where one medium frame tries to show context, action, subject, and detail at once.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "012-shot-sizes-storytelling"
+      ]
+    },
+    {
+      "id": "opc-012-shot-sizes-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/012-shot-sizes-storytelling/after.png",
+      "prompt_reference": "content/lessons/012-shot-sizes-storytelling/prompts/after.md",
+      "provenance_notes": "Generated as a deterministic educational diagram for teaching wide, medium, close-up, and detail frame choices.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational shot-size sequence showing four phone frames that separate context, action, subject, and detail.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "012-shot-sizes-storytelling"
+      ]
+    },
+    {
+      "id": "opc-013-hierarchy-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/013-subject-selection-visual-hierarchy/before.png",
+      "prompt_reference": "content/lessons/013-subject-selection-visual-hierarchy/prompts/before.md",
+      "provenance_notes": "Generated as a deterministic educational diagram for teaching weak visual hierarchy when several objects compete equally.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational hierarchy composition example where several similar objects compete and the main subject is unclear.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "013-subject-selection-visual-hierarchy"
+      ]
+    },
+    {
+      "id": "opc-013-hierarchy-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/013-subject-selection-visual-hierarchy/after.png",
+      "prompt_reference": "content/lessons/013-subject-selection-visual-hierarchy/prompts/after.md",
+      "provenance_notes": "Generated as a deterministic educational diagram for teaching a clear primary subject with quieter supporting elements.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational hierarchy composition example where one main subject is visually first and smaller support objects stay secondary.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "013-subject-selection-visual-hierarchy"
+      ]
     }
   ],
   "overlays": [
@@ -418,6 +502,36 @@
       ],
       "alt_text": "Annotated generated comparison image showing background distractions, subject markers, and a tighter frame cue for phone lens choice.",
       "text_equivalent": "The annotated image marks distracting clutter in the weak wide frame, marks the subject in both frames, and shows that stepping closer or using a 2x phone lens can simplify the background and improve subject separation.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-011-perspective-annotated",
+      "file_path": "assets/overlays/011-perspective-camera-position/perspective-annotated.png",
+      "lesson_refs": [
+        "011-perspective-camera-position"
+      ],
+      "alt_text": "Annotated generated perspective frame showing the subject outline, low phone position cue, and background line crossing the composition.",
+      "text_equivalent": "The annotated image marks the subject with an outline, uses an arrow to show the lower closer phone position, and marks the background band so the learner can see how camera position changes subject separation without relying only on color.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-012-shot-sizes-annotated",
+      "file_path": "assets/overlays/012-shot-sizes-storytelling/shot-sizes-annotated.png",
+      "lesson_refs": [
+        "012-shot-sizes-storytelling"
+      ],
+      "alt_text": "Annotated generated shot-size sequence showing four composition frames for wide, medium, close-up, and detail storytelling roles.",
+      "text_equivalent": "The annotated image separates the sequence into four framed panels: the first explains place, the second explains action, the third clarifies the subject, and the fourth isolates a detail clue, with text explaining the roles outside the image.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-013-hierarchy-annotated",
+      "file_path": "assets/overlays/013-subject-selection-visual-hierarchy/hierarchy-annotated.png",
+      "lesson_refs": [
+        "013-subject-selection-visual-hierarchy"
+      ],
+      "alt_text": "Annotated generated hierarchy composition showing a primary subject frame, a secondary support object, and a competing distraction marker.",
+      "text_equivalent": "The annotated image marks the large plant as the primary subject, marks a smaller blue object as secondary support, and marks a smaller bright object as a competing distraction so the hierarchy can be read without relying only on color.",
       "review_status": "needs-review"
     }
   ]

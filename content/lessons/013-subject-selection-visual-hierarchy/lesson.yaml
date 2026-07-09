@@ -1,0 +1,36 @@
+{
+  "id": "013-subject-selection-visual-hierarchy",
+  "title": "Subject Selection and Visual Hierarchy",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "subject-selection-visual-hierarchy",
+  "primary_teaching_decision": "Decide what the photo is about and arrange supporting elements so the main subject is noticed first.",
+  "learning_goal": "Recognize primary subjects, supporting elements, and competing distractions in a phone frame.",
+  "phone_action": "Name the subject before shooting, then move closer, simplify, or reframe so the subject has priority.",
+  "practice_drill": "Photograph one scene twice: once with competing elements and once with one clear main subject.",
+  "self_check_rubric": [
+    "The main subject can be named quickly.",
+    "The main subject is noticed before supporting elements.",
+    "Supporting elements add context without competing.",
+    "Bright or sharp distractions are reduced."
+  ],
+  "common_mistakes": [
+    "Photographing before choosing a subject.",
+    "Letting the brightest object become the accidental subject.",
+    "Including too many supporting elements.",
+    "Removing so much context that the subject loses meaning."
+  ],
+  "review_status": "needs-review",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Use position, distance, and framing to make the named subject visually first."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "011-perspective-camera-position",
+  "title": "Perspective and Camera Position",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "perspective-camera-position",
+  "primary_teaching_decision": "Move the phone higher, lower, closer, farther, left, or right to change visual relationships before cropping or changing settings.",
+  "learning_goal": "Recognize how phone height, distance, and side-to-side movement change subject and background relationships.",
+  "phone_action": "Make eye-level, low, close, and side-step frames before deciding which position makes the subject clearest.",
+  "practice_drill": "Photograph one simple subject from five positions: eye level, lower, higher, closer, and one step sideways.",
+  "self_check_rubric": [
+    "The subject is easier to identify after changing position.",
+    "Background objects no longer cut through the subject.",
+    "The phone height feels intentional.",
+    "The improved frame changes scene relationships, not only the crop."
+  ],
+  "common_mistakes": [
+    "Cropping first instead of moving the phone.",
+    "Shooting every subject from standing eye level.",
+    "Moving closer without checking edge distractions.",
+    "Forgetting that one step sideways can clean up a background."
+  ],
+  "review_status": "needs-review",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Use normal photo mode and move the phone before using zoom or crop."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

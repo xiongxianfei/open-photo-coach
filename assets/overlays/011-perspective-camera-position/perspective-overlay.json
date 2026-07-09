@@ -1,0 +1,18 @@
+{
+  "overlay_schema_version": 1,
+  "lesson_id": "011-perspective-camera-position",
+  "asset_ids": [
+    "opc-011-perspective-before",
+    "opc-011-perspective-after"
+  ],
+  "marks": [
+    {
+      "type": "phone-position",
+      "description": "The weak frame uses a comfortable standing-height phone position."
+    },
+    {
+      "type": "subject-background-separation",
+      "description": "The improved frame shows the subject larger and separated from the background bands."
+    }
+  ]
+}

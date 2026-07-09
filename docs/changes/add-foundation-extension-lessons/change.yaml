@@ -7,7 +7,7 @@ architecture: docs/changes/add-foundation-extension-lessons/architecture-assessm
 plan: docs/plans/2026-07-09-add-foundation-extension-lessons.md
 test_spec: specs/add-foundation-extension-lessons.test.md
 current_milestone: M2
-current_stage: implement
+current_stage: code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -44,10 +44,34 @@ implementation:
       record: docs/changes/add-foundation-extension-lessons/reviews/code-review-m1-r1.md
       findings: none
   M2:
-    status: planned
-    validation: []
+    status: review-requested
+    validation:
+      - command: python scripts/check_foundation_extensions.py
+        result: passed
+        evidence: Lessons 011-013 satisfied V1.1 completion, required sections, expected generated examples, prompt references, overlay metadata, navigation, and scope-boundary checks.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Content-model files for lessons 011-013 and new technique metadata passed lesson schema validation.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: New generated example and overlay manifest entries passed metadata, license, review-status, path, and file-existence checks.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: New generated examples and annotated overlays passed educational alt-text and text-equivalent checks.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: New generated PNG assets and overlays are valid image files within repository size limits.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: Existing V1 Core Foundation lesson completion remained green.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Repository health and Markdown link validation remained green after linking completed lessons 011-013.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed after M2 content, assets, manifest, and navigation updates.
     review:
-      status: not-started
+      status: requested
   M3:
     status: planned
     validation: []

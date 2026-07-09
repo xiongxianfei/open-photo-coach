@@ -21,9 +21,9 @@ These pages hide the repository metadata and show only the lesson, example image
 These V1.1 lessons are the next curriculum layer after the core foundations.
 They are listed here before learner pages are published so the curriculum shape is visible.
 
-011 Perspective and Camera Position
-012 Shot Sizes and Visual Storytelling
-013 Subject Selection and Visual Hierarchy
+011 [Perspective and Camera Position](011-perspective-camera-position.md)
+012 [Shot Sizes and Visual Storytelling](012-shot-sizes-storytelling.md)
+013 [Subject Selection and Visual Hierarchy](013-subject-selection-visual-hierarchy.md)
 014 Timing, Gesture, and the Moment
 015 Motion: Freeze, Blur, Burst, and Pan
 016 Editing Basics for Phone Photos

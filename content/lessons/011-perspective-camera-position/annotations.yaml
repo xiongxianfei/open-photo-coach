@@ -1,0 +1,14 @@
+{
+  "lesson_id": "011-perspective-camera-position",
+  "overlays": [
+    {
+      "overlay_id": "opc-011-perspective-annotated",
+      "asset_ids": [
+        "opc-011-perspective-before",
+        "opc-011-perspective-after"
+      ],
+      "teaching_point": "Compare the standing-height frame with the lower, closer frame so the learner can see how phone position changes subject and background relationships."
+    }
+  ],
+  "notes": "Overlay marks use arrows, outlines, and labels in text equivalents so the teaching point does not depend only on color."
+}

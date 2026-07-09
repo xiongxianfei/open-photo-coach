@@ -67,14 +67,14 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M2. Viewpoint, Story, and Hierarchy Lessons
-- Current milestone state: planned
+- Current milestone state: review-requested
 - Last reviewed milestone: M1. Extension Contract and Navigation Validation
-- Review status: M1 code-review R1 recorded `clean-with-notes`; no review-resolution required.
+- Review status: M2 implementation complete; awaiting code-review for M2.
 - Remaining in-scope implementation milestones: M2, M3, M4
 - Remaining completion gates after implementation milestones: final holistic code-review, explain-change, verify, PR handoff
-- Next stage: implement M2
+- Next stage: code-review M2
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M1 is closed; M2-M4 have not started.
+- Reason final closeout is or is not ready: M2 is implemented but not reviewed; M3-M4 have not started.
 
 ## Milestones
 
@@ -127,7 +127,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ### M2. Viewpoint, Story, and Hierarchy Lessons
 
-- Milestone state: planned
+- Milestone state: review-requested
 - Goal: Complete lessons 011-013 with generated educational examples, phone actions, drills, rubrics, diagnostics, reshoot guidance, related links, rule-breaking guidance, prompts, and metadata.
 - Requirements: R1-R15, R22-R30
 - Lessons:
@@ -160,6 +160,21 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 - Validation commands:
   - `python scripts/validate_all.py`
   - New targeted extension validator command.
+- Validation evidence:
+  - `python scripts/check_foundation_extensions.py` passed after lessons 011-013 were added with required learner sections, generated example pairs, prompt references, overlay metadata, README links, and scope-boundary checks.
+  - `python scripts/validate_lessons.py` passed after adding content-model files and technique metadata for lessons 011-013.
+  - `python scripts/check_asset_manifest.py` passed after adding six generated example records and three annotated overlay records.
+  - `python scripts/check_alt_text.py` passed after adding educational alt text and overlay text equivalents.
+  - `python scripts/optimize_images.py --check` passed for the new generated PNG assets and overlays.
+  - `python scripts/check_v1_lessons.py` passed.
+  - `python scripts/validate_repo_health.py` passed after linking completed lessons 011-013 from `learn/README.md`.
+  - `python scripts/validate_all.py` passed after the M2 updates.
+- Implementation notes:
+  - Completed learner-facing pages and content-model files for lessons 011-013.
+  - Added prompt files, deterministic generated educational PNG diagrams, sparse annotated overlays, overlay sidecar JSON, and asset manifest entries.
+  - Added technique metadata for the three new lesson techniques so existing lesson validation recognizes the content-model files.
+  - Updated `learn/README.md` to link lessons 011-013 now that the learner pages exist while leaving lessons 014-017 unlinked until later milestones.
+  - Root `README.md` was already modified before this milestone and remains unaffected by this implementation.
 - Expected observable result: learners can practice viewpoint, shot-size storytelling, and hierarchy decisions without upload or app runtime.
 - Risks:
   - Generated examples may drift into attractive scenes without a single clear teaching variable.
@@ -301,6 +316,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | Plan created from accepted proposal and approved spec. |
 | 2026-07-09 | M1 implemented and moved to review-requested after targeted and aggregate validation passed. |
 | 2026-07-09 | M1 code-review recorded `clean-with-notes`; M1 closed and M2 implementation is next. |
+| 2026-07-09 | M2 implemented lessons 011-013 with generated educational diagrams, annotations, prompt files, manifest metadata, and validation evidence; M2 moved to review-requested. |
 
 ## Decision log
 
@@ -310,12 +326,17 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | Batch lessons 011-013, 014-016, and 017 separately. | The first batch has expected generated examples, the second has high caveat risk, and the final lesson closes the design/navigation layer. | One large content milestone is rejected as too hard to review. |
 | 2026-07-09 | Keep lifecycle closeout separate from implementation milestones. | Explain-change, verify, and PR readiness are downstream gates, not implementation scope. | Treating implementation completion as Done is rejected. |
 | 2026-07-09 | List planned extension lessons in `learn/README.md` without Markdown links during M1. | Repository health validates Markdown links, and lesson files 011-017 are not created until later milestones. | Linking to future missing files is rejected. |
+| 2026-07-09 | Use deterministic generated educational diagrams for M2 assets. | The diagrams keep a single teaching variable visible, avoid real-phone-capture claims, and avoid adding a new image-generation dependency. | Treating the images as real phone samples or device-behavior evidence is rejected. |
 
 ## Surprises and discoveries
 
 The learner README cannot link to lessons 011-017 until those files exist.
 
 M1 records those lessons as visible planned extension titles instead.
+
+Lessons 011-013 can now be linked because their learner pages exist.
+
+PIL is not installed in the local environment, so M2 generated the PNG teaching diagrams with the Python standard library instead of adding an image dependency.
 
 ## Validation notes
 
@@ -330,12 +351,25 @@ python -m py_compile scripts/check_foundation_extensions.py scripts/validate_all
 python scripts/validate_all.py
 ```
 
+M2 validation passed:
+
+```sh
+python scripts/check_foundation_extensions.py
+python scripts/validate_lessons.py
+python scripts/check_asset_manifest.py
+python scripts/check_alt_text.py
+python scripts/optimize_images.py --check
+python scripts/check_v1_lessons.py
+python scripts/validate_repo_health.py
+python scripts/validate_all.py
+```
+
 ## Outcome and retrospective
 
 Not started.
 
 ## Readiness
 
-M2 is ready for implementation.
+M2 is ready for code-review.
 
-The plan is not ready for final closeout until M2-M4 are implemented and reviewed.
+The plan is not ready for M3 implementation until M2 receives code-review and any required review-resolution closes.

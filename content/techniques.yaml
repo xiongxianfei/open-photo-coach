@@ -49,6 +49,21 @@
       "id": "background-cleanup-lens-choice",
       "category": "composition",
       "concept": "Move, reframe, or choose a phone lens to reduce distractions behind the subject."
+    },
+    {
+      "id": "perspective-camera-position",
+      "category": "composition",
+      "concept": "Move the phone higher, lower, closer, farther, left, or right to change visual relationships before cropping."
+    },
+    {
+      "id": "shot-sizes-storytelling",
+      "category": "visual-storytelling",
+      "concept": "Choose wide, medium, close-up, and detail frames based on what the viewer needs to understand or feel."
+    },
+    {
+      "id": "subject-selection-visual-hierarchy",
+      "category": "composition",
+      "concept": "Decide what the photo is about and arrange supporting elements so the main subject stays visually clear."
     }
   ]
 }
