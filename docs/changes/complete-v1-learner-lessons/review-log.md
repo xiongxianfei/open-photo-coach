@@ -7,3 +7,4 @@
 | 2026-07-09 | plan-review | 1 | [plan-review-r1.md](reviews/plan-review-r1.md) | approved | none | Plan is approved and ready for test-spec authoring. |
 | 2026-07-09 | test-spec-review | 1 | [test-spec-review-r1.md](reviews/test-spec-review-r1.md) | approved | none | Test spec is approved and implementation handoff is allowed for M1. |
 | 2026-07-09 | code-review | 1 | [code-review-m1-r1.md](reviews/code-review-m1-r1.md) | changes-requested | CR-M1-001 | M1 needs direct broken-link negative proof before closeout. |
+| 2026-07-09 | code-review | 2 | [code-review-m1-r2.md](reviews/code-review-m1-r2.md) | changes-requested | CR-M1-002 | CR-M1-001 is resolved; lifecycle metadata needs state sync before M1 closeout. |

@@ -64,20 +64,20 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M1. Completion Contract and Validation Foundation
-- Current milestone state: review-requested
+- Current milestone state: resolution-needed
 - Last reviewed milestone: none
-- Review status: CR-M1-001 resolution implemented; awaiting code-review rerun
+- Review status: code-review m1 r2 changes-requested
 - Remaining in-scope implementation milestones: M1, M2, M3, M4
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: code-review
+- Next stage: review-resolution
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: M1 is awaiting rerun code-review after CR-M1-001 resolution; M2-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: M1 has unresolved finding CR-M1-002; M2-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
 
 ## Milestones
 
 ### M1. Completion Contract and Validation Foundation
 
-- Milestone state: review-requested
+- Milestone state: resolution-needed
 - Goal: Add or update validation so the repository can distinguish V1 lesson shells from completed learner lessons.
 - Requirements: R1-R8, R17-R23, R28-R33
 - Files/components likely touched:
@@ -291,6 +291,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 - 2026-07-09: M1 validator and fixture proof implemented; milestone moved to review-requested.
 - 2026-07-09: M1 code-review r1 requested changes for CR-M1-001, missing direct broken-link negative proof.
 - 2026-07-09: CR-M1-001 resolution added invalid broken-link fixture proof and returned M1 to review-requested.
+- 2026-07-09: M1 code-review r2 confirmed CR-M1-001 resolved and requested CR-M1-002 lifecycle metadata state sync.
 
 ## Decision log
 
@@ -318,6 +319,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 - 2026-07-09: M1 code-review r1 reran `python scripts/check_v1_lessons.py`, `python scripts/validate_all.py`, and `python -m py_compile scripts/check_v1_lessons.py scripts/validate_all.py`; the commands passed, but review found the broken-link negative proof gap CR-M1-001.
 - 2026-07-09: `python scripts/check_v1_lessons.py` passed after CR-M1-001 resolution.
 - 2026-07-09: `python scripts/validate_all.py` passed after CR-M1-001 resolution.
+- 2026-07-09: M1 code-review r2 reran `python scripts/check_v1_lessons.py` and `python scripts/validate_all.py`; both passed.
 
 ## Outcome and retrospective
 
@@ -326,6 +328,6 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 ## Readiness
 
 - See `Current Handoff Summary`.
-- Ready for rerun code-review of M1.
-- Not ready for M2 implementation until M1 rerun code-review is complete.
+- Ready for review-resolution of CR-M1-002.
+- Not ready for M2 implementation until M1 review-resolution and rerun code-review are complete.
 - Not ready for verify or PR until implementation milestones and downstream review gates complete.
