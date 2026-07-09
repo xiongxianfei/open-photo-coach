@@ -1,0 +1,27 @@
+name: OpenPhotoCoach generated image quality issue
+description: Report a problem with a generated teaching image, prompt, overlay, label, or alt text.
+title: "[Image quality]: "
+labels:
+  - generated-image
+body:
+  - type: input
+    id: asset
+    attributes:
+      label: Asset or lesson path
+      description: Which OpenPhotoCoach generated teaching image or lesson is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Issue
+      description: Describe the artifact, misleading teaching signal, missing label, missing metadata, or accessibility problem.
+    validations:
+      required: true
+  - type: checkboxes
+    id: generated-media
+    attributes:
+      label: Generated-media check
+      options:
+        - label: This issue is about a generated educational example, not a real smartphone capture.
+          required: true

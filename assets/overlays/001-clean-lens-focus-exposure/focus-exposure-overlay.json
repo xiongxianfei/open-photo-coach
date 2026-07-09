@@ -1,0 +1,18 @@
+{
+  "overlay_schema_version": 1,
+  "lesson_id": "001-clean-lens-focus-exposure",
+  "asset_ids": [
+    "opc-001-focus-exposure-before",
+    "opc-001-focus-exposure-after"
+  ],
+  "marks": [
+    {
+      "type": "focus-target",
+      "description": "Tap focus on the main subject before judging the frame."
+    },
+    {
+      "type": "exposure-warning",
+      "description": "Lower exposure if the bright area pulls more attention than the subject."
+    }
+  ]
+}

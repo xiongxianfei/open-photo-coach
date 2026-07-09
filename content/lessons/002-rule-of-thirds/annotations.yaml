@@ -1,0 +1,14 @@
+{
+  "lesson_id": "002-rule-of-thirds",
+  "overlays": [
+    {
+      "overlay_id": "opc-002-rule-thirds-overlay",
+      "asset_ids": [
+        "opc-002-rule-thirds-before",
+        "opc-002-rule-thirds-after"
+      ],
+      "teaching_point": "Show how grid intersections guide subject placement only when the surrounding frame space supports the subject."
+    }
+  ],
+  "notes": "Overlay text must identify both the subject position and the reason the open space matters."
+}

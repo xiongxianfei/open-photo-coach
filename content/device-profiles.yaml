@@ -1,0 +1,32 @@
+{
+  "device_profiles": [
+    {
+      "id": "phone",
+      "label": "Phone",
+      "primary": true,
+      "controls": [
+        "clean_lens",
+        "tap_to_focus",
+        "exposure_slider",
+        "grid_lines",
+        "lens_selection",
+        "portrait_mode",
+        "night_mode",
+        "basic_crop"
+      ]
+    },
+    {
+      "id": "future-dedicated-camera",
+      "label": "Future Dedicated Camera",
+      "primary": false,
+      "controls": [
+        "aperture",
+        "shutter_speed",
+        "iso",
+        "focal_length",
+        "white_balance",
+        "raw"
+      ]
+    }
+  ]
+}

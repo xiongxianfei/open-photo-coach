@@ -1,0 +1,33 @@
+{
+  "id": "007-negative-space",
+  "title": "Negative Space",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "negative-space",
+  "learning_goal": "Recognize when simple empty space makes the subject clearer.",
+  "phone_action": "Move or reframe so the subject has clean surrounding space.",
+  "practice_drill": "Shoot a cluttered version and a simplified negative-space version.",
+  "self_check_rubric": [
+    "Empty space is simple and intentional.",
+    "The subject becomes easier to notice.",
+    "The mood or scale supports the photo."
+  ],
+  "common_mistakes": [
+    "Leaving empty space that contains distractions.",
+    "Making the subject too small to read.",
+    "Using negative space when context is needed."
+  ],
+  "review_status": "draft",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Use the main lens first, then step closer or farther away to balance subject size."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

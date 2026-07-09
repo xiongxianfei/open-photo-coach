@@ -1,0 +1,77 @@
+{
+  "curriculum_id": "open-photo-coach-v1",
+  "title": "OpenPhotoCoach V1 Phone Foundations",
+  "release_scope": "composition plus essential phone light, focus, and exposure foundations",
+  "v1_curriculum": [
+    {
+      "lesson_id": "001-clean-lens-focus-exposure",
+      "title": "Clean Lens, Focus, and Exposure",
+      "technique": "clean-lens-focus-exposure",
+      "category": "phone-foundations",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "002-rule-of-thirds",
+      "title": "Rule of Thirds",
+      "technique": "rule-of-thirds",
+      "category": "composition",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "003-center-composition-symmetry",
+      "title": "Center Composition and Symmetry",
+      "technique": "center-composition-symmetry",
+      "category": "composition",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "004-leading-lines",
+      "title": "Leading Lines",
+      "technique": "leading-lines",
+      "category": "composition",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "005-foreground-depth",
+      "title": "Foreground Depth",
+      "technique": "foreground-depth",
+      "category": "composition",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "006-framing-within-a-frame",
+      "title": "Framing Within a Frame",
+      "technique": "framing-within-a-frame",
+      "category": "composition",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "007-negative-space",
+      "title": "Negative Space",
+      "technique": "negative-space",
+      "category": "composition",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "008-light-direction",
+      "title": "Light Direction: Front, Side, Backlight",
+      "technique": "light-direction",
+      "category": "light",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "009-golden-hour-harsh-light",
+      "title": "Golden Hour vs. Harsh Light",
+      "technique": "golden-hour-harsh-light",
+      "category": "light",
+      "level": "beginner"
+    },
+    {
+      "lesson_id": "010-background-cleanup-lens-choice",
+      "title": "Background Cleanup and Lens Choice",
+      "technique": "background-cleanup-lens-choice",
+      "category": "composition",
+      "level": "beginner"
+    }
+  ]
+}

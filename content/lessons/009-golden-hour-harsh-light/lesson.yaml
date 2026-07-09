@@ -1,0 +1,33 @@
+{
+  "id": "009-golden-hour-harsh-light",
+  "title": "Golden Hour vs. Harsh Light",
+  "level": "beginner",
+  "category": "light",
+  "technique": "golden-hour-harsh-light",
+  "learning_goal": "Recognize the tradeoff between soft low-angle light and hard overhead light.",
+  "phone_action": "Choose shade, time of day, or subject angle to control harsh light when possible.",
+  "practice_drill": "Photograph a subject in harsh light and again in softer light or open shade.",
+  "self_check_rubric": [
+    "The shadows support rather than damage the subject.",
+    "Important details remain visible.",
+    "The chosen light matches the intended mood."
+  ],
+  "common_mistakes": [
+    "Blaming the phone for harsh midday shadows.",
+    "Over-brightening faces until highlights clip.",
+    "Waiting for golden hour when shade would solve the problem."
+  ],
+  "review_status": "draft",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Use open shade or rotate the subject before relying on editing."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

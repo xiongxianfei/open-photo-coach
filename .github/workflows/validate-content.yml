@@ -1,0 +1,35 @@
+name: Validate content
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Repository health
+        run: python scripts/validate_repo_health.py
+      - name: Repository health fixtures
+        run: python scripts/check_repo_health_fixtures.py
+      - name: Lessons
+        run: python scripts/validate_lessons.py
+      - name: Seed lessons
+        run: python scripts/check_seed_lessons.py
+      - name: Asset manifest
+        run: python scripts/check_asset_manifest.py
+      - name: Alt text
+        run: python scripts/check_alt_text.py
+      - name: Generated image sizes
+        run: python scripts/optimize_images.py --check
+      - name: Full bootstrap validation
+        run: python scripts/validate_all.py

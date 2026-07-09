@@ -1,0 +1,5 @@
+{
+  "id": "overlay-schema-placeholder",
+  "type": "metadata-placeholder",
+  "description": "Non-visual placeholder proving overlay metadata and text-equivalent validation before generated assets are added."
+}

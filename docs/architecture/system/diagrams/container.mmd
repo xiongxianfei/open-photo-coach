@@ -1,0 +1,22 @@
+C4Container
+  title OpenPhotoCoach Bootstrap - Container View
+
+  Person(contributor, "Contributor")
+  Person(maintainer, "Maintainer / reviewer")
+
+  System_Boundary(repo, "OpenPhotoCoach repository") {
+    Container(health, "Repository health files", "Markdown", "README, licenses, contribution, security, and community guidance")
+    Container(governance, "Governance artifacts", "Markdown", "Vision, proposal, spec, reviews, architecture, plans, and test specs")
+    Container(content, "Content model", "Markdown/YAML", "Curriculum, techniques, device profiles, lesson content, drills, and rubrics")
+    Container(assets, "Generated assets", "Images/Markdown/YAML", "Generated teaching images, prompts, overlays, thumbnails, and asset manifests")
+    Container(validation, "Validation scripts", "Scripts", "Schema, metadata, links, alt text, size, license, and excluded-surface checks")
+    Container(workflows, "GitHub workflow config", "YAML", "Pull request validation entry points")
+  }
+
+  Rel(contributor, content, "Authors")
+  Rel(contributor, assets, "Adds generated teaching assets")
+  Rel(maintainer, content, "Reviews")
+  Rel(maintainer, assets, "Reviews")
+  Rel(validation, content, "Checks")
+  Rel(validation, assets, "Checks")
+  Rel(workflows, validation, "Runs")

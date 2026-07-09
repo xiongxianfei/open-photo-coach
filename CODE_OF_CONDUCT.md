@@ -1,17 +1,18 @@
 # Code of Conduct
 
-This project expects respectful, constructive participation.
+OpenPhotoCoach expects respectful, constructive participation.
 
-## Expected behavior
+## Expected Behavior
 
-- Be considerate and professional.
-- Focus feedback on ideas and work, not people.
-- Assume good intent, and ask for clarification when needed.
+- Focus feedback on the work and the learner outcome.
+- Be specific when reviewing teaching examples, prompts, accessibility text, or lesson structure.
+- Treat privacy, consent, and generated-media transparency as project quality issues.
 
-## Unacceptable behavior
+## Unacceptable Behavior
 
-Harassment, threats, discrimination, and abusive comments are not acceptable.
+Harassment, threats, discrimination, abusive comments, and bad-faith review behavior are not acceptable.
 
 ## Reporting
 
-Report unacceptable behavior to `<MAINTAINER_EMAIL>`. Maintainers will review reports and take appropriate action.
+Open an issue or contact a maintainer through the repository's private security or maintainer contact channel if one is available.
+Maintainers will review reports and take appropriate action.

@@ -1,0 +1,204 @@
+change_id: open-photo-coach-bootstrap
+title: Bootstrap OpenPhotoCoach
+status: complete
+proposal: docs/proposals/2026-07-08-open-photo-coach-bootstrap.md
+spec: specs/open-photo-coach-bootstrap.md
+architecture: docs/architecture/system/architecture.md
+plan: docs/plans/2026-07-08-open-photo-coach-bootstrap.md
+test_spec: specs/open-photo-coach-bootstrap.test.md
+current_milestone: M5
+current_stage: complete
+review_status:
+  proposal_review: approved
+  spec_review: approved
+  architecture_review: approved
+  plan_review: approved
+  test_spec_review: approved
+  final_holistic_code_review: clean-with-notes
+implementation:
+  M1:
+    status: closed
+    validation:
+      - command: python scripts/validate_repo_health.py
+        result: failed-before-implementation
+        evidence: Missing M1 files and template wording detected before repository-health implementation.
+      - command: python -m py_compile scripts/validate_repo_health.py
+        result: passed
+        evidence: Validator syntax check completed successfully.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: M1 repository-health checks discovered and satisfied.
+    review:
+      record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m1-r1.md
+      status: clean-with-notes
+      findings: none
+  M2:
+    status: closed
+    validation:
+      - command: python scripts/validate_lessons.py
+        result: failed-before-implementation
+        evidence: Missing curriculum, techniques, device profiles, and lesson directory detected before M2 content model implementation.
+      - command: python -m py_compile scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson validator syntax check completed successfully.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: M2 content model and curriculum checks satisfied.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: M1 repository-health checks remained satisfied after M2.
+    review:
+      record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m2-r1.md
+      status: clean-with-notes
+      findings: none
+  M3:
+    status: closed
+    validation:
+      - command: python scripts/check_asset_manifest.py
+        result: failed-before-implementation
+        evidence: Missing asset manifest and M3 asset-manifest fixtures detected before M3 implementation.
+      - command: python scripts/check_alt_text.py
+        result: failed-before-implementation
+        evidence: Missing asset manifest detected before M3 implementation.
+      - command: python scripts/optimize_images.py --check
+        result: failed-before-implementation
+        evidence: Missing generated asset directory detected before M3 implementation.
+      - command: python scripts/validate_lessons.py
+        result: failed-before-implementation
+        evidence: Missing device_behavior_dependency field detected before M3 lesson validation update.
+      - command: python -m py_compile scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py scripts/validate_repo_health.py
+        result: passed
+        evidence: M3 validation scripts compiled successfully.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Generated-asset metadata checks and fixture expectations satisfied.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Educational alt-text checks satisfied.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: No generated image files are present before M4 seed assets; check mode passed.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson validation passed with device-behavior deferral field.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Repository health remained satisfied after M3.
+      - command: python scripts/check_repo_health_fixtures.py
+        result: passed
+        evidence: Forbidden-path fixtures under tests remained allowed while a secret-like value under tests failed repository health with SECRET_PATTERN.
+      - command: python -m py_compile scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/validate_lessons.py
+        result: passed
+        evidence: M3 repository-health fixture and validation scripts compiled after CR-M3-001 resolution.
+      - command: python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check && python scripts/validate_lessons.py
+        result: passed
+        evidence: Full M3 asset, alt-text, image-size, and lesson validation passed after CR-M3-001 resolution.
+    review:
+      record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m3-r2.md
+      prior_record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m3-r1.md
+      status: clean-with-notes
+      findings: none
+      resolved_findings: CR-M3-001
+  M4:
+    status: closed
+    validation:
+      - command: python scripts/check_seed_lessons.py
+        result: failed-before-implementation
+        evidence: Seed lesson validator detected shell copy, missing overlays, missing generated assets, and draft review statuses before M4 implementation.
+      - command: python scripts/check_seed_lessons.py
+        result: passed
+        evidence: M4 starter lessons and generated assets are complete.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson schema and curriculum validation passed after M4 seed lesson completion.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Seed generated asset metadata, prompt references, labels, license notes, provenance notes, review status, and file paths passed validation.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Seed asset and overlay educational alt text passed validation.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Seed generated PNG assets are below the direct-Git size threshold.
+      - command: python -m py_compile scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py
+        result: passed
+        evidence: M4 seed lesson and repository validation scripts compiled successfully.
+      - command: python scripts/check_seed_lessons.py && python scripts/validate_lessons.py && python scripts/check_asset_manifest.py && python scripts/check_alt_text.py && python scripts/optimize_images.py --check
+        result: passed
+        evidence: M4 validation set passed after CR-M4-001 test-spec command mapping resolution.
+    review:
+      record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m4-r2.md
+      prior_record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m4-r1.md
+      status: clean-with-notes
+      findings: none
+      resolved_findings: CR-M4-001
+  M5:
+    status: closed
+    validation:
+      - command: python scripts/validate_all.py
+        result: failed-before-implementation
+        evidence: Aggregate validation command was missing before M5 implementation.
+      - command: python -m py_compile scripts/validate_all.py scripts/validate_repo_health.py
+        result: passed
+        evidence: M5 aggregate and repository-health validators compiled successfully.
+      - command: python scripts/validate_all.py
+        result: failed-during-implementation
+        evidence: Aggregate validation included generated __pycache__ bytecode after py_compile; repository-health file iteration was updated to ignore generated Python cache directories.
+      - command: python -m py_compile scripts/validate_all.py scripts/check_seed_lessons.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py
+        result: passed
+        evidence: Full validation script set compiled successfully after the generated-cache exclusion.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Full bootstrap validation passed across repository health, forbidden-path, secret-scanning, broken-link fixtures, lessons, seed lessons, assets, alt text, and generated image sizes.
+    review:
+      record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-m5-r1.md
+      status: clean-with-notes
+      findings: none
+final_reviews:
+  code_review:
+    record: docs/changes/open-photo-coach-bootstrap/reviews/code-review-final-r1.md
+    status: clean-with-notes
+    findings: none
+    validation:
+      - command: python -m py_compile scripts/validate_all.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/check_seed_lessons.py
+        result: passed
+        evidence: Final holistic review compiled all validation scripts successfully.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Final holistic review passed the aggregate bootstrap validation command.
+explain_change:
+  artifact: docs/changes/open-photo-coach-bootstrap/explain-change.md
+  status: complete
+  next_stage: verify
+ci_maintenance:
+  artifact: docs/changes/open-photo-coach-bootstrap/ci-maintenance.md
+  status: reviewed
+  workflow: .github/workflows/validate-content.yml
+  findings: none
+verify:
+  artifact: docs/changes/open-photo-coach-bootstrap/verify-report.md
+  status: complete
+  branch_ready: true
+  hosted_ci_status: not-observed
+  next_stage: pr
+  validation:
+    - command: python -m py_compile scripts/validate_all.py scripts/check_repo_health_fixtures.py scripts/validate_repo_health.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/check_seed_lessons.py
+      result: passed
+      evidence: All validation scripts compiled successfully.
+    - command: python scripts/validate_all.py
+      result: passed
+      evidence: Aggregate bootstrap validation passed.
+    - command: forbidden first-release directory scan outside .git, .agents, and tests
+      result: passed
+      evidence: No forbidden first-release directories were found outside fixture scope.
+    - command: generated image size validation with 10 MB per-file limit
+      result: passed
+      evidence: Superseded by manifest-backed generated image size validation after high-quality image replacement.
+pr:
+  status: opened
+  url: https://github.com/xiongxianfei/open-photo-coach/pull/1
+  branch_ready_source: docs/changes/open-photo-coach-bootstrap/verify-report.md
+  pr_body_ready: true
+  pr_open_ready: true
+  hosted_ci_status: passed
+  hosted_ci_evidence: https://github.com/xiongxianfei/open-photo-coach/actions/runs/28981419287/job/86000832198

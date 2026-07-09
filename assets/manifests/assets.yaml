@@ -1,0 +1,158 @@
+{
+  "manifest_schema_version": 1,
+  "settings": {
+    "max_generated_asset_bytes": 10000000,
+    "allowed_source_types": [
+      "generated"
+    ],
+    "content_license": "CC BY 4.0"
+  },
+  "assets": [
+    {
+      "id": "opc-001-focus-exposure-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/001-clean-lens-focus-exposure/before.png",
+      "prompt_reference": "content/lessons/001-clean-lens-focus-exposure/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching lens cleanliness, focus, and exposure problems in a controlled scene.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational example where a phone composition has a soft subject edge and distracting bright exposure in the frame.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "001-clean-lens-focus-exposure"
+      ]
+    },
+    {
+      "id": "opc-001-focus-exposure-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/001-clean-lens-focus-exposure/after.png",
+      "prompt_reference": "content/lessons/001-clean-lens-focus-exposure/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a corrected phone frame with clearer focus and controlled exposure.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational example with the subject in sharp focus and exposure lowered so the frame supports the main object.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "001-clean-lens-focus-exposure"
+      ]
+    },
+    {
+      "id": "opc-002-rule-thirds-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/002-rule-of-thirds/before.png",
+      "prompt_reference": "content/lessons/002-rule-of-thirds/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a centered subject with unused surrounding frame space.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational composition example with the subject centered while the frame space around it does not add context.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ]
+    },
+    {
+      "id": "opc-002-rule-thirds-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/002-rule-of-thirds/after.png",
+      "prompt_reference": "content/lessons/002-rule-of-thirds/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for rule-of-thirds subject placement with useful contextual space.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational composition example placing the subject near a rule-of-thirds frame intersection with useful open space.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ]
+    },
+    {
+      "id": "opc-003-symmetry-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/003-center-composition-symmetry/before.png",
+      "prompt_reference": "content/lessons/003-center-composition-symmetry/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a nearly symmetrical subject framed off axis.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational example where the subject is near the center but the frame edges and symmetry feel unsettled.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "003-center-composition-symmetry"
+      ]
+    },
+    {
+      "id": "opc-003-symmetry-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/003-center-composition-symmetry/after.png",
+      "prompt_reference": "content/lessons/003-center-composition-symmetry/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for deliberate centered composition and clean symmetry.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational example with a centered subject and balanced frame edges that support a symmetry lesson.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "003-center-composition-symmetry"
+      ]
+    }
+  ],
+  "overlays": [
+    {
+      "id": "opc-001-focus-exposure-overlay",
+      "file_path": "assets/overlays/001-clean-lens-focus-exposure/focus-exposure-overlay.json",
+      "lesson_refs": [
+        "001-clean-lens-focus-exposure"
+      ],
+      "alt_text": "Overlay explaining the subject focus target, exposure warning area, and frame cleanup action for a phone lesson.",
+      "text_equivalent": "The overlay marks the intended subject focus point and the bright area to control before making the final frame.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-002-rule-thirds-overlay",
+      "file_path": "assets/overlays/002-rule-of-thirds/rule-thirds-overlay.json",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ],
+      "alt_text": "Overlay showing rule-of-thirds frame lines and the subject position near a composition intersection.",
+      "text_equivalent": "The overlay divides the frame into thirds and marks the subject near an intersection while noting why the open space matters.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-003-symmetry-overlay",
+      "file_path": "assets/overlays/003-center-composition-symmetry/symmetry-overlay.json",
+      "lesson_refs": [
+        "003-center-composition-symmetry"
+      ],
+      "alt_text": "Overlay marking the central frame axis and balanced edge spacing for a symmetry composition lesson.",
+      "text_equivalent": "The overlay shows the vertical center axis and equal side spacing that make a centered composition feel deliberate.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-001-focus-exposure-annotated",
+      "file_path": "assets/overlays/001-clean-lens-focus-exposure/focus-exposure-annotated.png",
+      "lesson_refs": [
+        "001-clean-lens-focus-exposure"
+      ],
+      "alt_text": "Annotated generated image showing the subject focus area, bright exposure distraction, and phone correction guide inside the frame.",
+      "text_equivalent": "The annotated image marks the plant as the subject focus target, identifies the bright window as an exposure distraction, and explains that the learner should focus first before lowering exposure slightly.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-002-rule-thirds-annotated",
+      "file_path": "assets/overlays/002-rule-of-thirds/rule-thirds-annotated.png",
+      "lesson_refs": [
+        "002-rule-of-thirds"
+      ],
+      "alt_text": "Annotated generated image showing blue rule-of-thirds composition lines, the subject near a thirds line, and useful frame space.",
+      "text_equivalent": "The annotated image divides the photo frame into thirds, marks the person as the subject near a composition guide line, and explains that the open path space should support the subject instead of becoming clutter.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-003-symmetry-annotated",
+      "file_path": "assets/overlays/003-center-composition-symmetry/symmetry-annotated.png",
+      "lesson_refs": [
+        "003-center-composition-symmetry"
+      ],
+      "alt_text": "Annotated generated image showing the center composition axis, subject placement, balanced frame edges, and distraction checks.",
+      "text_equivalent": "The annotated image marks the vertical center line through the plant subject, shows balanced spacing on both frame edges, and warns the learner to check edge distractions before shooting.",
+      "review_status": "needs-review"
+    }
+  ]
+}

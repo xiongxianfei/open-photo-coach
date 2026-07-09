@@ -1,0 +1,33 @@
+{
+  "id": "003-center-composition-symmetry",
+  "title": "Center Composition and Symmetry",
+  "level": "beginner",
+  "category": "composition",
+  "technique": "center-composition-symmetry",
+  "learning_goal": "Recognize when centered placement strengthens directness, balance, or symmetry.",
+  "phone_action": "Stand square to the subject and align the center of the frame with the strongest symmetrical axis.",
+  "practice_drill": "Photograph a doorway, object, or face with a centered frame and a slightly off-center frame.",
+  "self_check_rubric": [
+    "The central subject feels deliberate.",
+    "Symmetry is clean enough to support the frame.",
+    "Edges do not distract from the center."
+  ],
+  "common_mistakes": [
+    "Centering every subject by habit.",
+    "Ignoring tilted lines near the edge.",
+    "Using symmetry when the background is uneven."
+  ],
+  "review_status": "needs-review",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Use grid lines to square vertical and horizontal edges."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}
