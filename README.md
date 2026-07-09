@@ -46,6 +46,18 @@ The intended learning loop is:
 Concept -> bad and good examples -> visual explanation -> phone action -> practice drill -> self-check rubric -> common mistakes
 ```
 
+## Curriculum Map
+
+The V1 curriculum is a phone-first path from basic capture control to intentional composition and light judgment.
+
+| Stage | Lessons | What the learner practices |
+|---|---|---|
+| Phone foundations | 001 | Clean the lens, tap to focus, and adjust exposure before judging composition. |
+| Subject placement | 002-003 | Choose off-center balance, centered composition, or symmetry based on the subject. |
+| Composition structure | 004-007 | Use lines, depth layers, frames, and negative space to guide attention. |
+| Light judgment | 008-009 | Notice light direction and choose or adapt to softer or harsher light. |
+| Scene cleanup and lens choice | 010 | Reduce background distractions and choose a phone lens or position that clarifies the subject. |
+
 For a first pass, use the V1 phone foundations lessons:
 
 - [Clean Lens, Focus, and Exposure](learn/001-clean-lens-focus-exposure.md)
