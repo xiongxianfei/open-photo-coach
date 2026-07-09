@@ -64,14 +64,14 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M2. Composition Structure Lessons
-- Current milestone state: implemented
-- Last reviewed milestone: M1
-- Review status: pending code-review for M2
-- Remaining in-scope implementation milestones: M3, M4
+- Current milestone state: resolution-needed
+- Last reviewed milestone: M2
+- Review status: code-review m2 r1 changes-requested
+- Remaining in-scope implementation milestones: M2, M3, M4
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: code-review
+- Next stage: review-resolution
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: M2 code-review, M3-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: CR-M2-001 requires review-resolution before M2 can close; M3-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
 
 ## Milestones
 
@@ -106,7 +106,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ### M2. Composition Structure Lessons
 
-- Milestone state: implemented
+- Milestone state: resolution-needed
 - Goal: Complete lessons 004-007 with generated examples, annotated PNGs, phone actions, drills, rubrics, common mistakes, prompts, and metadata.
 - Requirements: R1-R12, R17-R29, R31-R33, R35
 - Lessons:
@@ -152,6 +152,8 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
   - `python scripts/check_alt_text.py` passed.
   - `python scripts/optimize_images.py --check` passed.
   - `python scripts/validate_all.py` passed.
+- Review findings:
+  - CR-M2-001: `assets/overlays/004-leading-lines/leading-lines-annotated.png` uses a horizontal blue line instead of guide marks following the converging leading-line structure described by the lesson and metadata.
 - Expected observable result: learners can complete the four composition structure lessons using examples, annotations, and private practice.
 - Risks:
   - Generated images may look attractive but not teach one clear instructional variable.

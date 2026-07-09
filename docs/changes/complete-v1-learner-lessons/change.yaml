@@ -7,7 +7,7 @@ architecture: docs/changes/complete-v1-learner-lessons/architecture-assessment.m
 plan: docs/plans/2026-07-09-complete-v1-learner-lessons.md
 test_spec: specs/complete-v1-learner-lessons.test.md
 current_milestone: M2
-current_stage: code-review
+current_stage: review-resolution
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -59,7 +59,7 @@ implementation:
       findings: none
       resolved_findings: CR-M1-001, CR-M1-002
   M2:
-    status: implemented
+    status: resolution-needed
     validation:
       - command: python scripts/check_v1_lessons.py
         result: passed
@@ -80,9 +80,9 @@ implementation:
         result: passed
         evidence: Aggregate repository validation passed after M2 implementation.
     review:
-      record: pending
-      status: pending-code-review
-      findings: pending
+      record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m2-r1.md
+      status: changes-requested
+      findings: CR-M2-001
   M3:
     status: planned
   M4:
@@ -94,7 +94,7 @@ final_reviews:
 explain_change:
   artifact: docs/changes/complete-v1-learner-lessons/explain-change.md
   status: m1-drafted
-  next_stage: code-review
+  next_stage: review-resolution
 verify:
   status: pending
 pr:
