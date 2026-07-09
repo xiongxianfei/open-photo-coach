@@ -2,9 +2,9 @@
 
 ## Status
 
-- Status: reviewed
-- Plan lifecycle state: active
-- Terminal disposition: none
+- Status: done
+- Plan lifecycle state: done
+- Terminal disposition: pr-opened
 
 ## Purpose / big picture
 
@@ -64,14 +64,14 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M5. Lifecycle Closeout
-- Current milestone state: active
-- Last reviewed milestone: final holistic review
+- Current milestone state: closed
+- Last reviewed milestone: M5
 - Review status: final holistic code-review r1 clean-with-notes
 - Remaining in-scope implementation milestones: none
-- Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: pr
-- Final closeout readiness: not ready
-- Reason final closeout is or is not ready: Verify is complete; PR handoff remains incomplete.
+- Remaining completion gates after implementation milestones: none
+- Next stage: none
+- Final closeout readiness: complete
+- Reason final closeout is or is not ready: PR handoff opened https://github.com/xiongxianfei/open-photo-coach/pull/2; hosted CI is pending or not observed at handoff.
 
 ## Milestones
 
@@ -257,7 +257,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ### M5. Lifecycle Closeout
 
-- Lifecycle gate state: active
+- Lifecycle gate state: closed
 - Goal: Prepare the completed V1 lesson set for final review, rationale, verification, and PR handoff.
 - Requirements: R1-R35
 - Files/components likely touched:
@@ -280,6 +280,11 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 - Verify evidence:
   - `docs/changes/complete-v1-learner-lessons/verify-report.md` recorded branch-ready local verification.
   - Hosted CI was not observed during local verification.
+- PR evidence:
+  - PR opened: https://github.com/xiongxianfei/open-photo-coach/pull/2
+  - Branch: `complete-v1-learner-lessons`
+  - Base: `main`
+  - Hosted CI status at handoff: pending or not observed.
 - Validation commands:
   - `python scripts/validate_all.py`
   - Any targeted validators added by M1-M4.

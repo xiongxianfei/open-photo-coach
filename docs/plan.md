@@ -2,9 +2,7 @@
 
 ## Active
 
-| Plan | State | Next stage |
-|---|---|---|
-| [Complete V1 Learner Lessons](plans/2026-07-09-complete-v1-learner-lessons.md) | active | pr |
+None.
 
 ## Blocked
 
@@ -14,4 +12,5 @@ None.
 
 | Plan | State | Result |
 |---|---|---|
+| [Complete V1 Learner Lessons](plans/2026-07-09-complete-v1-learner-lessons.md) | done | PR opened: https://github.com/xiongxianfei/open-photo-coach/pull/2 |
 | [OpenPhotoCoach Bootstrap](plans/2026-07-08-open-photo-coach-bootstrap.md) | done | PR opened: https://github.com/xiongxianfei/open-photo-coach/pull/1 |
