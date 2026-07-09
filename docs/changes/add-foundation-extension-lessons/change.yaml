@@ -7,7 +7,7 @@ architecture: docs/changes/add-foundation-extension-lessons/architecture-assessm
 plan: docs/plans/2026-07-09-add-foundation-extension-lessons.md
 test_spec: specs/add-foundation-extension-lessons.test.md
 current_milestone: M4
-current_stage: final-code-review
+current_stage: explain-change
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -138,7 +138,9 @@ implementation:
       findings: none
 final_reviews:
   code_review:
-    status: not-started
+    status: clean-with-notes
+    record: docs/changes/add-foundation-extension-lessons/reviews/code-review-final-r1.md
+    findings: none
 explain_change:
   status: not-started
 verify:

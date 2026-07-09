@@ -11,3 +11,4 @@
 | 2026-07-09 | code-review | 1 | [code-review-m2-r1.md](reviews/code-review-m2-r1.md) | clean-with-notes | none | M2 is closed; proceed to M3 implementation. |
 | 2026-07-09 | code-review | 1 | [code-review-m3-r1.md](reviews/code-review-m3-r1.md) | clean-with-notes | none | M3 is closed; proceed to M4 implementation. |
 | 2026-07-09 | code-review | 1 | [code-review-m4-r1.md](reviews/code-review-m4-r1.md) | clean-with-notes | none | M4 is closed; proceed to final holistic code-review. |
+| 2026-07-09 | final-code-review | 1 | [code-review-final-r1.md](reviews/code-review-final-r1.md) | clean-with-notes | none | Full change review is clean; proceed to explain-change. |
