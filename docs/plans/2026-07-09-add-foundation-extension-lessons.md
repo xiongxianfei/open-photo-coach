@@ -67,14 +67,14 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M4. Color, Contrast, Texture, Pattern, and Curriculum Consistency
-- Current milestone state: review-requested
-- Last reviewed milestone: M3. Timing, Motion, and Editing Lessons
-- Review status: M4 implementation complete and awaiting code-review.
-- Remaining in-scope implementation milestones: M4
+- Current milestone state: closed
+- Last reviewed milestone: M4. Color, Contrast, Texture, Pattern, and Curriculum Consistency
+- Review status: M4 code-review R1 recorded `clean-with-notes`; no review-resolution required.
+- Remaining in-scope implementation milestones: none
 - Remaining completion gates after implementation milestones: final holistic code-review, explain-change, verify, PR handoff
-- Next stage: code-review M4
+- Next stage: final holistic code-review
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M4 is implemented but not yet reviewed.
+- Reason final closeout is or is not ready: all implementation milestones are closed; final holistic code-review has not run yet.
 
 ## Milestones
 
@@ -245,7 +245,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ### M4. Color, Contrast, Texture, Pattern, and Curriculum Consistency
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Complete lesson 017 and align the extension layer with the existing learner path.
 - Requirements: R1-R12, R19, R22-R30
 - Lessons:
@@ -286,6 +286,9 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
   - Added technique metadata for the new visual-design technique so existing lesson validation recognizes the content-model files.
   - Updated `learn/README.md` to link lesson 017 now that the learner page exists, completing the V1.1 extension navigation path.
   - Root `README.md` was already modified before this milestone and remains unaffected by this implementation.
+- Review closeout:
+  - Code-review M4 R1 recorded `clean-with-notes`; no material findings and no review-resolution required.
+  - M4 is closed and the active handoff moves to final holistic code-review.
 - Expected observable result: the V1.1 extension path is complete and navigable from lesson 011 through lesson 017.
 - Risks:
   - Consistency edits could regress completed V1 Core lessons.
@@ -359,6 +362,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | M3 implemented lessons 014-016 with text-based visual examples, practice drills, device-behavior caveats, metadata, and validation evidence; M3 moved to review-requested. |
 | 2026-07-09 | M3 code-review recorded `clean-with-notes`; M3 closed and M4 implementation is next. |
 | 2026-07-09 | M4 implemented lesson 017 with generated educational diagrams, one annotated overlay, prompt files, manifest metadata, and validation evidence; M4 moved to review-requested. |
+| 2026-07-09 | M4 code-review recorded `clean-with-notes`; all implementation milestones are closed and final holistic code-review is next. |
 
 ## Decision log
 
@@ -448,6 +452,8 @@ Not started.
 
 ## Readiness
 
-M4 is ready for code-review.
+M4 is closed.
 
-The plan is not ready for final closeout until M4 is reviewed and downstream lifecycle gates run.
+The plan is ready for final holistic code-review.
+
+The plan is not ready for explain-change, verify, or PR handoff until final holistic code-review completes.

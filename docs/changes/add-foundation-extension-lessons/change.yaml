@@ -7,7 +7,7 @@ architecture: docs/changes/add-foundation-extension-lessons/architecture-assessm
 plan: docs/plans/2026-07-09-add-foundation-extension-lessons.md
 test_spec: specs/add-foundation-extension-lessons.test.md
 current_milestone: M4
-current_stage: code-review
+current_stage: final-code-review
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -106,7 +106,7 @@ implementation:
       record: docs/changes/add-foundation-extension-lessons/reviews/code-review-m3-r1.md
       findings: none
   M4:
-    status: review-requested
+    status: closed
     validation:
       - command: python scripts/check_foundation_extensions.py
         result: passed
@@ -133,7 +133,9 @@ implementation:
         result: passed
         evidence: Aggregate validation passed after M4 content, assets, manifest, and navigation updates.
     review:
-      status: requested
+      status: clean-with-notes
+      record: docs/changes/add-foundation-extension-lessons/reviews/code-review-m4-r1.md
+      findings: none
 final_reviews:
   code_review:
     status: not-started
