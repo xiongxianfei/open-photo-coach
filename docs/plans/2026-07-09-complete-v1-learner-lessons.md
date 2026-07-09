@@ -64,14 +64,14 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M5. Lifecycle Closeout
-- Current milestone state: planned
+- Current milestone state: active
 - Last reviewed milestone: final holistic review
 - Review status: final holistic code-review r1 clean-with-notes
 - Remaining in-scope implementation milestones: none
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: verify
+- Next stage: pr
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: Verify and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: Verify is complete; PR handoff remains incomplete.
 
 ## Milestones
 
@@ -257,7 +257,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ### M5. Lifecycle Closeout
 
-- Lifecycle gate state: planned
+- Lifecycle gate state: active
 - Goal: Prepare the completed V1 lesson set for final review, rationale, verification, and PR handoff.
 - Requirements: R1-R35
 - Files/components likely touched:
@@ -277,6 +277,9 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
   - Final holistic code-review R1 recorded `clean-with-notes`; no material findings remain.
 - Explain-change evidence:
   - `docs/changes/complete-v1-learner-lessons/explain-change.md` updated for the full final reviewed diff.
+- Verify evidence:
+  - `docs/changes/complete-v1-learner-lessons/verify-report.md` recorded branch-ready local verification.
+  - Hosted CI was not observed during local verification.
 - Validation commands:
   - `python scripts/validate_all.py`
   - Any targeted validators added by M1-M4.
