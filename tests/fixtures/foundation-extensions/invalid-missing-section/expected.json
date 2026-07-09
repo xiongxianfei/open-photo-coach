@@ -1,0 +1,13 @@
+{
+  "should_pass": false,
+  "base_case": "valid",
+  "target_lessons": ["011-perspective-camera-position"],
+  "replace_text": [
+    {
+      "path": "learn/011-perspective-camera-position.md",
+      "old": "## Diagnostic Questions",
+      "new": "## Questions"
+    }
+  ],
+  "expected_codes": ["EXT_LEARN_SECTION"]
+}

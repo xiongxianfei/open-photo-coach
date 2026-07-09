@@ -1,0 +1,9 @@
+# Review Log: Add Foundation-Extension Lessons
+
+| Date | Stage | Round | Artifact | Status | Material findings | Notes |
+|---|---|---:|---|---|---|---|
+| 2026-07-09 | proposal-review | 1 | [proposal-review-r1.md](reviews/proposal-review-r1.md) | changes-requested | PR-FEL-001 | Direction is strong, but proposal open-question decisions must be recorded before acceptance or spec reliance. |
+| 2026-07-09 | proposal-review | 2 | [proposal-review-r2.md](reviews/proposal-review-r2.md) | approved | none | PR-FEL-001 is resolved; proposal is ready for owner acceptance before spec authoring. |
+| 2026-07-09 | spec-review | 1 | [spec-review-r1.md](reviews/spec-review-r1.md) | approved | none | Spec is approved; architecture assessment recorded as not required. |
+| 2026-07-09 | plan-review | 1 | [plan-review-r1.md](reviews/plan-review-r1.md) | approved | none | Plan is approved and ready for test-spec authoring. |
+| 2026-07-09 | test-spec-review | 1 | [test-spec-review-r1.md](reviews/test-spec-review-r1.md) | approved | none | Test spec is approved and implementation handoff is allowed for M1. |

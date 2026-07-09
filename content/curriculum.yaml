@@ -73,5 +73,63 @@
       "category": "composition",
       "level": "beginner"
     }
+  ],
+  "v1_1_foundation_extensions": [
+    {
+      "lesson_id": "011-perspective-camera-position",
+      "title": "Perspective and Camera Position",
+      "technique": "perspective-camera-position",
+      "category": "composition",
+      "level": "beginner",
+      "curriculum_layer": "foundation-extension"
+    },
+    {
+      "lesson_id": "012-shot-sizes-storytelling",
+      "title": "Shot Sizes and Visual Storytelling",
+      "technique": "shot-sizes-storytelling",
+      "category": "visual-storytelling",
+      "level": "beginner",
+      "curriculum_layer": "foundation-extension"
+    },
+    {
+      "lesson_id": "013-subject-selection-visual-hierarchy",
+      "title": "Subject Selection and Visual Hierarchy",
+      "technique": "subject-selection-visual-hierarchy",
+      "category": "composition",
+      "level": "beginner",
+      "curriculum_layer": "foundation-extension"
+    },
+    {
+      "lesson_id": "014-timing-gesture-moment",
+      "title": "Timing, Gesture, and the Moment",
+      "technique": "timing-gesture-moment",
+      "category": "capture-decision",
+      "level": "beginner",
+      "curriculum_layer": "foundation-extension"
+    },
+    {
+      "lesson_id": "015-motion-freeze-blur-burst-pan",
+      "title": "Motion: Freeze, Blur, Burst, and Pan",
+      "technique": "motion-freeze-blur-burst-pan",
+      "category": "capture-decision",
+      "level": "beginner",
+      "curriculum_layer": "foundation-extension"
+    },
+    {
+      "lesson_id": "016-editing-basics-phone-photos",
+      "title": "Editing Basics for Phone Photos",
+      "technique": "editing-basics-phone-photos",
+      "category": "editing-judgment",
+      "level": "beginner",
+      "curriculum_layer": "foundation-extension"
+    },
+    {
+      "lesson_id": "017-color-contrast-texture-pattern",
+      "title": "Color, Contrast, Texture, and Pattern",
+      "technique": "color-contrast-texture-pattern",
+      "category": "visual-design",
+      "level": "beginner",
+      "curriculum_layer": "foundation-extension"
+    }
   ]
 }

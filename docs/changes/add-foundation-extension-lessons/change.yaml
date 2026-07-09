@@ -1,0 +1,67 @@
+change_id: add-foundation-extension-lessons
+title: Add Foundation-Extension Lessons
+status: active
+proposal: docs/proposals/2026-07-09-add-foundation-extension-lessons.md
+spec: specs/add-foundation-extension-lessons.md
+architecture: docs/changes/add-foundation-extension-lessons/architecture-assessment.md
+plan: docs/plans/2026-07-09-add-foundation-extension-lessons.md
+test_spec: specs/add-foundation-extension-lessons.test.md
+current_milestone: M1
+current_stage: code-review
+review_status:
+  proposal_review: approved
+  spec_review: approved
+  architecture_review: architecture-not-required
+  plan_review: approved
+  test_spec_review: approved
+implementation:
+  M1:
+    status: review-requested
+    validation:
+      - command: python scripts/check_foundation_extensions.py
+        result: failed-before-implementation
+        evidence: Missing navigation split and V1.1 curriculum metadata produced EXT_NAV_SECTION, EXT_NAV_EXTENSION, and EXT_CURRICULUM_LAYER before M1 implementation.
+      - command: python scripts/check_foundation_extensions.py
+        result: passed
+        evidence: Foundation extension contract and navigation checks passed after M1 implementation.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: Existing V1 lesson completion validation remained green.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Existing lesson schema and curriculum validation remained green after adding the V1.1 curriculum layer.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Repository health and Markdown link validation remained green.
+      - command: python -m py_compile scripts/check_foundation_extensions.py scripts/validate_all.py scripts/check_v1_lessons.py scripts/validate_lessons.py scripts/validate_repo_health.py
+        result: passed
+        evidence: Touched and related validation scripts compile.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed with foundation-extension validation included.
+    review:
+      status: requested
+  M2:
+    status: planned
+    validation: []
+    review:
+      status: not-started
+  M3:
+    status: planned
+    validation: []
+    review:
+      status: not-started
+  M4:
+    status: planned
+    validation: []
+    review:
+      status: not-started
+final_reviews:
+  code_review:
+    status: not-started
+explain_change:
+  status: not-started
+verify:
+  status: not-started
+pr:
+  status: not-started

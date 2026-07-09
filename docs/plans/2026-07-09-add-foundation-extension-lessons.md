@@ -1,0 +1,337 @@
+# Add Foundation-Extension Lessons Plan
+
+## Status
+
+- Status: active
+- Plan lifecycle state: active
+- Terminal disposition: not-applicable
+
+## Purpose / big picture
+
+This plan sequences the accepted V1.1 Foundation Extension initiative into reviewable batches.
+
+It keeps validation, high-certainty visual lessons, timing/motion/editing caveat-heavy lessons, color/design work, and lifecycle closeout separate so lesson quality, generated assets, annotations, accessibility text, and device-behavior boundaries can be reviewed without one oversized implementation batch.
+
+## Source artifacts
+
+- Proposal: `docs/proposals/2026-07-09-add-foundation-extension-lessons.md`
+- Proposal review: `docs/changes/add-foundation-extension-lessons/reviews/proposal-review-r2.md`
+- Spec: `specs/add-foundation-extension-lessons.md`
+- Spec review: `docs/changes/add-foundation-extension-lessons/reviews/spec-review-r1.md`
+- Architecture: `docs/changes/add-foundation-extension-lessons/architecture-assessment.md` (`architecture-not-required`)
+- Test spec: `specs/add-foundation-extension-lessons.test.md`
+
+## Context and orientation
+
+The repository is documentation-only.
+
+The first ten phone foundations lessons are complete.
+
+The implementation will add V1.1 Foundation Extensions after those lessons using existing repository surfaces:
+
+- `learn/` for learner-facing Markdown pages;
+- `learn/README.md` for the canonical learner curriculum map;
+- `content/lessons/<lesson-id>/` for lesson source files and prompt files;
+- `assets/generated/<lesson-id>/` for selected generated educational examples;
+- `assets/overlays/<lesson-id>/` for deterministic annotated PNGs where useful;
+- `assets/manifests/assets.yaml` for asset and overlay metadata;
+- `scripts/` for validation.
+
+Generated examples should be created manually with stored prompts.
+
+Teaching marks should be added after generation as deterministic annotated PNGs only where they clarify the visual decision.
+
+No app runtime, backend, upload flow, AI critique, real-phone sample library, professional-camera module, use-case guide, or image-generation automation is in scope.
+
+## Non-goals
+
+- Build a website, app, static renderer, backend, dashboard, account system, or upload flow.
+- Add AI critique, face analysis, public submissions, private photo storage, or learner-photo review.
+- Create a real-phone sample library.
+- Teach exact device behavior with generated images.
+- Add professional-camera, manual exposure, RAW, flash, studio-lighting, lens-buying, or camera-system lessons.
+- Add genre-specific use-case guides.
+- Create operational translations.
+- Change licensing, governance, contribution policy, or release policy.
+
+## Requirements covered
+
+| Requirement | Milestone |
+|---|---|
+| R1-R6, R9-R12, R22-R30 | M1 |
+| R1-R15, R22-R30 | M2 |
+| R1-R12, R16-R18, R20-R30 | M3 |
+| R1-R12, R19, R22-R30 | M4 |
+| R1-R30 | M5 |
+
+## Current Handoff Summary
+
+- Current milestone: M1. Extension Contract and Navigation Validation
+- Current milestone state: review-requested
+- Last reviewed milestone: none
+- Review status: implementation complete; awaiting code-review for M1
+- Remaining in-scope implementation milestones: M1, M2, M3, M4
+- Remaining completion gates after implementation milestones: final holistic code-review, explain-change, verify, PR handoff
+- Next stage: code-review M1
+- Final closeout readiness: not-ready
+- Reason final closeout is or is not ready: M1 is implemented but not reviewed; M2-M4 have not started.
+
+## Milestones
+
+### M1. Extension Contract and Navigation Validation
+
+- Milestone state: review-requested
+- Goal: Add or update validation and navigation structure so the repository can distinguish V1.1 extension shells from completed lessons and expose the Core Foundations versus Foundation Extensions curriculum split.
+- Requirements: R1-R6, R9-R12, R22-R30
+- Files/components likely touched:
+  - `learn/README.md`
+  - `scripts/check_v1_lessons.py` or a new extension completion validator
+  - `scripts/validate_all.py`
+  - `scripts/check_asset_manifest.py`
+  - `scripts/check_alt_text.py`
+  - `tests/fixtures/` if fixture coverage is needed
+  - `content/curriculum.yaml` if curriculum metadata needs the V1.1 layer
+- Tests to add/update:
+  - Positive and negative checks for extension lesson required sections.
+  - Negative checks for missing learner pages, shell copy, missing expected generated assets, missing metadata, missing alt text, missing text equivalents, and forbidden surfaces.
+  - Navigation checks that `learn/README.md` splits Core Foundations from Foundation Extensions.
+- Implementation steps:
+  - Define the completed-extension lesson contract in validation.
+  - Add navigation validation for the V1/V1.1 split.
+  - Add fixture or direct negative proof for key extension-completion failures.
+  - Preserve existing V1 lesson-completion validation.
+- Validation commands:
+  - `python scripts/validate_all.py`
+  - Any new targeted extension validator command introduced by this milestone.
+- Validation evidence:
+  - `python scripts/check_foundation_extensions.py` failed before navigation and curriculum metadata updates with `EXT_NAV_SECTION`, `EXT_NAV_EXTENSION`, and `EXT_CURRICULUM_LAYER`.
+  - `python scripts/check_foundation_extensions.py` passed after adding the foundation-extension validator, fixture cases, `learn/README.md` split, and `content/curriculum.yaml` V1.1 layer.
+  - `python scripts/check_v1_lessons.py` passed.
+  - `python scripts/validate_lessons.py` passed.
+  - `python scripts/validate_repo_health.py` passed.
+  - `python -m py_compile scripts/check_foundation_extensions.py scripts/validate_all.py scripts/check_v1_lessons.py scripts/validate_lessons.py scripts/validate_repo_health.py` passed.
+  - `python scripts/validate_all.py` passed with the foundation-extension validator included.
+- Implementation notes:
+  - Added `scripts/check_foundation_extensions.py` with fixture-backed positive and negative checks for extension lesson structure, navigation split, generated educational asset metadata, prompt references, overlay text equivalents, forbidden surfaces, and link safety.
+  - Updated `learn/README.md` to split Core Foundations from Foundation Extensions while listing planned extension lesson titles without links to files that do not exist yet.
+  - Added `v1_1_foundation_extensions` metadata to `content/curriculum.yaml`.
+  - Wired the new validator into `scripts/validate_all.py`.
+  - Root `README.md` was already modified before this milestone and remains unaffected by this implementation.
+- Expected observable result: incomplete lessons 011-017 and incorrect curriculum navigation fail before content batches rely on them.
+- Risks:
+  - Validation could overfit to exact copy instead of required structure.
+  - Recovery: validate stable headings, metadata, links, manifest references, and scope surfaces rather than full prose.
+
+### M2. Viewpoint, Story, and Hierarchy Lessons
+
+- Milestone state: planned
+- Goal: Complete lessons 011-013 with generated educational examples, phone actions, drills, rubrics, diagnostics, reshoot guidance, related links, rule-breaking guidance, prompts, and metadata.
+- Requirements: R1-R15, R22-R30
+- Lessons:
+  - `011-perspective-camera-position`
+  - `012-shot-sizes-storytelling`
+  - `013-subject-selection-visual-hierarchy`
+- Files/components likely touched:
+  - `learn/011-perspective-camera-position.md`
+  - `learn/012-shot-sizes-storytelling.md`
+  - `learn/013-subject-selection-visual-hierarchy.md`
+  - `content/lessons/011-perspective-camera-position/`
+  - `content/lessons/012-shot-sizes-storytelling/`
+  - `content/lessons/013-subject-selection-visual-hierarchy/`
+  - `assets/generated/011-perspective-camera-position/`
+  - `assets/generated/012-shot-sizes-storytelling/`
+  - `assets/generated/013-subject-selection-visual-hierarchy/`
+  - `assets/overlays/011-perspective-camera-position/`
+  - `assets/overlays/012-shot-sizes-storytelling/`
+  - `assets/overlays/013-subject-selection-visual-hierarchy/`
+  - `assets/manifests/assets.yaml`
+- Tests to add/update:
+  - Extension completion validator coverage for lessons 011-013.
+  - Asset manifest and alt-text validation for new generated assets and overlays.
+- Implementation steps:
+  - Draft prompts for expected generated examples.
+  - Generate and select high-quality educational images or sequences.
+  - Add deterministic annotated PNGs where needed to clarify perspective, shot size, or hierarchy.
+  - Complete learner-facing pages and content-model files.
+  - Update prompt files, manifest entries, alt text, text equivalents, and review status.
+- Validation commands:
+  - `python scripts/validate_all.py`
+  - New targeted extension validator command.
+- Expected observable result: learners can practice viewpoint, shot-size storytelling, and hierarchy decisions without upload or app runtime.
+- Risks:
+  - Generated examples may drift into attractive scenes without a single clear teaching variable.
+  - Recovery: regenerate images, simplify examples, or add sparse annotations and stronger Markdown explanations.
+
+### M3. Timing, Motion, and Editing Lessons
+
+- Milestone state: planned
+- Goal: Complete lessons 014-016 with selective or caveated visual examples and strong practice guidance while avoiding exact phone-processing claims.
+- Requirements: R1-R12, R16-R18, R20-R30
+- Lessons:
+  - `014-timing-gesture-moment`
+  - `015-motion-freeze-blur-burst-pan`
+  - `016-editing-basics-phone-photos`
+- Files/components likely touched:
+  - `learn/014-timing-gesture-moment.md`
+  - `learn/015-motion-freeze-blur-burst-pan.md`
+  - `learn/016-editing-basics-phone-photos.md`
+  - `content/lessons/014-timing-gesture-moment/`
+  - `content/lessons/015-motion-freeze-blur-burst-pan/`
+  - `content/lessons/016-editing-basics-phone-photos/`
+  - optional `assets/generated/014-timing-gesture-moment/`
+  - optional `assets/generated/015-motion-freeze-blur-burst-pan/`
+  - optional `assets/generated/016-editing-basics-phone-photos/`
+  - optional `assets/overlays/014-timing-gesture-moment/`
+  - optional `assets/overlays/015-motion-freeze-blur-burst-pan/`
+  - optional `assets/overlays/016-editing-basics-phone-photos/`
+  - `assets/manifests/assets.yaml` if optional assets are used
+- Tests to add/update:
+  - Completion coverage for lessons 014-016.
+  - Caveat detection or manual-review checklist coverage for generated timing, motion, and editing boundaries.
+  - Scope-boundary checks that editing does not become a preset, retouching, beauty-filter, or app-specific tutorial.
+- Implementation steps:
+  - Draft practice-first lesson structures for timing, motion, and editing.
+  - Use generated examples only where they clarify concepts and include caveats.
+  - Add device-behavior caveats for motion and editing.
+  - Complete lesson pages, content files, prompts if needed, rubrics, diagnostics, and metadata.
+- Validation commands:
+  - `python scripts/validate_all.py`
+  - New targeted extension validator command.
+- Expected observable result: learners can practice timing, motion, and restrained editing without being misled about exact phone behavior.
+- Risks:
+  - Motion and editing examples can overpromise phone behavior or drift into app-specific editing advice.
+  - Recovery: replace generated examples with practice-driven comparisons, strengthen caveats, or defer exact behavior to a real-phone sample proposal.
+
+### M4. Color, Contrast, Texture, Pattern, and Curriculum Consistency
+
+- Milestone state: planned
+- Goal: Complete lesson 017 and align the extension layer with the existing learner path.
+- Requirements: R1-R12, R19, R22-R30
+- Lessons:
+  - `017-color-contrast-texture-pattern`
+  - consistency pass for `learn/README.md` and links from lessons 011-017 to relevant core lessons
+- Files/components likely touched:
+  - `learn/017-color-contrast-texture-pattern.md`
+  - `content/lessons/017-color-contrast-texture-pattern/`
+  - `assets/generated/017-color-contrast-texture-pattern/`
+  - `assets/overlays/017-color-contrast-texture-pattern/`
+  - `assets/manifests/assets.yaml`
+  - `learn/README.md`
+  - existing learner pages only for narrow cross-link consistency edits
+- Tests to add/update:
+  - Completion coverage for lesson 017.
+  - Link and manifest checks across lessons 011-017.
+  - Regression coverage that lessons 001-010 remain complete and navigable.
+- Implementation steps:
+  - Generate controlled examples for color contrast, tonal contrast, texture, and pattern.
+  - Add annotated PNGs where needed to clarify visual design decisions.
+  - Complete lesson 017 learner and content files.
+  - Align links and navigation across the foundation-extension layer.
+- Validation commands:
+  - `python scripts/validate_all.py`
+  - New targeted extension validator command.
+- Expected observable result: the V1.1 extension path is complete and navigable from lesson 011 through lesson 017.
+- Risks:
+  - Consistency edits could regress completed V1 Core lessons.
+  - Recovery: keep edits narrowly scoped and rely on V1 completion and seed lesson validation.
+
+### M5. Lifecycle Closeout
+
+- Lifecycle gate state: planned
+- Goal: Complete final holistic review, explain-change, verify, and PR handoff after implementation milestones are closed.
+- Requirements: R1-R30
+- Files/components likely touched:
+  - `docs/changes/add-foundation-extension-lessons/explain-change.md`
+  - `docs/changes/add-foundation-extension-lessons/verify-report.md`
+  - `docs/changes/add-foundation-extension-lessons/change.yaml`
+  - `docs/plans/2026-07-09-add-foundation-extension-lessons.md`
+  - `docs/plan.md`
+- Tests to add/update:
+  - No new implementation tests expected unless final review finds a gap.
+- Implementation steps:
+  - Run final holistic code-review after all implementation milestones close.
+  - Record explain-change.
+  - Run final verify.
+  - Prepare PR handoff.
+- Validation commands:
+  - `python scripts/validate_all.py`
+- Expected observable result: the change has durable rationale, verification evidence, and PR-ready handoff after downstream gates own those claims.
+- Risks:
+  - Lifecycle artifacts drift from implementation reality.
+  - Recovery: update plan, change metadata, explanation, and verify evidence before PR handoff.
+
+## Validation plan
+
+| Command | Purpose | First required |
+|---|---|---|
+| `python scripts/validate_all.py` | Broad local repository validation. | M1 code-review and every later milestone review. |
+| Targeted extension validator, if introduced | Proves V1.1 completion and navigation checks. | M1 code-review. |
+| `python scripts/validate_lessons.py` | Preserves lesson schema and curriculum checks. | M1 code-review. |
+| `python scripts/check_asset_manifest.py` | Proves generated and annotated asset metadata. | M2 code-review when extension assets begin. |
+| `python scripts/check_alt_text.py` | Proves educational alt text and text equivalents. | M2 code-review when extension assets begin. |
+| `python scripts/optimize_images.py --check` | Proves generated and annotated image files stay within size limits. | M2 code-review when extension assets begin. |
+
+## Risks and recovery
+
+| Risk | Recovery |
+|---|---|
+| Validation overfits lesson prose. | Validate stable headings, required metadata, links, and manifest references rather than full copy. |
+| Generated examples are decorative rather than instructional. | Regenerate, simplify the scene, add a text comparison, or add sparse annotations. |
+| Motion or editing examples imply exact phone behavior. | Strengthen caveats, remove the generated example, or defer the behavior to a real-phone sample proposal. |
+| Editing lesson drifts into presets or app tutorial. | Reframe around `Clarify, Don't Rescue` and remove app-specific or automation-heavy guidance. |
+| Asset count grows too quickly. | Store selected final assets only and avoid unused variants. |
+| Navigation changes confuse V1 Core versus V1.1 Extensions. | Keep root README project-oriented and make `learn/README.md` the canonical learner map. |
+
+## Dependencies
+
+- Accepted proposal and approved proposal-review.
+- Approved spec and clean spec-review.
+- Architecture-not-required assessment.
+- Clean plan-review.
+- Active test spec and approved test-spec-review before implementation.
+- Generated image work remains manual and review-gated.
+
+## Progress
+
+| Date | Progress |
+|---|---|
+| 2026-07-09 | Plan created from accepted proposal and approved spec. |
+| 2026-07-09 | M1 implemented and moved to review-requested after targeted and aggregate validation passed. |
+
+## Decision log
+
+| Date | Decision | Reason | Alternatives rejected |
+|---|---|---|---|
+| 2026-07-09 | Sequence validation/navigation before lesson content. | Downstream lesson batches need completion checks before relying on them. | Writing all seven lessons before validators is rejected. |
+| 2026-07-09 | Batch lessons 011-013, 014-016, and 017 separately. | The first batch has expected generated examples, the second has high caveat risk, and the final lesson closes the design/navigation layer. | One large content milestone is rejected as too hard to review. |
+| 2026-07-09 | Keep lifecycle closeout separate from implementation milestones. | Explain-change, verify, and PR readiness are downstream gates, not implementation scope. | Treating implementation completion as Done is rejected. |
+| 2026-07-09 | List planned extension lessons in `learn/README.md` without Markdown links during M1. | Repository health validates Markdown links, and lesson files 011-017 are not created until later milestones. | Linking to future missing files is rejected. |
+
+## Surprises and discoveries
+
+The learner README cannot link to lessons 011-017 until those files exist.
+
+M1 records those lessons as visible planned extension titles instead.
+
+## Validation notes
+
+M1 validation passed:
+
+```sh
+python scripts/check_foundation_extensions.py
+python scripts/check_v1_lessons.py
+python scripts/validate_lessons.py
+python scripts/validate_repo_health.py
+python -m py_compile scripts/check_foundation_extensions.py scripts/validate_all.py scripts/check_v1_lessons.py scripts/validate_lessons.py scripts/validate_repo_health.py
+python scripts/validate_all.py
+```
+
+## Outcome and retrospective
+
+Not started.
+
+## Readiness
+
+M1 is ready for code-review.
+
+The plan is not ready for M2 implementation until M1 receives code-review and any required review-resolution closes.

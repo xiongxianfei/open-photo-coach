@@ -1,0 +1,13 @@
+{
+  "should_pass": false,
+  "base_case": "valid",
+  "target_lessons": ["011-perspective-camera-position"],
+  "replace_text": [
+    {
+      "path": "learn/011-perspective-camera-position.md",
+      "old": "Move the phone before changing settings or cropping.",
+      "new": "Concept shell arrives in later milestones."
+    }
+  ],
+  "expected_codes": ["EXT_SHELL_COPY"]
+}

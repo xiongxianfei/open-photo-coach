@@ -1,0 +1,12 @@
+{
+  "should_pass": false,
+  "base_case": "valid",
+  "target_lessons": ["011-perspective-camera-position"],
+  "remove_manifest_overlay_fields": [
+    {
+      "id": "opc-011-perspective-annotated",
+      "fields": ["text_equivalent"]
+    }
+  ],
+  "expected_codes": ["EXT_OVERLAY_FIELD"]
+}

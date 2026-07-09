@@ -3,7 +3,7 @@
 Start here if you want to practice with your phone.
 These pages hide the repository metadata and show only the lesson, example images, phone action, drill, rubric, and common mistakes.
 
-## V1 Phone Foundations
+## Core Foundations
 
 1. [Clean Lens, Focus, and Exposure](001-clean-lens-focus-exposure.md)
 2. [Rule of Thirds](002-rule-of-thirds.md)
@@ -15,6 +15,19 @@ These pages hide the repository metadata and show only the lesson, example image
 8. [Light Direction](008-light-direction.md)
 9. [Golden Hour vs. Harsh Light](009-golden-hour-harsh-light.md)
 10. [Background Cleanup and Lens Choice](010-background-cleanup-lens-choice.md)
+
+## Foundation Extensions
+
+These V1.1 lessons are the next curriculum layer after the core foundations.
+They are listed here before learner pages are published so the curriculum shape is visible.
+
+011 Perspective and Camera Position
+012 Shot Sizes and Visual Storytelling
+013 Subject Selection and Visual Hierarchy
+014 Timing, Gesture, and the Moment
+015 Motion: Freeze, Blur, Burst, and Pan
+016 Editing Basics for Phone Photos
+017 Color, Contrast, Texture, and Pattern
 
 ## How to Practice
 

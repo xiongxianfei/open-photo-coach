@@ -1,0 +1,9 @@
+{
+  "should_pass": false,
+  "base_case": "valid",
+  "target_lessons": ["011-perspective-camera-position"],
+  "write_text": {
+    "app/upload/index.md": "forbidden upload surface"
+  },
+  "expected_codes": ["EXT_FORBIDDEN_SURFACE"]
+}
