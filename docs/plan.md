@@ -2,7 +2,9 @@
 
 ## Active
 
-None.
+| Plan | State | Next stage |
+|---|---|---|
+| [Complete V1 Learner Lessons](plans/2026-07-09-complete-v1-learner-lessons.md) | active | code-review |
 
 ## Blocked
 

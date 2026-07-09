@@ -1,0 +1,12 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_OVERLAY_TEXT"],
+  "remove_manifest_overlay_fields": [
+    {
+      "id": "opc-004-leading-lines-annotated",
+      "fields": ["text_equivalent"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_ASSET_TOO_LARGE"],
+  "manifest_settings": {
+    "max_generated_asset_bytes": 1
+  }
+}

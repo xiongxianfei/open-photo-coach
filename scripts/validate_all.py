@@ -14,6 +14,7 @@ COMMANDS = [
     ("repository health", [sys.executable, "scripts/validate_repo_health.py"]),
     ("repository health fixtures", [sys.executable, "scripts/check_repo_health_fixtures.py"]),
     ("lesson schema and curriculum", [sys.executable, "scripts/validate_lessons.py"]),
+    ("V1 learner lesson completion", [sys.executable, "scripts/check_v1_lessons.py"]),
     ("seed lessons", [sys.executable, "scripts/check_seed_lessons.py"]),
     ("asset manifest", [sys.executable, "scripts/check_asset_manifest.py"]),
     ("alt text", [sys.executable, "scripts/check_alt_text.py"]),

@@ -1,0 +1,21 @@
+{
+  "should_pass": false,
+  "target_lessons": ["008-light-direction"],
+  "base_case": "valid",
+  "expected_codes": ["V1_DEVICE_CAVEAT"],
+  "write_text": {
+    "learn/008-light-direction.md": "# Light Direction\n\n## Concept\n\nGenerated examples show HDR and exact lens behavior.\n\n## Weak Example\n\n![Weak generated example](../assets/generated/004-leading-lines/before.png)\n\n## Improved Example\n\n![Improved generated example](../assets/generated/004-leading-lines/after.png)\n\n## Annotated Explanation\n\n![Annotated light](../assets/overlays/004-leading-lines/annotated.png)\n\n## Phone Action\n\nTurn the subject toward side light.\n\n## Practice Drill\n\nTry front light and side light.\n\n## Self-Check Rubric\n\n- The light direction is visible.\n\n## Common Mistakes\n\n- Treating harsh glare as subject emphasis.\n",
+    "content/lessons/008-light-direction/lesson.yaml": "{\"id\":\"008-light-direction\",\"title\":\"Light Direction\",\"level\":\"beginner\",\"category\":\"light\",\"technique\":\"light-direction\",\"review_status\":\"needs-review\",\"device_behavior_dependency\":false}\n",
+    "content/lessons/008-light-direction/lesson.md": "# Light Direction\n\nGenerated examples show HDR and exact lens behavior.\n",
+    "content/lessons/008-light-direction/exercises.md": "# Exercises\n\nTry front light and side light.\n",
+    "content/lessons/008-light-direction/rubric.md": "# Rubric\n\nThe light direction should be visible.\n",
+    "content/lessons/008-light-direction/annotations.yaml": "{\"lesson_id\":\"008-light-direction\",\"overlays\":[\"opc-004-leading-lines-annotated\"]}\n"
+  },
+  "replace_text": [
+    {
+      "path": "assets/manifests/assets.yaml",
+      "old": "004-leading-lines",
+      "new": "008-light-direction"
+    }
+  ]
+}

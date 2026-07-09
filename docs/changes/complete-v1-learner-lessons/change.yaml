@@ -1,0 +1,66 @@
+change_id: complete-v1-learner-lessons
+title: Complete V1 Learner Lessons
+status: active
+proposal: docs/proposals/2026-07-09-complete-v1-learner-lessons.md
+spec: specs/complete-v1-learner-lessons.md
+architecture: docs/changes/complete-v1-learner-lessons/architecture-assessment.md
+plan: docs/plans/2026-07-09-complete-v1-learner-lessons.md
+test_spec: specs/complete-v1-learner-lessons.test.md
+current_milestone: M1
+current_stage: code-review
+review_status:
+  proposal_review: approved
+  spec_review: approved
+  architecture_review: architecture-not-required
+  plan_review: approved
+  test_spec_review: approved
+implementation:
+  M1:
+    status: review-requested
+    validation:
+      - command: python scripts/check_v1_lessons.py
+        result: failed-before-implementation
+        evidence: Planned M1 command was missing before implementation.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: V1 completion contract and fixture cases passed.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Existing lesson schema and curriculum validation remained green.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Existing generated-asset metadata validation remained green.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Existing educational alt text validation remained green.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Existing generated image size check remained green.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Existing repository health validation remained green.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed with the V1 completion validator included.
+    review:
+      record: pending
+      status: pending-code-review
+      findings: pending
+  M2:
+    status: planned
+  M3:
+    status: planned
+  M4:
+    status: planned
+final_reviews:
+  code_review:
+    record: pending
+    status: pending
+explain_change:
+  artifact: docs/changes/complete-v1-learner-lessons/explain-change.md
+  status: m1-drafted
+  next_stage: code-review
+verify:
+  status: pending
+pr:
+  status: pending

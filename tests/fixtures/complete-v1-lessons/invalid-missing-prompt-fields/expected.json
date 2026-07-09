@@ -1,0 +1,9 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_PROMPT_FIELDS"],
+  "write_text": {
+    "content/lessons/004-leading-lines/prompts/before.md": "# Prompt\n\nToo thin.\n"
+  }
+}
