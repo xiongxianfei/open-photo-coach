@@ -7,12 +7,12 @@ A wide frame explains place, a medium frame explains action, a close-up explains
 
 ## Good and Bad Examples
 
-![Generated educational shot-size example where one medium frame tries to explain place, action, subject, and detail at the same time.](../../../assets/generated/012-shot-sizes-storytelling/before.png)
+![Generated educational shot-size example where a wide breakfast table frame includes too much room context for a clear story.](../../../assets/generated/012-shot-sizes-storytelling/before.png)
 
-![Generated educational shot-size sequence showing wide, medium, close-up, and detail frames for clearer visual storytelling.](../../../assets/generated/012-shot-sizes-storytelling/after.png)
+![Generated educational shot-size example where a closer medium frame makes the breakfast work scene clearer.](../../../assets/generated/012-shot-sizes-storytelling/after.png)
 
-The weak example asks one frame to do every job.
-The improved example separates the story into wide, medium, close-up, and detail frames.
+The weak example includes too much room context for a clear story.
+The improved example chooses a closer medium frame so the main objects carry the moment.
 
 ## Visual Explanation
 

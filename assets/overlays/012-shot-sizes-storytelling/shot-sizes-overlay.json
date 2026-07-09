@@ -7,12 +7,12 @@
   ],
   "marks": [
     {
-      "type": "overloaded-frame",
-      "description": "The weak frame tries to show context, action, subject, and detail at once."
+      "type": "too-wide-frame",
+      "description": "The weak frame includes too much room and table context for the viewer to know what matters most."
     },
     {
-      "type": "shot-size-sequence",
-      "description": "The improved sequence separates wide, medium, close-up, and detail jobs."
+      "type": "purposeful-medium-frame",
+      "description": "The improved frame moves closer so the mug, plate, and notebook carry the story while the room becomes secondary."
     }
   ]
 }

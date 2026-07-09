@@ -8,11 +8,11 @@
   "marks": [
     {
       "type": "phone-position",
-      "description": "The weak frame uses a comfortable standing-height phone position."
+      "description": "The weak frame uses a high, distant phone position that makes the plant feel small."
     },
     {
-      "type": "subject-background-separation",
-      "description": "The improved frame shows the subject larger and separated from the background bands."
+      "type": "subject-background-relationship",
+      "description": "The improved frame shows the plant larger with the plain wall acting as simple support."
     }
   ]
 }

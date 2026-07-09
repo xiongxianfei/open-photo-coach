@@ -7,16 +7,16 @@ Move the phone higher, lower, closer, farther, left, or right before cropping or
 
 ## Good and Bad Examples
 
-![Generated educational perspective example where eye-level camera position makes the subject blend into a busy background frame.](../../../assets/generated/011-perspective-camera-position/before.png)
+![Generated educational perspective example where a high, distant camera position makes a plant feel small on a table.](../../../assets/generated/011-perspective-camera-position/before.png)
 
-![Generated educational perspective example where a lower and closer camera position separates the subject from the background frame.](../../../assets/generated/011-perspective-camera-position/after.png)
+![Generated educational perspective example where a lower and closer camera position makes the plant larger and clearer.](../../../assets/generated/011-perspective-camera-position/after.png)
 
 The weak example uses a comfortable standing position.
-The improved example changes phone height and distance so the subject has cleaner separation.
+The improved example changes phone height and distance so the subject becomes visually important before cropping.
 
 ## Visual Explanation
 
-The low and closer phone position changes the relationship between subject and background.
+The lower and closer phone position changes the relationship between subject, tabletop, and background.
 The lesson teaches position first, crop second.
 
 ## Phone Action

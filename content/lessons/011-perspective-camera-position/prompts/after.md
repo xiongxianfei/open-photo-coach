@@ -16,22 +16,27 @@ Create the improved generated educational example for a beginner lesson about pe
 
 ```text
 Use case: scientific-educational
-Asset type: phone photography lesson improved example
-Primary request: Create a clean educational image showing the same subject photographed from a lower and closer phone position so the subject separates from the background.
-Scene/backdrop: same simple park bench or chair with background bands shifted lower in the frame.
-Subject: same everyday subject, larger and clearer than in the weak example.
-Composition/framing: horizontal frame, lower viewpoint, closer subject, background no longer cutting through the subject.
-Teaching variable: moving the phone changes visual relationships before crop or settings.
-Style/medium: generated educational diagram with realistic photo-like composition cues, simple shapes, no labels inside the image.
+Asset type: phone photography lesson improved example for OpenPhotoCoach lesson 011 Perspective and Camera Position
+Primary request: Create a realistic educational phone-photography example showing improved camera position and perspective.
+Scene/backdrop: the same kind of ordinary small table beside a simple wall in a home or quiet cafe, easy for a phone user to recreate.
+Subject: one clear everyday subject, a small potted plant on the table.
+Style/medium: natural realistic phone photograph, not cinematic, not commercial, not stylized.
+Composition/framing: horizontal landscape frame. The phone is moved lower and closer to the plant, near plant height, so the plant is larger, the pot shape is visible, and the background wall becomes simple support instead of dominating. Keep the subject slightly off center with a little breathing room. The only lesson change should be viewpoint and distance.
+Lighting/mood: soft natural daylight, realistic phone-photo color and sharpness, calm everyday feel.
+Constraints: no text, no arrows, no labels, no watermark, no camera UI, no fake phone frame, no people, no extra main subjects.
+Avoid: dramatic effects, professional studio lighting, surreal objects, malformed plant or pot, overly polished stock-photo look, heavy blur, extreme wide-angle distortion, cluttered scene, unreadable tiny details.
+Review target: the improvement should be camera position only: lower/closer viewpoint makes the subject more important and the visual relationships clearer.
 ```
 
 ## Negative Constraints
 
-No text, no watermark, no camera UI, no fake phone frame, no real-device claim, no portrait blur claim, no lens compression claim.
+No text, arrows, labels, watermark, camera UI, fake phone frame, people, extra main subjects, dramatic effects, studio lighting, surreal objects, malformed plant or pot, heavy blur, or extreme wide-angle distortion.
 
 ## Review Notes
 
-The improved image should show camera-position change through subject scale and cleaner background relationship.
+- The plant should be the obvious subject.
+- The improvement should come from lower, closer camera position rather than a different topic.
+- Reject if the image contains embedded labels, a fake phone UI, malformed objects, or excessive blur.
 
 ## Status
 

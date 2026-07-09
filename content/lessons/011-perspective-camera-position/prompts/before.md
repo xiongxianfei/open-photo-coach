@@ -16,22 +16,27 @@ Create the weak generated educational example for a beginner lesson about perspe
 
 ```text
 Use case: scientific-educational
-Asset type: phone photography lesson weak example
-Primary request: Create a clean educational image showing an ordinary subject photographed from standing eye level, where background shapes overlap the subject and weaken separation.
-Scene/backdrop: simple park bench or chair with a wall, rail, and horizon-like background bands behind it.
-Subject: one clear everyday subject in the center-left of the frame.
-Composition/framing: horizontal frame, eye-level viewpoint, subject visible but background lines cut through or touch the subject.
-Teaching variable: comfortable camera position creates weak subject-background relationship.
-Style/medium: generated educational diagram with realistic photo-like composition cues, simple shapes, no labels inside the image.
+Asset type: phone photography lesson weak example for OpenPhotoCoach lesson 011 Perspective and Camera Position
+Primary request: Create a realistic educational phone-photography example showing weak camera position and perspective.
+Scene/backdrop: an ordinary small table beside a simple wall in a home or quiet cafe, easy for a phone user to recreate.
+Subject: one clear everyday subject, a small potted plant on the table.
+Style/medium: natural realistic phone photograph, not cinematic, not commercial, not stylized.
+Composition/framing: horizontal landscape frame. The phone is held too high and too far away, looking slightly downward, so the plant looks small and the tabletop and background wall dominate. The subject is readable but weak. Keep the scene simple and uncluttered.
+Lighting/mood: soft natural daylight, realistic phone-photo color and sharpness, calm everyday feel.
+Constraints: no text, no arrows, no labels, no watermark, no camera UI, no fake phone frame, no people, no extra main subjects.
+Avoid: dramatic effects, professional studio lighting, surreal objects, malformed plant or pot, overly polished stock-photo look, heavy blur, extreme wide-angle distortion, cluttered scene, unreadable tiny details.
+Review target: the weakness should be camera position only: high/far viewpoint makes the subject feel distant and visually unimportant.
 ```
 
 ## Negative Constraints
 
-No text, no watermark, no camera UI, no fake phone frame, no real-device claim, no portrait blur claim, no lens compression claim.
+No text, arrows, labels, watermark, camera UI, fake phone frame, people, extra main subjects, dramatic effects, studio lighting, surreal objects, malformed plant or pot, heavy blur, or extreme wide-angle distortion.
 
 ## Review Notes
 
-The weak image should make the subject readable while showing that background overlap comes from phone position.
+- The plant should remain readable.
+- The tabletop and background should dominate because of camera position, not clutter.
+- Reject if the image contains embedded labels, a fake phone UI, malformed objects, or an unrelated subject.
 
 ## Status
 

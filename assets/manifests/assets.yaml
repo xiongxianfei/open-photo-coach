@@ -293,10 +293,10 @@
       "source_type": "generated",
       "file_path": "assets/generated/011-perspective-camera-position/before.png",
       "prompt_reference": "content/lessons/011-perspective-camera-position/prompts/before.md",
-      "provenance_notes": "Generated as a deterministic educational diagram for teaching how standing-height phone position can weaken subject and background separation.",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching how a high, distant phone position can weaken subject importance.",
       "license_notes": "CC BY 4.0",
       "review_status": "needs-review",
-      "alt_text": "Generated educational perspective composition example where an eye-level phone frame lets background bands cut through the subject.",
+      "alt_text": "Generated educational perspective example where a high, distant phone frame makes a small plant feel less important on a large table.",
       "label": "Generated educational example",
       "lesson_refs": [
         "011-perspective-camera-position"
@@ -307,10 +307,10 @@
       "source_type": "generated",
       "file_path": "assets/generated/011-perspective-camera-position/after.png",
       "prompt_reference": "content/lessons/011-perspective-camera-position/prompts/after.md",
-      "provenance_notes": "Generated as a deterministic educational diagram for teaching how a lower and closer phone position improves subject separation.",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching how a lower and closer phone position improves subject importance.",
       "license_notes": "CC BY 4.0",
       "review_status": "needs-review",
-      "alt_text": "Generated educational perspective composition example where a lower closer phone frame makes the subject larger and clearer against the background.",
+      "alt_text": "Generated educational perspective example where a lower closer phone frame makes the plant larger and clearer against a simple wall.",
       "label": "Generated educational example",
       "lesson_refs": [
         "011-perspective-camera-position"
@@ -321,10 +321,10 @@
       "source_type": "generated",
       "file_path": "assets/generated/012-shot-sizes-storytelling/before.png",
       "prompt_reference": "content/lessons/012-shot-sizes-storytelling/prompts/before.md",
-      "provenance_notes": "Generated as a deterministic educational diagram for teaching the limits of one overloaded medium frame.",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching how a too-wide frame weakens story priority.",
       "license_notes": "CC BY 4.0",
       "review_status": "needs-review",
-      "alt_text": "Generated educational shot-size composition example where one medium frame tries to show context, action, subject, and detail at once.",
+      "alt_text": "Generated educational shot-size example where a wide breakfast table frame includes too much room context for a clear story.",
       "label": "Generated educational example",
       "lesson_refs": [
         "012-shot-sizes-storytelling"
@@ -335,10 +335,10 @@
       "source_type": "generated",
       "file_path": "assets/generated/012-shot-sizes-storytelling/after.png",
       "prompt_reference": "content/lessons/012-shot-sizes-storytelling/prompts/after.md",
-      "provenance_notes": "Generated as a deterministic educational diagram for teaching wide, medium, close-up, and detail frame choices.",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching a purposeful closer medium frame.",
       "license_notes": "CC BY 4.0",
       "review_status": "needs-review",
-      "alt_text": "Generated educational shot-size sequence showing four phone frames that separate context, action, subject, and detail.",
+      "alt_text": "Generated educational shot-size example where a closer medium frame makes the breakfast work scene clearer.",
       "label": "Generated educational example",
       "lesson_refs": [
         "012-shot-sizes-storytelling"
@@ -349,7 +349,7 @@
       "source_type": "generated",
       "file_path": "assets/generated/013-subject-selection-visual-hierarchy/before.png",
       "prompt_reference": "content/lessons/013-subject-selection-visual-hierarchy/prompts/before.md",
-      "provenance_notes": "Generated as a deterministic educational diagram for teaching weak visual hierarchy when several objects compete equally.",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching weak visual hierarchy when several objects compete equally.",
       "license_notes": "CC BY 4.0",
       "review_status": "needs-review",
       "alt_text": "Generated educational hierarchy composition example where several similar objects compete and the main subject is unclear.",
@@ -363,7 +363,7 @@
       "source_type": "generated",
       "file_path": "assets/generated/013-subject-selection-visual-hierarchy/after.png",
       "prompt_reference": "content/lessons/013-subject-selection-visual-hierarchy/prompts/after.md",
-      "provenance_notes": "Generated as a deterministic educational diagram for teaching a clear primary subject with quieter supporting elements.",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching a clear primary subject with quieter supporting elements.",
       "license_notes": "CC BY 4.0",
       "review_status": "needs-review",
       "alt_text": "Generated educational hierarchy composition example where one main subject is visually first and smaller support objects stay secondary.",
@@ -377,7 +377,7 @@
       "source_type": "generated",
       "file_path": "assets/generated/017-color-contrast-texture-pattern/before.png",
       "prompt_reference": "content/lessons/017-color-contrast-texture-pattern/prompts/before.md",
-      "provenance_notes": "Generated as a deterministic educational diagram for teaching weak color, tonal contrast, texture, and pattern choices in a phone composition frame.",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching weak color, tonal contrast, texture, and pattern choices in a phone composition frame.",
       "license_notes": "CC BY 4.0",
       "review_status": "needs-review",
       "alt_text": "Generated educational visual-design composition example where similar color, weak tonal contrast, busy texture, and competing pattern make the subject hard to separate in the frame.",
@@ -391,7 +391,7 @@
       "source_type": "generated",
       "file_path": "assets/generated/017-color-contrast-texture-pattern/after.png",
       "prompt_reference": "content/lessons/017-color-contrast-texture-pattern/prompts/after.md",
-      "provenance_notes": "Generated as a deterministic educational diagram for teaching subject separation with color contrast, tonal contrast, quieter texture, and supporting pattern.",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching subject separation with color contrast, tonal contrast, quieter texture, and supporting pattern.",
       "license_notes": "CC BY 4.0",
       "review_status": "needs-review",
       "alt_text": "Generated educational visual-design composition example where stronger color contrast, tonal contrast, calmer texture, and organized pattern help the subject separate from the frame.",
@@ -538,8 +538,8 @@
       "lesson_refs": [
         "011-perspective-camera-position"
       ],
-      "alt_text": "Annotated generated perspective frame showing the subject outline, low phone position cue, and background line crossing the composition.",
-      "text_equivalent": "The annotated image marks the subject with an outline, uses an arrow to show the lower closer phone position, and marks the background band so the learner can see how camera position changes subject separation without relying only on color.",
+      "alt_text": "Annotated generated perspective frame showing the plant subject area and the simple supporting background area.",
+      "text_equivalent": "The annotated image marks the plant as the main subject and marks the simple wall area that supports it, showing that moving lower and closer makes the subject more important without relying only on color.",
       "review_status": "needs-review"
     },
     {
@@ -548,8 +548,8 @@
       "lesson_refs": [
         "012-shot-sizes-storytelling"
       ],
-      "alt_text": "Annotated generated shot-size sequence showing four composition frames for wide, medium, close-up, and detail storytelling roles.",
-      "text_equivalent": "The annotated image separates the sequence into four framed panels: the first explains place, the second explains action, the third clarifies the subject, and the fourth isolates a detail clue, with text explaining the roles outside the image.",
+      "alt_text": "Annotated generated shot-size image showing the main breakfast story group and supporting notebook context in a closer medium frame.",
+      "text_equivalent": "The annotated image marks the mug and plate area as the main story group and the notebook as supporting context, showing that a closer medium frame can clarify what the viewer should understand.",
       "review_status": "needs-review"
     },
     {
@@ -558,8 +558,8 @@
       "lesson_refs": [
         "013-subject-selection-visual-hierarchy"
       ],
-      "alt_text": "Annotated generated hierarchy composition showing a primary subject frame, a secondary support object, and a competing distraction marker.",
-      "text_equivalent": "The annotated image marks the large plant as the primary subject, marks a smaller blue object as secondary support, and marks a smaller bright object as a competing distraction so the hierarchy can be read without relying only on color.",
+      "alt_text": "Annotated generated hierarchy composition showing the plant as primary subject and nearby objects as supporting context.",
+      "text_equivalent": "The annotated image marks the large plant as the primary subject and marks nearby objects as secondary support, showing that hierarchy can be read without relying only on color.",
       "review_status": "needs-review"
     },
     {
@@ -568,8 +568,8 @@
       "lesson_refs": [
         "017-color-contrast-texture-pattern"
       ],
-      "alt_text": "Annotated generated visual-design composition showing subject separation, tonal contrast, and supporting pattern marks inside the frame.",
-      "text_equivalent": "The annotated image marks the subject with an outline, uses arrows to identify color and tonal contrast around the subject, and marks the repeated background pattern so the composition lesson can be understood without relying only on marker color.",
+      "alt_text": "Annotated generated visual-design composition showing subject separation, supporting texture, and repeated leaf pattern marks.",
+      "text_equivalent": "The annotated image marks the dark bowl as the subject, the cloth texture as supporting surface detail, and the repeated leaves as an organized pattern so the composition lesson can be understood without relying only on marker color.",
       "review_status": "needs-review"
     }
   ]

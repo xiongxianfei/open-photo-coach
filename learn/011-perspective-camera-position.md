@@ -6,33 +6,33 @@ Perspective is controlled mostly by where the phone is, not by a setting.
 When you move higher, lower, closer, farther, left, or right, objects line up differently inside the frame.
 That changes scale, overlap, background distractions, and the feeling of the subject.
 
-Generated examples in this lesson are educational diagrams for visual judgment.
+Generated examples in this lesson are educational assets for visual judgment.
 They are not real phone captures or proof of exact phone optics.
 
 ## Weak Example
 
-![Generated educational perspective example where eye-level camera position makes the subject blend into a busy background frame.](../assets/generated/011-perspective-camera-position/before.png)
+![Generated educational perspective example where a high, distant camera position makes a plant feel small on a table.](../assets/generated/011-perspective-camera-position/before.png)
 
 The weak frame is made from a comfortable standing height.
-The subject is visible, but background shapes touch the subject and the frame feels ordinary.
-Cropping later would not fix the way the subject and background overlap.
+The subject is visible, but the table and wall dominate the frame.
+Cropping later would not fully fix the distant viewpoint.
 
 ## Improved Example
 
-![Generated educational perspective example where a lower and closer camera position separates the subject from the background frame.](../assets/generated/011-perspective-camera-position/after.png)
+![Generated educational perspective example where a lower and closer camera position makes the plant larger and clearer.](../assets/generated/011-perspective-camera-position/after.png)
 
 The improved frame changes phone height and distance before pressing the shutter.
-The subject feels more important because the background sits lower in the frame and no longer competes as strongly.
+The subject feels more important because the phone moved closer and lower before the photo was made.
 
 ## Visual Explanation
 
-![Annotated generated perspective image marking the low phone position, subject separation, and cleaner background relationship.](../assets/overlays/011-perspective-camera-position/perspective-annotated.png)
+![Annotated generated perspective image marking the plant subject and clean supporting background area.](../assets/overlays/011-perspective-camera-position/perspective-annotated.png)
 
 Look for three changes:
 
 - the phone position is lower and closer;
 - the subject occupies more of the frame;
-- the background no longer cuts through the subject.
+- the background becomes simple support instead of the main visual mass.
 
 This is a camera-position choice, not an editing choice.
 

@@ -14,7 +14,7 @@
 
 Ready for PR handoff.
 
-The implementation, tests, generated assets, manifest metadata, root project orientation update, lifecycle artifacts, code reviews, and durable explain-change artifact are coherent and current in tracked branch state.
+The implementation, tests, regenerated generated assets, manifest metadata, root project orientation update, lifecycle artifacts, code reviews, and durable explain-change artifact are coherent and current in tracked branch state.
 
 ## Traceability
 
@@ -23,7 +23,7 @@ The implementation, tests, generated assets, manifest metadata, root project ori
 | R1-R6 | T1, T9, T13 | `learn/011-*.md` through `learn/017-*.md`; `content/lessons/011-*` through `017-*` | `python scripts/check_foundation_extensions.py`; direct file-count check for lesson pages and content-model files | pass |
 | R2-R3 | T2 | `learn/README.md`, `content/curriculum.yaml` | Foundation-extension validation; plan/index state inspection | pass |
 | R4 | T2, MQA4 | `README.md` | Root README remains project-oriented and points learners toward the lesson path; `python scripts/validate_repo_health.py` and `python scripts/validate_all.py` passed after the committed README curriculum-map update | pass |
-| R7-R12 | T3, T5, T10 | `assets/generated/011-*`, `012-*`, `013-*`, `017-*`; `assets/overlays/011-*`, `012-*`, `013-*`, `017-*`; `assets/manifests/assets.yaml` | Asset map probe; manifest, alt-text, image-size, and extension validation | pass |
+| R7-R12 | T3, T5, T10 | `assets/generated/011-*`, `012-*`, `013-*`, `017-*`; `assets/overlays/011-*`, `012-*`, `013-*`, `017-*`; `assets/manifests/assets.yaml` | Regenerated image review; manifest, alt-text, image-size, and extension validation | pass |
 | R13-R19 | T6, T7 | Learner and content-model lesson files for 011-017 | Final code review and extension validation; all required lesson headings present | pass |
 | R20-R21 | T4, T8 | Lessons 014-016 | Extension validation and direct caveat scan for timing, motion, and editing | pass |
 | R22-R25 | T3, T5, T10 | Prompt files, manifest entries, overlay metadata | `python scripts/check_asset_manifest.py`; `python scripts/check_alt_text.py`; review-gated `needs-review` metadata | pass |
@@ -88,7 +88,7 @@ The following surfaces agree:
 - `docs/changes/add-foundation-extension-lessons/reviews/code-review-final-r1.md` records clean final code review.
 - `docs/changes/add-foundation-extension-lessons/review-resolution.md` records the single proposal-review finding as resolved.
 
-This report was refreshed after the committed root README curriculum-map update.
+This report was refreshed after the committed root README curriculum-map update and after the generated asset quality refresh for lessons 011, 012, 013, and 017.
 The active workflow state remains handed off to `pr`.
 
 ## Remaining Risks

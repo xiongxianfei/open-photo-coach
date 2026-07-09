@@ -16,22 +16,27 @@ Create the weak generated educational example for a beginner lesson about shot s
 
 ```text
 Use case: scientific-educational
-Asset type: phone photography lesson weak example
-Primary request: Create a clean educational image where one medium frame tries to show place, action, subject, and detail at the same time.
-Scene/backdrop: simple tabletop coffee-making or plant-watering setup.
-Subject: one main activity with surrounding objects.
-Composition/framing: horizontal frame, many story elements visible at similar size, no clear wide context or close detail.
-Teaching variable: one overloaded frame is weaker than a purposeful shot-size sequence.
-Style/medium: generated educational diagram with realistic photo-like composition cues, simple shapes, no labels inside the image.
+Asset type: phone photography lesson weak example for OpenPhotoCoach lesson 012 Shot Sizes and Visual Storytelling
+Primary request: Create a realistic educational phone-photography example showing a weak storytelling shot size choice.
+Scene/backdrop: an ordinary kitchen counter or small table in a home, easy for a phone user to recreate.
+Subject: one simple breakfast scene: a mug, a small plate, and a notebook or book. One mug should be the main subject.
+Style/medium: natural realistic phone photograph, not cinematic, not commercial, not stylized.
+Composition/framing: horizontal landscape frame. Use a wide view that includes too much surrounding counter, wall, chair edge, and empty table area, so the viewer can see the scene but cannot tell whether the photo is about the mug, the meal, or the room. The subject remains readable but the story priority is weak.
+Lighting/mood: soft natural daylight, realistic phone-photo color and sharpness, everyday home feel.
+Constraints: no text, no arrows, no labels, no watermark, no camera UI, no fake phone frame, no people, no brand logos.
+Avoid: dramatic styling, professional food photography, messy clutter, surreal objects, malformed mug or plate, overly polished stock-photo look, heavy blur, unreadable tiny details.
+Review target: the weakness should be shot size only: too-wide framing gives context but weak story priority.
 ```
 
 ## Negative Constraints
 
-No text, no watermark, no camera UI, no fake phone frame, no social media layout, no app interface.
+No text, arrows, labels, watermark, camera UI, fake phone frame, people, brand logos, dramatic styling, professional food photography, messy clutter, surreal objects, malformed mug or plate, heavy blur, or unreadable tiny details.
 
 ## Review Notes
 
-The weak image should be understandable but overloaded, with several story elements competing in one frame.
+- The frame should feel too wide, not chaotic.
+- The main objects should be readable but not visually decisive.
+- Reject if the image becomes a polished food photo, contains embedded text, or has malformed objects.
 
 ## Status
 

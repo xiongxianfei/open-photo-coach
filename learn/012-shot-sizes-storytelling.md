@@ -6,33 +6,32 @@ Shot size is the amount of scene you include around the subject.
 A wide shot explains place, a medium shot explains action, a close-up explains feeling or detail, and a detail shot isolates one small clue.
 Good storytelling uses the frame size that answers the viewer's next question.
 
-Generated examples in this lesson are educational diagrams for visual judgment.
+Generated examples in this lesson are educational assets for visual judgment.
 They are not real phone captures or proof of exact phone behavior.
 
 ## Weak Example
 
-![Generated educational shot-size example where one medium frame tries to explain place, action, subject, and detail at the same time.](../assets/generated/012-shot-sizes-storytelling/before.png)
+![Generated educational shot-size example where a wide breakfast table frame includes too much room context for a clear story.](../assets/generated/012-shot-sizes-storytelling/before.png)
 
-The weak frame tries to do too much.
-It includes some place, some subject, and some detail, but none of them are clear enough to guide the viewer.
+The weak frame is wide enough to show the room, table, and objects, but the story priority is unclear.
+The viewer can see breakfast objects, but the frame does not decide what matters most.
 
 ## Improved Example
 
-![Generated educational shot-size sequence showing wide, medium, close-up, and detail frames for clearer visual storytelling.](../assets/generated/012-shot-sizes-storytelling/after.png)
+![Generated educational shot-size example where a closer medium frame makes the breakfast work scene clearer.](../assets/generated/012-shot-sizes-storytelling/after.png)
 
-The improved example turns the same situation into a short sequence.
-Each frame has one job: place, action, feeling, or detail.
+The improved example chooses a closer medium frame.
+It keeps enough context for the breakfast/work moment while making the main objects visually dominant.
 
 ## Visual Explanation
 
-![Annotated generated shot-size sequence marking wide, medium, close-up, and detail frames as separate storytelling jobs.](../assets/overlays/012-shot-sizes-storytelling/shot-sizes-annotated.png)
+![Annotated generated shot-size image marking the main story group and supporting notebook context.](../assets/overlays/012-shot-sizes-storytelling/shot-sizes-annotated.png)
 
-Read the sequence left to right:
+Read the annotated frame as one purposeful shot-size choice:
 
-- wide frame: where are we?
-- medium frame: what is happening?
-- close-up frame: who or what matters?
-- detail frame: what clue should the viewer remember?
+- the yellow area holds the main story group;
+- the blue area shows supporting context;
+- the room and extra table space are reduced.
 
 Shot size is not just cropping.
 Move your phone and choose a new frame for each story job.

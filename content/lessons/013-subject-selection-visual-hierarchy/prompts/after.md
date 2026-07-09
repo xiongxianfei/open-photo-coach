@@ -16,22 +16,27 @@ Create the improved generated educational example for a beginner lesson about su
 
 ```text
 Use case: scientific-educational
-Asset type: phone photography lesson improved example
-Primary request: Create a clean educational image where one main subject is clearly first and supporting elements are quieter.
-Scene/backdrop: same simple desk or shelf with a mug, notebook, plant, keys, and card.
-Subject: one mug or plant chosen as the main subject, larger and cleaner than the support objects.
-Composition/framing: horizontal frame, main subject has priority through size, placement, and simpler background; support objects remain secondary.
-Teaching variable: hierarchy improves when the photographer decides what the photo is about.
-Style/medium: generated educational diagram with realistic photo-like composition cues, simple shapes, no labels inside the image.
+Asset type: phone photography lesson improved example for OpenPhotoCoach lesson 013 Subject Selection and Visual Hierarchy
+Primary request: Create a realistic educational phone-photography example showing clear subject selection and visual hierarchy.
+Scene/backdrop: the same kind of ordinary entryway table or desk near a wall in natural daylight, easy for a phone user to recreate.
+Subject: the same everyday object family: a small potted plant, keys, sunglasses, a mug, a book, and a folded cloth. No people.
+Style/medium: natural realistic phone photograph, not cinematic, not commercial, not stylized.
+Composition/framing: horizontal landscape frame. Make the potted plant the clear main subject by placing it largest and sharpest near a strong position, with the other objects fewer, lower contrast, farther from the center of attention, or partly outside the frame as supporting context. Keep the background simple and the subject easy to name in one second.
+Lighting/mood: soft daylight, realistic phone-photo color and sharpness, everyday home feel.
+Constraints: no text, no arrows, no labels, no watermark, no camera UI, no fake phone frame, no brand logos.
+Avoid: messy junk pile, dramatic styling, surreal objects, malformed objects, overly polished stock-photo look, heavy blur, unreadable tiny details.
+Review target: the improvement should be hierarchy only: the viewer should immediately know the photo is about the plant while supporting objects remain secondary.
 ```
 
 ## Negative Constraints
 
-No text, no watermark, no camera UI, no fake phone frame, no product branding, no app interface.
+No text, arrows, labels, watermark, camera UI, fake phone frame, brand logos, messy junk pile, dramatic styling, surreal objects, malformed objects, heavy blur, or unreadable tiny details.
 
 ## Review Notes
 
-The improved image should make the main subject clear without removing all context.
+- The plant should be the obvious main subject.
+- Supporting objects should remain visible but clearly secondary.
+- Reject if embedded labels appear, if the plant is malformed, or if the support objects dominate.
 
 ## Status
 
