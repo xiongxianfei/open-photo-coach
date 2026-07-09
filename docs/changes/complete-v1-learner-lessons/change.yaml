@@ -42,10 +42,16 @@ implementation:
       - command: python scripts/validate_all.py
         result: passed
         evidence: Aggregate validation passed with the V1 completion validator included.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: CR-M1-001 resolved by adding invalid-broken-link fixture proof for V1_BROKEN_LINK.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed after CR-M1-001 resolution.
     review:
       record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m1-r1.md
-      status: changes-requested
-      findings: CR-M1-001
+      status: review-requested
+      findings: CR-M1-001 resolution implemented
   M2:
     status: planned
   M3:

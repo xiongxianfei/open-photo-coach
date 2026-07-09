@@ -1,0 +1,13 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_BROKEN_LINK"],
+  "replace_text": [
+    {
+      "path": "learn/004-leading-lines.md",
+      "old": "../assets/generated/004-leading-lines/before.png",
+      "new": "../assets/generated/004-leading-lines/missing-before.png"
+    }
+  ]
+}
