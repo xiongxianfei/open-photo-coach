@@ -63,15 +63,15 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ## Current Handoff Summary
 
-- Current milestone: M2. Composition Structure Lessons
-- Current milestone state: review-requested
+- Current milestone: M3. Light Judgment Lessons
+- Current milestone state: planned
 - Last reviewed milestone: M2
-- Review status: CR-M2-001 resolved pending code-review rerun
-- Remaining in-scope implementation milestones: M2, M3, M4
+- Review status: code-review m2 r2 clean-with-notes
+- Remaining in-scope implementation milestones: M3, M4
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: code-review
+- Next stage: implement
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: CR-M2-001 resolution requires M2 code-review rerun before M2 can close; M3-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: M3-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
 
 ## Milestones
 
@@ -106,7 +106,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ### M2. Composition Structure Lessons
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Complete lessons 004-007 with generated examples, annotated PNGs, phone actions, drills, rubrics, common mistakes, prompts, and metadata.
 - Requirements: R1-R12, R17-R29, R31-R33, R35
 - Lessons:
@@ -156,6 +156,8 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
   - CR-M2-001: `assets/overlays/004-leading-lines/leading-lines-annotated.png` uses a horizontal blue line instead of guide marks following the converging leading-line structure described by the lesson and metadata.
 - Review resolutions:
   - CR-M2-001 resolved pending rereview by redrawing `assets/overlays/004-leading-lines/leading-lines-annotated.png` with sparse diagonal guide marks following the visible railing and walkway structure toward the subject.
+- Review closeout:
+  - Code-review M2 R2 recorded `clean-with-notes`; CR-M2-001 is resolved and M2 is closed.
 - Expected observable result: learners can complete the four composition structure lessons using examples, annotations, and private practice.
 - Risks:
   - Generated images may look attractive but not teach one clear instructional variable.
