@@ -8,6 +8,10 @@ It fails when the subject is centered by habit while the frame edges are messy o
 
 ## Good and Bad Examples
 
+![Generated educational example where a nearly centered subject feels unsettled because frame edges and symmetry are uneven.](../../../assets/generated/003-center-composition-symmetry/before.png)
+
+![Generated educational example with deliberate center composition and balanced frame edges for a symmetry lesson.](../../../assets/generated/003-center-composition-symmetry/after.png)
+
 The weak example is almost centered, but the side spacing and background shapes make the frame feel accidental.
 The improved example uses the center line deliberately and keeps the left and right sides balanced enough to support the subject.
 The lesson is not that centered is always better.

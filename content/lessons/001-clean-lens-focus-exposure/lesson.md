@@ -8,6 +8,10 @@ This lesson teaches a quick pre-capture check: clean the lens, tap the subject, 
 
 ## Good and Bad Examples
 
+![Generated educational example where the subject edge is soft and a bright area distracts from the frame.](../../../assets/generated/001-clean-lens-focus-exposure/before.png)
+
+![Generated educational example with clearer focus and lower exposure so the subject is easier to inspect.](../../../assets/generated/001-clean-lens-focus-exposure/after.png)
+
 The weak example shows a simple subject that loses attention because the subject edge is soft and a bright area pulls the eye away.
 The improved example keeps the same basic frame but makes the subject edge clearer and lowers the bright distraction.
 The visual decision is not about making the scene fancy.

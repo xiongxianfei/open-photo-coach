@@ -8,6 +8,10 @@ The point is to make the subject clear while giving the viewer a reason to look 
 
 ## Good and Bad Examples
 
+![Generated educational composition example with the subject centered while the extra frame space has little purpose.](../../../assets/generated/002-rule-of-thirds/before.png)
+
+![Generated educational composition example with the subject placed near a rule-of-thirds intersection and useful open space.](../../../assets/generated/002-rule-of-thirds/after.png)
+
 The weak example places the subject in the center while the extra frame space does little work.
 The improved example moves the subject near a grid intersection and lets the open side of the frame show direction, environment, or visual breathing room.
 The subject is still obvious, but the surrounding space now has a job.
