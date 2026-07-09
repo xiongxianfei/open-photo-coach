@@ -64,6 +64,21 @@
       "id": "subject-selection-visual-hierarchy",
       "category": "composition",
       "concept": "Decide what the photo is about and arrange supporting elements so the main subject stays visually clear."
+    },
+    {
+      "id": "timing-gesture-moment",
+      "category": "capture-decision",
+      "concept": "Wait for gesture, expression, alignment, light, or movement to make the frame stronger."
+    },
+    {
+      "id": "motion-freeze-blur-burst-pan",
+      "category": "capture-decision",
+      "concept": "Choose whether to freeze movement, show movement, use burst, pan, or avoid unwanted blur."
+    },
+    {
+      "id": "editing-basics-phone-photos",
+      "category": "editing-judgment",
+      "concept": "Use simple phone edits to clarify the subject and mood without trying to rescue a weak photo."
     }
   ]
 }

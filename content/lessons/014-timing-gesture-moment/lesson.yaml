@@ -1,0 +1,36 @@
+{
+  "id": "014-timing-gesture-moment",
+  "title": "Timing, Gesture, and the Moment",
+  "level": "beginner",
+  "category": "capture-decision",
+  "technique": "timing-gesture-moment",
+  "primary_teaching_decision": "Wait for gesture, expression, alignment, light, or movement to create a stronger frame.",
+  "learning_goal": "Recognize when a moment improves because gesture, background alignment, and visual support briefly work together.",
+  "phone_action": "Watch a changing scene, hold the phone steady, and make a short sequence or burst to choose the frame with the strongest gesture and alignment.",
+  "practice_drill": "Make ten frames or one short burst of repeated motion, then choose the frame where gesture and background alignment work best.",
+  "self_check_rubric": [
+    "The subject gesture is readable.",
+    "The subject is not awkwardly blocked by background objects.",
+    "The frame edges do not cut important movement.",
+    "The chosen frame is stronger than the frame before or after it."
+  ],
+  "common_mistakes": [
+    "Pressing the shutter as soon as the subject enters the frame.",
+    "Watching only the subject and missing the background.",
+    "Taking one frame when the action changes quickly.",
+    "Using burst mode without reviewing which frame actually works."
+  ],
+  "review_status": "needs-review",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Use normal photo mode or burst if available, but judge the result by gesture and alignment rather than by device-specific timing claims."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

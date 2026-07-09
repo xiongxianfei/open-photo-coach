@@ -55,3 +55,20 @@ The new prompt files, asset manifest entries, alt text, overlay text equivalents
 
 `learn/README.md` now links lessons 011-013 because those learner pages exist.
 Lessons 014-017 remain listed as planned, unlinked extension lessons until their milestones create the pages.
+
+## M3 Rationale
+
+M3 implements the second V1.1 content batch: lessons 014-016 for timing, motion, and restrained editing.
+
+These topics are more device- and practice-sensitive than the M2 structural composition topics.
+The change therefore uses concrete text-based visual examples and practice drills instead of adding generated images.
+This keeps the lessons focused on learner judgment and avoids making generated or synthetic media look like evidence of exact phone timing, motion blur, or editing behavior.
+
+Lesson 014 teaches waiting for gesture, expression, alignment, light, movement, and burst review as real-world timing decisions.
+Lesson 015 teaches freeze, blur, burst, pan, and avoidance choices while explicitly saying real phones vary and the lesson is not proof of exact shutter speed, stabilization, rolling shutter, sensor noise, night mode, HDR processing, or other device processing.
+Lesson 016 teaches `Clarify, Don't Rescue` editing with crop, straighten, exposure, highlights, shadows, contrast, white balance, saturation restraint, sharpening restraint, and subject clarification while avoiding preset, retouching, beauty-filter, or app-specific tutorial drift.
+
+`content/techniques.yaml` now includes the three new lesson techniques so the existing lesson schema validator can recognize the content-model files.
+
+`learn/README.md` now links lessons 014-016 because those learner pages exist.
+Lesson 017 remains listed as planned and unlinked until M4 creates the page.

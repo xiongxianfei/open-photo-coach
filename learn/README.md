@@ -24,9 +24,9 @@ They are listed here before learner pages are published so the curriculum shape 
 011 [Perspective and Camera Position](011-perspective-camera-position.md)
 012 [Shot Sizes and Visual Storytelling](012-shot-sizes-storytelling.md)
 013 [Subject Selection and Visual Hierarchy](013-subject-selection-visual-hierarchy.md)
-014 Timing, Gesture, and the Moment
-015 Motion: Freeze, Blur, Burst, and Pan
-016 Editing Basics for Phone Photos
+014 [Timing, Gesture, and the Moment](014-timing-gesture-moment.md)
+015 [Motion: Freeze, Blur, Burst, and Pan](015-motion-freeze-blur-burst-pan.md)
+016 [Editing Basics for Phone Photos](016-editing-basics-phone-photos.md)
 017 Color, Contrast, Texture, and Pattern
 
 ## How to Practice

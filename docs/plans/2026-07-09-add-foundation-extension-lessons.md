@@ -67,14 +67,14 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M3. Timing, Motion, and Editing Lessons
-- Current milestone state: planned
+- Current milestone state: review-requested
 - Last reviewed milestone: M2. Viewpoint, Story, and Hierarchy Lessons
-- Review status: M2 code-review R1 recorded `clean-with-notes`; no review-resolution required.
+- Review status: M3 implementation complete; awaiting code-review for M3.
 - Remaining in-scope implementation milestones: M3, M4
 - Remaining completion gates after implementation milestones: final holistic code-review, explain-change, verify, PR handoff
-- Next stage: implement M3
+- Next stage: code-review M3
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M2 is closed; M3-M4 have not started.
+- Reason final closeout is or is not ready: M3 is implemented but not reviewed; M4 has not started.
 
 ## Milestones
 
@@ -185,7 +185,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ### M3. Timing, Motion, and Editing Lessons
 
-- Milestone state: planned
+- Milestone state: review-requested
 - Goal: Complete lessons 014-016 with selective or caveated visual examples and strong practice guidance while avoiding exact phone-processing claims.
 - Requirements: R1-R12, R16-R18, R20-R30
 - Lessons:
@@ -218,6 +218,23 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 - Validation commands:
   - `python scripts/validate_all.py`
   - New targeted extension validator command.
+- Validation evidence:
+  - `python scripts/check_foundation_extensions.py` passed after lessons 014-016 were added with required learner sections, text-based concrete visual examples, device-behavior caveats, README links, and scope-boundary checks.
+  - `python scripts/validate_lessons.py` passed after adding content-model files and technique metadata for lessons 014-016.
+  - `python scripts/validate_repo_health.py` passed after linking completed lessons 014-016 from `learn/README.md`.
+  - `python scripts/check_asset_manifest.py` passed; M3 intentionally added no generated assets.
+  - `python scripts/check_alt_text.py` passed; M3 intentionally added no generated assets or overlays.
+  - `python scripts/optimize_images.py --check` passed; M3 intentionally added no generated assets.
+  - `python scripts/check_v1_lessons.py` passed.
+  - `python scripts/validate_all.py` passed after the M3 updates.
+- Implementation notes:
+  - Completed learner-facing pages and content-model files for lessons 014-016.
+  - Used concrete text-based weak/improved visual examples and practice-driven comparison instead of generated images for timing, motion, and editing.
+  - Added explicit caveats that motion and editing guidance is conceptual and that real phones vary in processing and behavior.
+  - Added annotations metadata with empty overlay lists and rationale for not using annotated PNGs in M3.
+  - Added technique metadata for the three new lesson techniques so existing lesson validation recognizes the content-model files.
+  - Updated `learn/README.md` to link lessons 014-016 now that the learner pages exist while leaving lesson 017 unlinked until M4.
+  - Root `README.md` was already modified before this milestone and remains unaffected by this implementation.
 - Expected observable result: learners can practice timing, motion, and restrained editing without being misled about exact phone behavior.
 - Risks:
   - Motion and editing examples can overpromise phone behavior or drift into app-specific editing advice.
@@ -321,6 +338,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | M1 code-review recorded `clean-with-notes`; M1 closed and M2 implementation is next. |
 | 2026-07-09 | M2 implemented lessons 011-013 with generated educational diagrams, annotations, prompt files, manifest metadata, and validation evidence; M2 moved to review-requested. |
 | 2026-07-09 | M2 code-review recorded `clean-with-notes`; M2 closed and M3 implementation is next. |
+| 2026-07-09 | M3 implemented lessons 014-016 with text-based visual examples, practice drills, device-behavior caveats, metadata, and validation evidence; M3 moved to review-requested. |
 
 ## Decision log
 
@@ -331,6 +349,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | Keep lifecycle closeout separate from implementation milestones. | Explain-change, verify, and PR readiness are downstream gates, not implementation scope. | Treating implementation completion as Done is rejected. |
 | 2026-07-09 | List planned extension lessons in `learn/README.md` without Markdown links during M1. | Repository health validates Markdown links, and lesson files 011-017 are not created until later milestones. | Linking to future missing files is rejected. |
 | 2026-07-09 | Use deterministic generated educational diagrams for M2 assets. | The diagrams keep a single teaching variable visible, avoid real-phone-capture claims, and avoid adding a new image-generation dependency. | Treating the images as real phone samples or device-behavior evidence is rejected. |
+| 2026-07-09 | Use text-based visual examples for M3 instead of generated assets. | Timing, motion, and editing are device- and practice-sensitive; text comparisons plus drills avoid misleading phone-processing claims. | Generated examples that imply exact timing, motion blur, or editing behavior are rejected for this milestone. |
 
 ## Surprises and discoveries
 
@@ -341,6 +360,10 @@ M1 records those lessons as visible planned extension titles instead.
 Lessons 011-013 can now be linked because their learner pages exist.
 
 PIL is not installed in the local environment, so M2 generated the PNG teaching diagrams with the Python standard library instead of adding an image dependency.
+
+Lessons 014-016 can now be linked because their learner pages exist.
+
+M3 intentionally adds no generated assets; the asset validators are still run to prove existing generated and annotated assets remain valid.
 
 ## Validation notes
 
@@ -368,12 +391,25 @@ python scripts/validate_repo_health.py
 python scripts/validate_all.py
 ```
 
+M3 validation passed:
+
+```sh
+python scripts/check_foundation_extensions.py
+python scripts/validate_lessons.py
+python scripts/validate_repo_health.py
+python scripts/check_asset_manifest.py
+python scripts/check_alt_text.py
+python scripts/optimize_images.py --check
+python scripts/check_v1_lessons.py
+python scripts/validate_all.py
+```
+
 ## Outcome and retrospective
 
 Not started.
 
 ## Readiness
 
-M3 is ready for implementation.
+M3 is ready for code-review.
 
-The plan is not ready for final closeout until M3-M4 are implemented and reviewed.
+The plan is not ready for M4 implementation until M3 receives code-review and any required review-resolution closes.

@@ -1,0 +1,37 @@
+{
+  "id": "015-motion-freeze-blur-burst-pan",
+  "title": "Motion: Freeze, Blur, Burst, and Pan",
+  "level": "beginner",
+  "category": "capture-decision",
+  "technique": "motion-freeze-blur-burst-pan",
+  "primary_teaching_decision": "Decide whether to freeze movement, show movement, use burst, pan intentionally, or avoid unwanted blur.",
+  "learning_goal": "Recognize motion as an intentional visual choice while avoiding unsupported exact claims about phone processing.",
+  "phone_action": "Photograph one moving subject with a steady hold, a short burst, and one pan attempt, then classify the results.",
+  "practice_drill": "Take ten frames of a moving subject and label each as freeze, useful blur, accidental blur, or pan attempt.",
+  "self_check_rubric": [
+    "The motion choice is intentional.",
+    "The subject is readable when sharpness matters.",
+    "Blur supports energy or mood when present.",
+    "The learner can explain whether burst, steady hold, panning, or avoiding the scene improved the result."
+  ],
+  "common_mistakes": [
+    "Treating all blur as failure.",
+    "Treating all blur as artistic.",
+    "Moving the phone unintentionally while trying to freeze action.",
+    "Using burst without checking the best gesture.",
+    "Making exact claims about phone processing from one scene."
+  ],
+  "review_status": "needs-review",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Real phones vary; use the drill to compare your own results without claiming exact shutter speed, stabilization, noise, night mode, or HDR behavior."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}
