@@ -49,7 +49,7 @@ The first repository slice therefore had to create a maintainable educational co
 | `content/curriculum.yaml`, `content/techniques.yaml`, `content/device-profiles.yaml` | Added V1 curriculum, technique index, and phone/future-device profiles. | Represent the accepted curriculum and keep visual concepts separate from device execution. | Spec R5, R12, R13; Architecture extension model. | `CMD2`. |
 | `content/lessons/*` | Added ten lesson directories; first three are complete seed lessons and remaining V1 entries are schema-valid drafts. | Prove the lesson model without overbuilding the full curriculum. | Plan M2, M4; Spec R5, R6. | `CMD2`, `CMD6`. |
 | `content/lessons/*/prompts/*` | Added prompt files for generated seed examples. | Keep generated assets traceable and reviewable. | Proposal G-05, G-06; Spec R7, R8. | `CMD3`, `CMD6`. |
-| `assets/generated/*` | Added six small generated educational PNG placeholders for the first three lessons. | Provide controlled teaching examples while staying below direct-Git size limits. | Proposal G-03; Spec R7-R9. | `CMD3`, `CMD5`, `CMD6`. |
+| `assets/generated/*` | Added six high-quality generated educational PNG examples for the first three lessons. | Provide controlled teaching examples that are clear enough for learners while staying below the 10 MB direct-Git asset limit. | Proposal G-03; Spec R7-R9. | `CMD3`, `CMD5`, `CMD6`. |
 | `assets/manifests/assets.yaml`, `assets/overlays/*` | Added source labels, prompt refs, provenance, license notes, review status, alt text, overlays, and text equivalents. | Make generated examples transparent, accessible, and auditable. | Spec R7, R8, R14. | `CMD3`, `CMD4`, `CMD6`. |
 | `learn/*`, `assets/overlays/*-annotated.svg` | Added learner-facing annotated SVG diagrams with guide lines, subject markers, distraction markers, and phone-action cues for the first three lessons. | Make the generated examples easier to understand by showing exactly where to look and which visual decision to practice. | Vision learning loop; README learner workflow; Spec R6, R14. | `python scripts/validate_all.py`. |
 | `scripts/validate_repo_health.py` | Added checks for required files, scope markers, licenses, forbidden first-release paths, obvious secrets, and local Markdown links. | Make repository-level scope and hygiene enforceable. | Spec R1, R2, R3, R4, R10, R16, R17. | `CMD1`, `CMD7`. |
@@ -94,7 +94,7 @@ Reviewer-side direct checks also inspected:
 Hosted CI status is not claimed by this artifact.
 Final verification is not claimed by this artifact.
 
-After PR review feedback that learners could not easily understand the generated pictures, the learner-facing pages were updated with annotated SVG diagrams and reference-line explanations. The full local validation command passed again:
+After PR review feedback that learners could not easily understand the generated pictures, the learner-facing pages were updated with annotated SVG diagrams and reference-line explanations. A later image-quality pass replaced the tiny placeholder PNGs with high-quality `imagegen` outputs and raised the generated-asset validation limit to 10 MB per file. The full local validation command passed again:
 
 ```sh
 python scripts/validate_all.py
@@ -124,7 +124,7 @@ The final holistic code review recorded `clean-with-notes` with no material find
 | Professional-camera-first curriculum. | It dilutes the phone-first starting point. |
 | Store real phone samples now. | The user excluded real pictures from the first repository slice. |
 | Add translations operationally now. | The accepted policy is translation-ready schema only. |
-| Use Git LFS or object storage now. | The accepted first slice stores only small generated assets directly in Git. |
+| Use Git LFS or object storage now. | The accepted first slice stores generated assets directly in Git while enforcing the 10 MB per-file validation limit. |
 
 ## Scope Control
 

@@ -61,7 +61,7 @@ Working directory: `/home/xiongxianfei/data/20260708-open-photo-coach`
 | `python scripts/optimize_images.py --check` | pass | `Image optimization check passed.` |
 | `python scripts/validate_all.py` | pass | `Full validation passed` |
 | forbidden first-release directory scan outside `.git`, `.agents`, and `tests` | pass | no output |
-| repository file scan for files larger than 250 KB outside `.git` and `.agents` | pass | no output |
+| generated image size validation with 10 MB per-file limit | pass | Superseded the earlier 250 KB file scan after high-quality image replacement. |
 
 ## CI Readiness
 

@@ -1,6 +1,6 @@
 {
   "settings": {
-    "max_generated_asset_bytes": 250000
+    "max_generated_asset_bytes": 10000000
   },
   "assets": [
     {

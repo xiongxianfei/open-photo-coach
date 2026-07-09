@@ -191,9 +191,9 @@ verify:
     - command: forbidden first-release directory scan outside .git, .agents, and tests
       result: passed
       evidence: No forbidden first-release directories were found outside fixture scope.
-    - command: repository file scan for files larger than 250 KB outside .git and .agents
+    - command: generated image size validation with 10 MB per-file limit
       result: passed
-      evidence: No oversized repository files were found.
+      evidence: Superseded by manifest-backed generated image size validation after high-quality image replacement.
 pr:
   status: opened
   url: https://github.com/xiongxianfei/open-photo-coach/pull/1

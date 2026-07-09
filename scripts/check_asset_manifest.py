@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 
 
-DEFAULT_MAX_BYTES = 250_000
+DEFAULT_MAX_BYTES = 10_000_000
 REQUIRED_ASSET_FIELDS = [
     "id",
     "source_type",
