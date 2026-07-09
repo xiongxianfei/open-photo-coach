@@ -1,5 +1,14 @@
 {
   "lesson_id": "009-golden-hour-harsh-light",
-  "overlays": [],
-  "notes": "Light-quality overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-009-golden-hour-annotated",
+      "asset_ids": [
+        "opc-009-golden-hour-before",
+        "opc-009-golden-hour-after"
+      ],
+      "teaching_point": "Mark low warm light and gentler shadows so the learner can compare light quality as a practical choice."
+    }
+  ],
+  "notes": "Overlay labels and text equivalents explain low warm light and shadow quality without relying only on color."
 }

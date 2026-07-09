@@ -1,5 +1,14 @@
 {
   "lesson_id": "008-light-direction",
-  "overlays": [],
-  "notes": "Light-direction overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-008-light-direction-annotated",
+      "asset_ids": [
+        "opc-008-light-direction-before",
+        "opc-008-light-direction-after"
+      ],
+      "teaching_point": "Mark the subject and side-light direction so the learner can see how shadows create shape and texture."
+    }
+  ],
+  "notes": "Overlay labels and text equivalents explain side light without relying only on color."
 }

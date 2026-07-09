@@ -203,6 +203,62 @@
       "lesson_refs": [
         "007-negative-space"
       ]
+    },
+    {
+      "id": "opc-008-light-direction-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/008-light-direction/before.png",
+      "prompt_reference": "content/lessons/008-light-direction/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for flat front light in a light-direction lesson.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational light-direction example where front light makes the subject readable but visually flat.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "008-light-direction"
+      ]
+    },
+    {
+      "id": "opc-008-light-direction-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/008-light-direction/after.png",
+      "prompt_reference": "content/lessons/008-light-direction/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for side light that shows subject shape, texture, and separation.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational light-direction example where side light gives the subject clearer shape, texture, and separation.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "008-light-direction"
+      ]
+    },
+    {
+      "id": "opc-009-golden-hour-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/009-golden-hour-harsh-light/before.png",
+      "prompt_reference": "content/lessons/009-golden-hour-harsh-light/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for harsh midday light with hard shadows and competing highlights.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational harsh-light example where hard midday shadows and bright areas compete with the subject.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "009-golden-hour-harsh-light"
+      ]
+    },
+    {
+      "id": "opc-009-golden-hour-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/009-golden-hour-harsh-light/after.png",
+      "prompt_reference": "content/lessons/009-golden-hour-harsh-light/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for low warm light and gentler shadows that support subject readability.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational golden-hour example where warm low light and gentler shadows make the subject easier to read.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "009-golden-hour-harsh-light"
+      ]
     }
   ],
   "overlays": [
@@ -304,6 +360,26 @@
       ],
       "alt_text": "Annotated generated negative-space image showing the clean empty area and the readable subject area.",
       "text_equivalent": "The annotated image marks the clean negative space and the subject area, explaining that the empty region supports the subject because it remains simple and the subject stays readable.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-008-light-direction-annotated",
+      "file_path": "assets/overlays/008-light-direction/light-direction-annotated.png",
+      "lesson_refs": [
+        "008-light-direction"
+      ],
+      "alt_text": "Annotated generated light-direction image marking the subject and side-light direction for a phone photography lesson.",
+      "text_equivalent": "The annotated image marks the seated subject and shows side light arriving from one side, explaining that the highlight and shadow pattern helps reveal shape and texture.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-009-golden-hour-annotated",
+      "file_path": "assets/overlays/009-golden-hour-harsh-light/golden-hour-annotated.png",
+      "lesson_refs": [
+        "009-golden-hour-harsh-light"
+      ],
+      "alt_text": "Annotated generated golden-hour image marking low warm light and gentler shadows around the subject.",
+      "text_equivalent": "The annotated image marks the subject area and low warm light direction, explaining that gentler shadows make the subject easier to read than harsh direct light.",
       "review_status": "needs-review"
     }
   ]

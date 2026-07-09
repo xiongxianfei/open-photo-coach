@@ -64,12 +64,12 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M3. Light Judgment Lessons
-- Current milestone state: planned
+- Current milestone state: review-requested
 - Last reviewed milestone: M2
 - Review status: code-review m2 r2 clean-with-notes
 - Remaining in-scope implementation milestones: M3, M4
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: implement
+- Next stage: code-review
 - Final closeout readiness: not ready
 - Reason final closeout is or is not ready: M3-M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
 
@@ -165,7 +165,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ### M3. Light Judgment Lessons
 
-- Milestone state: planned
+- Milestone state: review-requested
 - Goal: Complete lessons 008-009 with generated examples and caveated visual-judgment guidance.
 - Requirements: R1-R8, R13, R14, R16-R29, R31-R33, R35
 - Lessons:
@@ -192,6 +192,16 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 - Validation commands:
   - `python scripts/validate_all.py`
   - New targeted V1 completion validator command.
+- Validation evidence:
+  - `python scripts/check_v1_lessons.py` passed.
+  - `python scripts/validate_lessons.py` passed.
+  - `python scripts/check_asset_manifest.py` passed.
+  - `python scripts/check_alt_text.py` passed.
+  - `python scripts/optimize_images.py --check` passed.
+  - `python scripts/validate_all.py` passed.
+- Implementation notes:
+  - Lessons 008 and 009 now include explicit generated-image caveats that generated examples teach broad visual judgment, not exact camera physics or real phone camera behavior.
+  - Annotated PNGs use deterministic post-generation marks for side light and low warm light.
 - Expected observable result: learners can make practical light-direction and time-of-day choices without being misled about phone camera physics.
 - Risks:
   - Light examples may imply HDR, exposure stacking, flare, or sensor behavior.
