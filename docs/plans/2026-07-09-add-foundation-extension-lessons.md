@@ -66,15 +66,15 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ## Current Handoff Summary
 
-- Current milestone: M3. Timing, Motion, and Editing Lessons
-- Current milestone state: review-requested
-- Last reviewed milestone: M2. Viewpoint, Story, and Hierarchy Lessons
-- Review status: M3 implementation complete; awaiting code-review for M3.
-- Remaining in-scope implementation milestones: M3, M4
+- Current milestone: M4. Color, Contrast, Texture, Pattern, and Curriculum Consistency
+- Current milestone state: planned
+- Last reviewed milestone: M3. Timing, Motion, and Editing Lessons
+- Review status: M3 code-review R1 recorded `clean-with-notes`; no review-resolution required.
+- Remaining in-scope implementation milestones: M4
 - Remaining completion gates after implementation milestones: final holistic code-review, explain-change, verify, PR handoff
-- Next stage: code-review M3
+- Next stage: implement M4
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M3 is implemented but not reviewed; M4 has not started.
+- Reason final closeout is or is not ready: M3 is closed; M4 has not started.
 
 ## Milestones
 
@@ -185,7 +185,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ### M3. Timing, Motion, and Editing Lessons
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Complete lessons 014-016 with selective or caveated visual examples and strong practice guidance while avoiding exact phone-processing claims.
 - Requirements: R1-R12, R16-R18, R20-R30
 - Lessons:
@@ -235,6 +235,9 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
   - Added technique metadata for the three new lesson techniques so existing lesson validation recognizes the content-model files.
   - Updated `learn/README.md` to link lessons 014-016 now that the learner pages exist while leaving lesson 017 unlinked until M4.
   - Root `README.md` was already modified before this milestone and remains unaffected by this implementation.
+- Review closeout:
+  - Code-review M3 R1 recorded `clean-with-notes`; no material findings and no review-resolution required.
+  - M3 is closed and the active handoff moves to M4.
 - Expected observable result: learners can practice timing, motion, and restrained editing without being misled about exact phone behavior.
 - Risks:
   - Motion and editing examples can overpromise phone behavior or drift into app-specific editing advice.
@@ -339,6 +342,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | M2 implemented lessons 011-013 with generated educational diagrams, annotations, prompt files, manifest metadata, and validation evidence; M2 moved to review-requested. |
 | 2026-07-09 | M2 code-review recorded `clean-with-notes`; M2 closed and M3 implementation is next. |
 | 2026-07-09 | M3 implemented lessons 014-016 with text-based visual examples, practice drills, device-behavior caveats, metadata, and validation evidence; M3 moved to review-requested. |
+| 2026-07-09 | M3 code-review recorded `clean-with-notes`; M3 closed and M4 implementation is next. |
 
 ## Decision log
 
@@ -410,6 +414,6 @@ Not started.
 
 ## Readiness
 
-M3 is ready for code-review.
+M4 is ready for implementation.
 
-The plan is not ready for M4 implementation until M3 receives code-review and any required review-resolution closes.
+The plan is not ready for final closeout until M4 is implemented and reviewed.
