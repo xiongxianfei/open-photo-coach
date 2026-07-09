@@ -7,7 +7,7 @@ architecture: docs/changes/add-foundation-extension-lessons/architecture-assessm
 plan: docs/plans/2026-07-09-add-foundation-extension-lessons.md
 test_spec: specs/add-foundation-extension-lessons.test.md
 current_milestone: M5
-current_stage: verify
+current_stage: pr
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -145,6 +145,8 @@ explain_change:
   status: complete
   record: docs/changes/add-foundation-extension-lessons/explain-change.md
 verify:
-  status: not-started
+  status: complete
+  record: docs/changes/add-foundation-extension-lessons/verify-report.md
+  readiness: branch-ready
 pr:
   status: not-started

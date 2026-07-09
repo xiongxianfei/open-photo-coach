@@ -4,7 +4,7 @@
 
 | Plan | State | Next stage |
 |---|---|---|
-| [Add Foundation-Extension Lessons](plans/2026-07-09-add-foundation-extension-lessons.md) | active | verify |
+| [Add Foundation-Extension Lessons](plans/2026-07-09-add-foundation-extension-lessons.md) | active | pr |
 
 ## Blocked
 
