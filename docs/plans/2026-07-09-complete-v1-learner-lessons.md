@@ -69,9 +69,9 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 - Review status: final holistic code-review r1 clean-with-notes
 - Remaining in-scope implementation milestones: none
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: explain-change
+- Next stage: verify
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: Explain-change, verify, and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: Verify and PR handoff remain incomplete.
 
 ## Milestones
 
@@ -275,6 +275,8 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
   - Prepare PR handoff after verify passes.
 - Review evidence:
   - Final holistic code-review R1 recorded `clean-with-notes`; no material findings remain.
+- Explain-change evidence:
+  - `docs/changes/complete-v1-learner-lessons/explain-change.md` updated for the full final reviewed diff.
 - Validation commands:
   - `python scripts/validate_all.py`
   - Any targeted validators added by M1-M4.
