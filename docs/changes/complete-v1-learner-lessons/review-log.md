@@ -10,3 +10,4 @@
 | 2026-07-09 | code-review | 2 | [code-review-m1-r2.md](reviews/code-review-m1-r2.md) | changes-requested | CR-M1-002 | CR-M1-001 is resolved; lifecycle metadata needs state sync before M1 closeout. |
 | 2026-07-09 | code-review | 3 | [code-review-m1-r3.md](reviews/code-review-m1-r3.md) | clean-with-notes | none | M1 is closed; proceed to M2 implementation. |
 | 2026-07-09 | code-review | 1 | [code-review-m2-r1.md](reviews/code-review-m2-r1.md) | changes-requested | CR-M2-001 | M2 needs review-resolution for leading-lines annotated PNG accuracy before closeout. |
+| 2026-07-09 | review-resolution | 1 | [review-resolution.md](review-resolution.md) | resolved-pending-rereview | CR-M2-001 | Redrew the leading-lines annotated PNG with diagonal guide marks; M2 returned to code-review. |
