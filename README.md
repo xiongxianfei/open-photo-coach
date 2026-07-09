@@ -17,10 +17,19 @@ The repository does not include an app, website, upload service, backend, person
 There are no user photo uploads in the first release.
 Core learning stays no-upload: learners practice with their own phone, but this project does not collect or store their photos.
 
+## Start Learning
+
+Start here: [Learn OpenPhotoCoach](learn/README.md).
+
+The `learn/` pages are the learner-facing interface.
+They show clear lesson pages with example images, what to notice, phone actions, practice drills, self-check rubrics, and common mistakes.
+
+The `content/`, `assets/`, `scripts/`, `specs/`, and `docs/changes/` folders are mostly for contributors and maintainers.
+
 ## How to Use This Project
 
 OpenPhotoCoach is a lesson library, not an app.
-Start with a lesson under `content/lessons/`, read the concept, compare the example images, follow the phone action, complete the drill, and use the rubric to review your own result privately.
+Start with a lesson under `learn/`, read the concept, compare the example images, follow the phone action, complete the drill, and use the rubric to review your own result privately.
 
 The intended learning loop is:
 
@@ -30,9 +39,9 @@ Concept -> bad and good examples -> visual explanation -> phone action -> practi
 
 For a first pass, use the complete starter lessons:
 
-- `content/lessons/001-clean-lens-focus-exposure/`
-- `content/lessons/002-rule-of-thirds/`
-- `content/lessons/003-center-composition-symmetry/`
+- [Clean Lens, Focus, and Exposure](learn/001-clean-lens-focus-exposure.md)
+- [Rule of Thirds](learn/002-rule-of-thirds.md)
+- [Center Composition and Symmetry](learn/003-center-composition-symmetry.md)
 
 Each lesson is meant to end with a real phone action.
 Do not only read the lesson or study the generated example.
@@ -114,6 +123,17 @@ Lesson text, prompts, generated examples, overlays, and future real photos are l
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance.
 Teaching-content pull requests use normal GitHub review before merge.
+
+## Repository Map
+
+| Path | Audience | Purpose |
+|---|---|---|
+| `learn/` | Learners | Clean lesson pages with images and practice steps. |
+| `content/` | Contributors | Structured lesson source, metadata, prompts, exercises, rubrics, and annotations. |
+| `assets/` | Contributors | Generated teaching images, overlays, thumbnails, and manifests. |
+| `scripts/` | Maintainers | Validation tools for lessons, assets, links, metadata, and repository health. |
+| `docs/` | Maintainers | Vision support, proposals, architecture, plans, reviews, release readiness, and change records. |
+| `specs/` | Maintainers | Requirements and test specification. |
 
 ## Validation
 
