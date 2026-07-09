@@ -17,6 +17,76 @@ The repository does not include an app, website, upload service, backend, person
 There are no user photo uploads in the first release.
 Core learning stays no-upload: learners practice with their own phone, but this project does not collect or store their photos.
 
+## How to Use This Project
+
+OpenPhotoCoach is a lesson library, not an app.
+Start with a lesson under `content/lessons/`, read the concept, compare the example images, follow the phone action, complete the drill, and use the rubric to review your own result privately.
+
+The intended learning loop is:
+
+```text
+Concept -> bad and good examples -> visual explanation -> phone action -> practice drill -> self-check rubric -> common mistakes
+```
+
+For a first pass, use the complete starter lessons:
+
+- `content/lessons/001-clean-lens-focus-exposure/`
+- `content/lessons/002-rule-of-thirds/`
+- `content/lessons/003-center-composition-symmetry/`
+
+Each lesson is meant to end with a real phone action.
+Do not only read the lesson or study the generated example.
+Take at least one original photo, make the suggested correction, then explain what changed in one sentence.
+
+## How Learners Should Practice
+
+1. Pick one lesson and one ordinary scene you can photograph now.
+2. Look at the bad and good example pair.
+3. Identify the main visual problem before touching the camera.
+4. Apply the lesson's phone action, such as cleaning the lens, turning on grid lines, tapping to focus, changing exposure, moving position, or simplifying the background.
+5. Take an original, corrected, and experimental version.
+6. Use the lesson rubric to compare the images.
+7. Retake once based on the rubric.
+
+The goal is not to copy the generated image.
+The goal is to transfer the visual decision to your own everyday scene.
+
+## How to Read Generated Examples
+
+Generated pictures are instructional assets.
+They are not real smartphone captures, user submissions, or proof of exact camera behavior.
+
+A useful generated example should make one visual decision obvious.
+If a learner cannot explain what changed between the weak and improved image in one sentence, the example is not clear enough.
+
+When reading generated examples, look for:
+
+- the main subject;
+- the one visual problem being isolated;
+- the difference between the bad and good frame;
+- the overlay or annotation that names what to notice;
+- the phone action that would recreate the improvement in a real scene.
+
+Use generated examples for controlled visual concepts such as subject placement, background cleanup, symmetry, negative space, leading lines, foreground depth, framing, and broad light direction.
+Use future real phone samples, not generated images, for exact device behavior such as night mode, HDR artifacts, portrait-mode edge errors, lens flare, sensor noise, optical bokeh, or zoom quality.
+
+## Generated Image Quality Checklist
+
+A generated teaching image should pass these checks before it is treated as useful lesson material:
+
+- It teaches one concept, not several at once.
+- It has an unmistakable subject.
+- The bad and good examples differ in the lesson variable only.
+- The scene is ordinary enough for a phone user to recreate.
+- The image is labeled as a generated educational example.
+- The prompt, metadata, provenance note, license note, review status, and alt text are present.
+- The image is supported by a text explanation and overlay when needed.
+- The teaching point is clear within a few seconds.
+- The image does not claim to be a real phone capture.
+- The image is not used as evidence of exact camera physics.
+
+Reject or regenerate examples that are beautiful but confusing, visually busy, inconsistent between the before and after pair, or dependent on details a beginner would not notice.
+
 ## First Release Scope
 
 - Phone-first photography lessons for everyday scenes.
