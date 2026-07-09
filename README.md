@@ -37,11 +37,18 @@ The intended learning loop is:
 Concept -> bad and good examples -> visual explanation -> phone action -> practice drill -> self-check rubric -> common mistakes
 ```
 
-For a first pass, use the complete starter lessons:
+For a first pass, use the V1 phone foundations lessons:
 
 - [Clean Lens, Focus, and Exposure](learn/001-clean-lens-focus-exposure.md)
 - [Rule of Thirds](learn/002-rule-of-thirds.md)
 - [Center Composition and Symmetry](learn/003-center-composition-symmetry.md)
+- [Leading Lines](learn/004-leading-lines.md)
+- [Foreground Depth](learn/005-foreground-depth.md)
+- [Framing Within a Frame](learn/006-framing-within-a-frame.md)
+- [Negative Space](learn/007-negative-space.md)
+- [Light Direction](learn/008-light-direction.md)
+- [Golden Hour vs. Harsh Light](learn/009-golden-hour-harsh-light.md)
+- [Background Cleanup and Lens Choice](learn/010-background-cleanup-lens-choice.md)
 
 Each lesson is meant to end with a real phone action.
 Do not only read the lesson or study the generated example.

@@ -1,0 +1,14 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_PROMPT_REFERENCE"],
+  "set_manifest_asset_fields": [
+    {
+      "id": "opc-004-leading-lines-before",
+      "fields": {
+        "prompt_reference": "content/lessons/004-leading-lines/prompts/missing.md"
+      }
+    }
+  ]
+}

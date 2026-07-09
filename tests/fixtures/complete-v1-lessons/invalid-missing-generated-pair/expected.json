@@ -1,0 +1,7 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_GENERATED_PAIR", "V1_GENERATED_IMPROVED"],
+  "remove_manifest_asset_ids": ["opc-004-leading-lines-after"]
+}

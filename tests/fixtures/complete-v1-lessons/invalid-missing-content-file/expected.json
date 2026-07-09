@@ -1,0 +1,7 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_CONTENT_FILE"],
+  "remove_paths": ["content/lessons/004-leading-lines/rubric.md"]
+}

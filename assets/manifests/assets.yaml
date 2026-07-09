@@ -91,6 +91,202 @@
       "lesson_refs": [
         "003-center-composition-symmetry"
       ]
+    },
+    {
+      "id": "opc-004-leading-lines-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/004-leading-lines/before.png",
+      "prompt_reference": "content/lessons/004-leading-lines/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a weak leading-lines composition where scene geometry does not clearly guide attention to the subject.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational leading-lines example where walkway geometry leads past the subject instead of making the subject the destination of attention.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "004-leading-lines"
+      ]
+    },
+    {
+      "id": "opc-004-leading-lines-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/004-leading-lines/after.png",
+      "prompt_reference": "content/lessons/004-leading-lines/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for an improved leading-lines composition where walkway and railing structure guide attention toward the subject.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational leading-lines example where the walkway and railing lines guide attention toward the subject.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "004-leading-lines"
+      ]
+    },
+    {
+      "id": "opc-005-foreground-depth-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/005-foreground-depth/before.png",
+      "prompt_reference": "content/lessons/005-foreground-depth/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a comparatively flat composition without a useful foreground layer.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational foreground-depth example where a table subject is readable but the scene feels flat because there is no useful foreground layer.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "005-foreground-depth"
+      ]
+    },
+    {
+      "id": "opc-005-foreground-depth-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/005-foreground-depth/after.png",
+      "prompt_reference": "content/lessons/005-foreground-depth/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a layered composition with foreground, subject, and background depth.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational foreground-depth example where a nearby foreground layer adds depth while the subject remains clear.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "005-foreground-depth"
+      ]
+    },
+    {
+      "id": "opc-006-framing-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/006-framing-within-a-frame/before.png",
+      "prompt_reference": "content/lessons/006-framing-within-a-frame/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a weak framing-within-a-frame composition with cramped surrounding edges.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational framing example where a doorway frame is present but cramped and distracting around the subject.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "006-framing-within-a-frame"
+      ]
+    },
+    {
+      "id": "opc-006-framing-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/006-framing-within-a-frame/after.png",
+      "prompt_reference": "content/lessons/006-framing-within-a-frame/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a clean environmental frame that contains attention around the subject.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational framing example where a doorway cleanly contains the subject and directs attention inward.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "006-framing-within-a-frame"
+      ]
+    },
+    {
+      "id": "opc-007-negative-space-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/007-negative-space/before.png",
+      "prompt_reference": "content/lessons/007-negative-space/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for accidental negative space with distractions that weaken subject clarity.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational negative-space example where accidental empty space and background distractions weaken subject clarity.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "007-negative-space"
+      ]
+    },
+    {
+      "id": "opc-007-negative-space-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/007-negative-space/after.png",
+      "prompt_reference": "content/lessons/007-negative-space/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for clean negative space that makes the subject easier to notice.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational negative-space example where clean open wall space makes the subject easier to notice.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "007-negative-space"
+      ]
+    },
+    {
+      "id": "opc-008-light-direction-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/008-light-direction/before.png",
+      "prompt_reference": "content/lessons/008-light-direction/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for flat front light in a light-direction lesson.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational light-direction example where front light makes the subject readable but visually flat.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "008-light-direction"
+      ]
+    },
+    {
+      "id": "opc-008-light-direction-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/008-light-direction/after.png",
+      "prompt_reference": "content/lessons/008-light-direction/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for side light that shows subject shape, texture, and separation.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational light-direction example where side light gives the subject clearer shape, texture, and separation.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "008-light-direction"
+      ]
+    },
+    {
+      "id": "opc-009-golden-hour-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/009-golden-hour-harsh-light/before.png",
+      "prompt_reference": "content/lessons/009-golden-hour-harsh-light/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for harsh midday light with hard shadows and competing highlights.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational harsh-light example where hard midday shadows and bright areas compete with the subject.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "009-golden-hour-harsh-light"
+      ]
+    },
+    {
+      "id": "opc-009-golden-hour-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/009-golden-hour-harsh-light/after.png",
+      "prompt_reference": "content/lessons/009-golden-hour-harsh-light/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for low warm light and gentler shadows that support subject readability.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational golden-hour example where warm low light and gentler shadows make the subject easier to read.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "009-golden-hour-harsh-light"
+      ]
+    },
+    {
+      "id": "opc-010-background-lens-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/010-background-cleanup-lens-choice/before.png",
+      "prompt_reference": "content/lessons/010-background-cleanup-lens-choice/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a cluttered wide phone frame where background distractions compete with the subject.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational background-cleanup example where poles, bicycles, tables, and cars compete with the potted plant subject.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "010-background-cleanup-lens-choice"
+      ]
+    },
+    {
+      "id": "opc-010-background-lens-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/010-background-cleanup-lens-choice/after.png",
+      "prompt_reference": "content/lessons/010-background-cleanup-lens-choice/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a cleaner tighter phone frame that improves subject separation.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational background-cleanup example where a tighter phone position and cleaner wall make the potted plant easier to read.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "010-background-cleanup-lens-choice"
+      ]
     }
   ],
   "overlays": [
@@ -152,6 +348,76 @@
       ],
       "alt_text": "Annotated generated image showing the center composition axis, subject placement, balanced frame edges, and distraction checks.",
       "text_equivalent": "The annotated image marks the vertical center line through the plant subject, shows balanced spacing on both frame edges, and warns the learner to check edge distractions before shooting.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-004-leading-lines-annotated",
+      "file_path": "assets/overlays/004-leading-lines/leading-lines-annotated.png",
+      "lesson_refs": [
+        "004-leading-lines"
+      ],
+      "alt_text": "Annotated generated leading-lines image showing the subject marker and blue reference lines that guide attention through the frame.",
+      "text_equivalent": "The annotated image marks the person as the subject endpoint and highlights the walkway and railing structure that should guide attention toward that subject.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-005-foreground-depth-annotated",
+      "file_path": "assets/overlays/005-foreground-depth/foreground-depth-annotated.png",
+      "lesson_refs": [
+        "005-foreground-depth"
+      ],
+      "alt_text": "Annotated generated foreground-depth image showing foreground, subject, and background layer markers for composition depth.",
+      "text_equivalent": "The annotated image labels the nearby leaves as foreground, the cup as the subject layer, and the background plant area as the far layer so the learner can judge depth without relying only on color.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-006-framing-annotated",
+      "file_path": "assets/overlays/006-framing-within-a-frame/framing-annotated.png",
+      "lesson_refs": [
+        "006-framing-within-a-frame"
+      ],
+      "alt_text": "Annotated generated framing image showing the doorway frame outline and the subject area inside the frame.",
+      "text_equivalent": "The annotated image outlines the doorway as the environmental frame and marks the subject area inside it, showing that the frame contains attention without cutting through the subject.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-007-negative-space-annotated",
+      "file_path": "assets/overlays/007-negative-space/negative-space-annotated.png",
+      "lesson_refs": [
+        "007-negative-space"
+      ],
+      "alt_text": "Annotated generated negative-space image showing the clean empty area and the readable subject area.",
+      "text_equivalent": "The annotated image marks the clean negative space and the subject area, explaining that the empty region supports the subject because it remains simple and the subject stays readable.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-008-light-direction-annotated",
+      "file_path": "assets/overlays/008-light-direction/light-direction-annotated.png",
+      "lesson_refs": [
+        "008-light-direction"
+      ],
+      "alt_text": "Annotated generated light-direction image marking the subject and side-light direction for a phone photography lesson.",
+      "text_equivalent": "The annotated image marks the seated subject and shows side light arriving from one side, explaining that the highlight and shadow pattern helps reveal shape and texture.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-009-golden-hour-annotated",
+      "file_path": "assets/overlays/009-golden-hour-harsh-light/golden-hour-annotated.png",
+      "lesson_refs": [
+        "009-golden-hour-harsh-light"
+      ],
+      "alt_text": "Annotated generated golden-hour image marking low warm light and gentler shadows around the subject.",
+      "text_equivalent": "The annotated image marks the subject area and low warm light direction, explaining that gentler shadows make the subject easier to read than harsh direct light.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-010-background-lens-annotated",
+      "file_path": "assets/overlays/010-background-cleanup-lens-choice/background-lens-annotated.png",
+      "lesson_refs": [
+        "010-background-cleanup-lens-choice"
+      ],
+      "alt_text": "Annotated generated comparison image showing background distractions, subject markers, and a tighter frame cue for phone lens choice.",
+      "text_equivalent": "The annotated image marks distracting clutter in the weak wide frame, marks the subject in both frames, and shows that stepping closer or using a 2x phone lens can simplify the background and improve subject separation.",
       "review_status": "needs-review"
     }
   ]

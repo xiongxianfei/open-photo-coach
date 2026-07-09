@@ -1,0 +1,13 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_SHELL_COPY"],
+  "replace_text": [
+    {
+      "path": "learn/004-leading-lines.md",
+      "old": "Use visible lines in the scene to guide attention toward the subject.",
+      "new": "Concept shell for using scene geometry to direct attention."
+    }
+  ]
+}

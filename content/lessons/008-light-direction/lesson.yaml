@@ -17,7 +17,7 @@
     "Ignoring harsh shadows across important details.",
     "Assuming brighter light is always better."
   ],
-  "review_status": "draft",
+  "review_status": "needs-review",
   "device_behavior_dependency": false,
   "device_notes": [
     {

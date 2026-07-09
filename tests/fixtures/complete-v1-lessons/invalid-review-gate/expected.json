@@ -1,0 +1,14 @@
+{
+  "should_pass": false,
+  "target_lessons": ["004-leading-lines"],
+  "base_case": "valid",
+  "expected_codes": ["V1_REVIEW_GATE"],
+  "set_manifest_asset_fields": [
+    {
+      "id": "opc-004-leading-lines-before",
+      "fields": {
+        "review_status": "approved_for_instructional_use"
+      }
+    }
+  ]
+}

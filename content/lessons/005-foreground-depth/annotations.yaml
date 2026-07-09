@@ -1,5 +1,14 @@
 {
   "lesson_id": "005-foreground-depth",
-  "overlays": [],
-  "notes": "Layer overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-005-foreground-depth-annotated",
+      "asset_ids": [
+        "opc-005-foreground-depth-before",
+        "opc-005-foreground-depth-after"
+      ],
+      "teaching_point": "Mark foreground, subject, and background layers so the learner can see depth as a composition choice."
+    }
+  ],
+  "notes": "Overlay uses numbered layer labels and text equivalents so layer meaning is not color-only."
 }

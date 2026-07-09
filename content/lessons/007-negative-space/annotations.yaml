@@ -1,5 +1,14 @@
 {
   "lesson_id": "007-negative-space",
-  "overlays": [],
-  "notes": "Negative-space overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-007-negative-space-annotated",
+      "asset_ids": [
+        "opc-007-negative-space-before",
+        "opc-007-negative-space-after"
+      ],
+      "teaching_point": "Mark the clean empty area and readable subject area so the learner can judge whether the negative space is intentional."
+    }
+  ],
+  "notes": "Overlay explains clean space and subject readability with text labels and text equivalents."
 }

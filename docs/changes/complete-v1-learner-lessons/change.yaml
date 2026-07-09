@@ -1,0 +1,218 @@
+change_id: complete-v1-learner-lessons
+title: Complete V1 Learner Lessons
+status: complete
+proposal: docs/proposals/2026-07-09-complete-v1-learner-lessons.md
+spec: specs/complete-v1-learner-lessons.md
+architecture: docs/changes/complete-v1-learner-lessons/architecture-assessment.md
+plan: docs/plans/2026-07-09-complete-v1-learner-lessons.md
+test_spec: specs/complete-v1-learner-lessons.test.md
+current_milestone: M5
+current_stage: complete
+review_status:
+  proposal_review: approved
+  spec_review: approved
+  architecture_review: architecture-not-required
+  plan_review: approved
+  test_spec_review: approved
+implementation:
+  M1:
+    status: closed
+    validation:
+      - command: python scripts/check_v1_lessons.py
+        result: failed-before-implementation
+        evidence: Planned M1 command was missing before implementation.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: V1 completion contract and fixture cases passed.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Existing lesson schema and curriculum validation remained green.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Existing generated-asset metadata validation remained green.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Existing educational alt text validation remained green.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Existing generated image size check remained green.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Existing repository health validation remained green.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed with the V1 completion validator included.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: CR-M1-001 resolved by adding invalid-broken-link fixture proof for V1_BROKEN_LINK.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed after CR-M1-001 resolution.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed after CR-M1-002 lifecycle state sync.
+    review:
+      record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m1-r3.md
+      prior_record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m1-r1.md
+      prior_record_2: docs/changes/complete-v1-learner-lessons/reviews/code-review-m1-r2.md
+      status: clean-with-notes
+      findings: none
+      resolved_findings: CR-M1-001, CR-M1-002
+  M2:
+    status: closed
+    validation:
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: V1 completion contract passed after adding learner pages, generated pairs, annotated PNGs, prompts, and metadata for lessons 004-007.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson schema and curriculum validation passed for completed composition structure lessons.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Generated asset and overlay manifest metadata passed for lessons 004-007.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Educational alt text and overlay text equivalents passed for new composition assets.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Generated base images and annotated PNGs remain under the 10 MB asset size limit.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate repository validation passed after M2 implementation.
+    review:
+      record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m2-r2.md
+      prior_record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m2-r1.md
+      status: clean-with-notes
+      findings: none
+      resolved_findings: CR-M2-001
+      resolution: docs/changes/complete-v1-learner-lessons/review-resolution.md
+  M3:
+    status: closed
+    validation:
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: V1 completion contract passed after adding learner pages, generated pairs, annotated PNGs, caveats, prompts, and metadata for lessons 008-009.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson schema and curriculum validation passed for completed light judgment lessons.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Generated asset and overlay manifest metadata passed for lessons 008-009.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Educational alt text and overlay text equivalents passed for new light assets.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Generated base images and annotated PNGs remain under the 10 MB asset size limit.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate repository validation passed after M3 implementation.
+    review:
+      record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m3-r1.md
+      status: clean-with-notes
+      findings: none
+  M4:
+    status: closed
+    validation:
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: V1 completion contract passed after adding learner page, generated pair, annotated PNG, caveats, prompts, and metadata for lesson 010.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Lesson schema and curriculum validation passed after completing lesson 010 source content.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Generated asset and overlay manifest metadata passed for lesson 010.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Educational alt text and overlay text equivalent passed for the new background/lens assets.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Generated base images and annotated PNG remain under the 10 MB asset size limit.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate repository validation passed after M4 implementation.
+    review:
+      record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m4-r1.md
+      status: clean-with-notes
+      findings: none
+final_reviews:
+  code_review:
+    record: docs/changes/complete-v1-learner-lessons/reviews/code-review-final-r1.md
+    status: clean-with-notes
+    findings: none
+    validation:
+      - command: python -m py_compile scripts/check_v1_lessons.py scripts/validate_all.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/check_seed_lessons.py scripts/validate_repo_health.py
+        result: passed
+        evidence: Final holistic review compiled all validation scripts successfully.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: Final holistic review passed the V1 lesson completion validator.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Final holistic review passed lesson schema and curriculum validation.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Final holistic review passed generated asset and overlay manifest validation.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Final holistic review passed educational alt text validation.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Final holistic review passed the generated image size check.
+      - command: python scripts/check_seed_lessons.py
+        result: passed
+        evidence: Final holistic review passed seed lesson regression validation.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Final holistic review passed repository health validation.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Final holistic review passed aggregate validation.
+explain_change:
+  artifact: docs/changes/complete-v1-learner-lessons/explain-change.md
+  status: complete
+  next_stage: verify
+verify:
+  status: complete
+  report: docs/changes/complete-v1-learner-lessons/verify-report.md
+  branch_ready: true
+  completed_at: 2026-07-09T05:01:23-07:00
+  hosted_ci: not_observed
+  next_stage: pr
+  validation:
+    - command: python -m py_compile scripts/check_v1_lessons.py scripts/validate_all.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/check_seed_lessons.py scripts/validate_repo_health.py
+      result: passed
+      evidence: Final verify compiled all validation scripts successfully.
+    - command: python scripts/check_v1_lessons.py
+      result: passed
+      evidence: Final verify passed the V1 lesson completion validator.
+    - command: python scripts/validate_lessons.py
+      result: passed
+      evidence: Final verify passed lesson schema and curriculum validation.
+    - command: python scripts/check_asset_manifest.py
+      result: passed
+      evidence: Final verify passed generated asset and overlay manifest validation.
+    - command: python scripts/check_alt_text.py
+      result: passed
+      evidence: Final verify passed educational alt text validation.
+    - command: python scripts/optimize_images.py --check
+      result: passed
+      evidence: Final verify passed the generated image size check.
+    - command: python scripts/check_seed_lessons.py
+      result: passed
+      evidence: Final verify passed seed lesson regression validation.
+    - command: python scripts/validate_repo_health.py
+      result: passed
+      evidence: Final verify passed repository health validation.
+    - command: python scripts/validate_all.py
+      result: passed
+      evidence: Final verify passed aggregate validation.
+pr:
+  status: complete
+  url: https://github.com/xiongxianfei/open-photo-coach/pull/2
+  branch: complete-v1-learner-lessons
+  base: main
+  title: "feat: complete V1 learner lessons"
+  opened_at: 2026-07-09T05:10:56-07:00
+  ci_status: pending
