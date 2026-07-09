@@ -67,14 +67,14 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M5. Lifecycle Closeout
-- Current milestone state: final-code-review-closed
+- Current milestone state: explain-change-closed
 - Last reviewed milestone: M4. Color, Contrast, Texture, Pattern, and Curriculum Consistency
 - Review status: final holistic code-review R1 recorded `clean-with-notes`; no review-resolution required.
 - Remaining in-scope implementation milestones: none
-- Remaining completion gates after implementation milestones: explain-change, verify, PR handoff
-- Next stage: explain-change
+- Remaining completion gates after implementation milestones: verify, PR handoff
+- Next stage: verify
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: final holistic code-review is closed; explain-change, verify, and PR handoff have not run yet.
+- Reason final closeout is or is not ready: explain-change is complete; verify and PR handoff have not run yet.
 
 ## Milestones
 
@@ -296,7 +296,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ### M5. Lifecycle Closeout
 
-- Lifecycle gate state: final-code-review-closed
+- Lifecycle gate state: explain-change-closed
 - Goal: Complete final holistic review, explain-change, verify, and PR handoff after implementation milestones are closed.
 - Requirements: R1-R30
 - Files/components likely touched:
@@ -316,7 +316,9 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
   - `python scripts/validate_all.py`
 - Review closeout:
   - Final holistic code-review R1 recorded `clean-with-notes`; no material findings and no review-resolution required.
-  - The active handoff moves to explain-change.
+- Explain-change:
+  - `docs/changes/add-foundation-extension-lessons/explain-change.md` records the problem-to-diff rationale, requirement/test mapping, validation evidence, alternatives, scope control, risks, and verify handoff.
+  - The active handoff moves to verify.
 - Expected observable result: the change has durable rationale, verification evidence, and PR-ready handoff after downstream gates own those claims.
 - Risks:
   - Lifecycle artifacts drift from implementation reality.
@@ -367,6 +369,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | M4 implemented lesson 017 with generated educational diagrams, one annotated overlay, prompt files, manifest metadata, and validation evidence; M4 moved to review-requested. |
 | 2026-07-09 | M4 code-review recorded `clean-with-notes`; all implementation milestones are closed and final holistic code-review is next. |
 | 2026-07-09 | Final holistic code-review recorded `clean-with-notes`; explain-change is next. |
+| 2026-07-09 | Explain-change completed durable rationale for the full reviewed diff; verify is next. |
 
 ## Decision log
 
@@ -456,8 +459,8 @@ Not started.
 
 ## Readiness
 
-M4 is closed and final holistic code-review is closed.
+M4 is closed, final holistic code-review is closed, and explain-change is complete.
 
-The plan is ready for explain-change.
+The plan is ready for verify.
 
-The plan is not ready for verify or PR handoff until explain-change completes.
+The plan is not ready for PR handoff until verify completes.
