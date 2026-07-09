@@ -13,3 +13,4 @@
 | 2026-07-09 | review-resolution | 1 | [review-resolution.md](review-resolution.md) | resolved-pending-rereview | CR-M2-001 | Redrew the leading-lines annotated PNG with diagonal guide marks; M2 returned to code-review. |
 | 2026-07-09 | code-review | 2 | [code-review-m2-r2.md](reviews/code-review-m2-r2.md) | clean-with-notes | none | CR-M2-001 is resolved; M2 is closed and M3 implementation is next. |
 | 2026-07-09 | code-review | 1 | [code-review-m3-r1.md](reviews/code-review-m3-r1.md) | clean-with-notes | none | M3 light judgment lessons are closed; proceed to M4 implementation. |
+| 2026-07-09 | code-review | 1 | [code-review-m4-r1.md](reviews/code-review-m4-r1.md) | clean-with-notes | none | M4 background/lens lesson is closed; proceed to final holistic code-review. |

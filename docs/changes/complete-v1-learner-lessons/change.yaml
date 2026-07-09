@@ -6,7 +6,7 @@ spec: specs/complete-v1-learner-lessons.md
 architecture: docs/changes/complete-v1-learner-lessons/architecture-assessment.md
 plan: docs/plans/2026-07-09-complete-v1-learner-lessons.md
 test_spec: specs/complete-v1-learner-lessons.test.md
-current_milestone: M4
+current_milestone: M5
 current_stage: code-review
 review_status:
   proposal_review: approved
@@ -112,7 +112,7 @@ implementation:
       status: clean-with-notes
       findings: none
   M4:
-    status: review-requested
+    status: closed
     validation:
       - command: python scripts/check_v1_lessons.py
         result: passed
@@ -133,9 +133,9 @@ implementation:
         result: passed
         evidence: Aggregate repository validation passed after M4 implementation.
     review:
-      record: pending
-      status: pending-code-review
-      findings: pending
+      record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m4-r1.md
+      status: clean-with-notes
+      findings: none
 final_reviews:
   code_review:
     record: pending

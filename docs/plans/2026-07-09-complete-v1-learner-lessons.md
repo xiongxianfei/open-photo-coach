@@ -63,15 +63,15 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ## Current Handoff Summary
 
-- Current milestone: M4. Background/Lens Choice and Consistency Pass
-- Current milestone state: review-requested
-- Last reviewed milestone: M3
-- Review status: code-review m3 r1 clean-with-notes
+- Current milestone: M5. Lifecycle Closeout
+- Current milestone state: planned
+- Last reviewed milestone: M4
+- Review status: code-review m4 r1 clean-with-notes
 - Remaining in-scope implementation milestones: none
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: code-review
+- Next stage: final holistic code-review
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: M4 code-review, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: Final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
 
 ## Milestones
 
@@ -211,7 +211,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ### M4. Background/Lens Choice and Consistency Pass
 
-- Milestone state: review-requested
+- Milestone state: closed
 - Goal: Complete lesson 010 and align lessons 001-010 for consistent learner-facing structure.
 - Requirements: R1-R8, R15-R29, R31-R35
 - Lessons:
@@ -248,6 +248,8 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
   - Lesson 010 now includes a learner-facing page, content-model source files, generated weak/improved image pair, deterministic annotated PNG comparison, prompt files, asset-manifest entries, phone action, drill, rubric, common mistakes, and device-behavior caveats.
   - The consistency pass updates `learn/README.md` and `README.md` so learners can find all ten V1 phone foundations lessons.
   - The annotated PNG uses post-generation marks: red distraction markers, yellow subject markers, and a blue tighter-frame cue for stepping closer or trying a 2x phone lens.
+- Review closeout:
+  - Code-review M4 R1 recorded `clean-with-notes`; M4 is closed.
 - Expected observable result: the V1 learner path is complete and consistent from lesson 001 through lesson 010.
 - Risks:
   - Consistency edits could regress complete starter lessons.
