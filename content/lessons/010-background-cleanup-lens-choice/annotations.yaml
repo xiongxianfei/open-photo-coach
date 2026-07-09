@@ -1,5 +1,14 @@
 {
   "lesson_id": "010-background-cleanup-lens-choice",
-  "overlays": [],
-  "notes": "Background and lens overlays are deferred until generated asset work."
+  "overlays": [
+    {
+      "overlay_id": "opc-010-background-lens-annotated",
+      "asset_ids": [
+        "opc-010-background-lens-before",
+        "opc-010-background-lens-after"
+      ],
+      "teaching_point": "Compare the cluttered wide frame with the cleaner tighter frame so the learner can see how position and phone lens choice reduce background distractions."
+    }
+  ],
+  "notes": "Overlay labels and text equivalents explain red distractions, yellow subject markers, and the blue tighter-frame cue without relying only on color."
 }

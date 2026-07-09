@@ -259,6 +259,34 @@
       "lesson_refs": [
         "009-golden-hour-harsh-light"
       ]
+    },
+    {
+      "id": "opc-010-background-lens-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/010-background-cleanup-lens-choice/before.png",
+      "prompt_reference": "content/lessons/010-background-cleanup-lens-choice/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a cluttered wide phone frame where background distractions compete with the subject.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational background-cleanup example where poles, bicycles, tables, and cars compete with the potted plant subject.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "010-background-cleanup-lens-choice"
+      ]
+    },
+    {
+      "id": "opc-010-background-lens-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/010-background-cleanup-lens-choice/after.png",
+      "prompt_reference": "content/lessons/010-background-cleanup-lens-choice/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for a cleaner tighter phone frame that improves subject separation.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational background-cleanup example where a tighter phone position and cleaner wall make the potted plant easier to read.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "010-background-cleanup-lens-choice"
+      ]
     }
   ],
   "overlays": [
@@ -380,6 +408,16 @@
       ],
       "alt_text": "Annotated generated golden-hour image marking low warm light and gentler shadows around the subject.",
       "text_equivalent": "The annotated image marks the subject area and low warm light direction, explaining that gentler shadows make the subject easier to read than harsh direct light.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-010-background-lens-annotated",
+      "file_path": "assets/overlays/010-background-cleanup-lens-choice/background-lens-annotated.png",
+      "lesson_refs": [
+        "010-background-cleanup-lens-choice"
+      ],
+      "alt_text": "Annotated generated comparison image showing background distractions, subject markers, and a tighter frame cue for phone lens choice.",
+      "text_equivalent": "The annotated image marks distracting clutter in the weak wide frame, marks the subject in both frames, and shows that stepping closer or using a 2x phone lens can simplify the background and improve subject separation.",
       "review_status": "needs-review"
     }
   ]

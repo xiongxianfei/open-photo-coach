@@ -64,14 +64,14 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M4. Background/Lens Choice and Consistency Pass
-- Current milestone state: planned
+- Current milestone state: review-requested
 - Last reviewed milestone: M3
 - Review status: code-review m3 r1 clean-with-notes
-- Remaining in-scope implementation milestones: M4
+- Remaining in-scope implementation milestones: none
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: implement
+- Next stage: code-review
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: M4 implementation, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: M4 code-review, final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
 
 ## Milestones
 
@@ -211,7 +211,7 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 ### M4. Background/Lens Choice and Consistency Pass
 
-- Milestone state: planned
+- Milestone state: review-requested
 - Goal: Complete lesson 010 and align lessons 001-010 for consistent learner-facing structure.
 - Requirements: R1-R8, R15-R29, R31-R35
 - Lessons:
@@ -237,6 +237,17 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 - Validation commands:
   - `python scripts/validate_all.py`
   - New targeted V1 completion validator command.
+- Validation evidence:
+  - `python scripts/check_v1_lessons.py` passed.
+  - `python scripts/validate_lessons.py` passed.
+  - `python scripts/check_asset_manifest.py` passed.
+  - `python scripts/check_alt_text.py` passed.
+  - `python scripts/optimize_images.py --check` passed.
+  - `python scripts/validate_all.py` passed.
+- Implementation notes:
+  - Lesson 010 now includes a learner-facing page, content-model source files, generated weak/improved image pair, deterministic annotated PNG comparison, prompt files, asset-manifest entries, phone action, drill, rubric, common mistakes, and device-behavior caveats.
+  - The consistency pass updates `learn/README.md` and `README.md` so learners can find all ten V1 phone foundations lessons.
+  - The annotated PNG uses post-generation marks: red distraction markers, yellow subject markers, and a blue tighter-frame cue for stepping closer or trying a 2x phone lens.
 - Expected observable result: the V1 learner path is complete and consistent from lesson 001 through lesson 010.
 - Risks:
   - Consistency edits could regress complete starter lessons.

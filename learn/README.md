@@ -3,11 +3,18 @@
 Start here if you want to practice with your phone.
 These pages hide the repository metadata and show only the lesson, example images, phone action, drill, rubric, and common mistakes.
 
-## Starter Lessons
+## V1 Phone Foundations
 
 1. [Clean Lens, Focus, and Exposure](001-clean-lens-focus-exposure.md)
 2. [Rule of Thirds](002-rule-of-thirds.md)
 3. [Center Composition and Symmetry](003-center-composition-symmetry.md)
+4. [Leading Lines](004-leading-lines.md)
+5. [Foreground Depth](005-foreground-depth.md)
+6. [Framing Within a Frame](006-framing-within-a-frame.md)
+7. [Negative Space](007-negative-space.md)
+8. [Light Direction](008-light-direction.md)
+9. [Golden Hour vs. Harsh Light](009-golden-hour-harsh-light.md)
+10. [Background Cleanup and Lens Choice](010-background-cleanup-lens-choice.md)
 
 ## How to Practice
 
