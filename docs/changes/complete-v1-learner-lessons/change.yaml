@@ -7,7 +7,7 @@ architecture: docs/changes/complete-v1-learner-lessons/architecture-assessment.m
 plan: docs/plans/2026-07-09-complete-v1-learner-lessons.md
 test_spec: specs/complete-v1-learner-lessons.test.md
 current_milestone: M5
-current_stage: code-review
+current_stage: explain-change
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -138,12 +138,41 @@ implementation:
       findings: none
 final_reviews:
   code_review:
-    record: pending
-    status: pending-final-holistic-review
+    record: docs/changes/complete-v1-learner-lessons/reviews/code-review-final-r1.md
+    status: clean-with-notes
+    findings: none
+    validation:
+      - command: python -m py_compile scripts/check_v1_lessons.py scripts/validate_all.py scripts/validate_lessons.py scripts/check_asset_manifest.py scripts/check_alt_text.py scripts/optimize_images.py scripts/check_seed_lessons.py scripts/validate_repo_health.py
+        result: passed
+        evidence: Final holistic review compiled all validation scripts successfully.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: Final holistic review passed the V1 lesson completion validator.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Final holistic review passed lesson schema and curriculum validation.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Final holistic review passed generated asset and overlay manifest validation.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Final holistic review passed educational alt text validation.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Final holistic review passed the generated image size check.
+      - command: python scripts/check_seed_lessons.py
+        result: passed
+        evidence: Final holistic review passed seed lesson regression validation.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Final holistic review passed repository health validation.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Final holistic review passed aggregate validation.
 explain_change:
   artifact: docs/changes/complete-v1-learner-lessons/explain-change.md
-  status: m1-drafted
-  next_stage: code-review
+  status: pending-update
+  next_stage: explain-change
 verify:
   status: pending
 pr:

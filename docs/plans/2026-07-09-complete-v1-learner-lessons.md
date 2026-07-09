@@ -65,13 +65,13 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
 
 - Current milestone: M5. Lifecycle Closeout
 - Current milestone state: planned
-- Last reviewed milestone: M4
-- Review status: code-review m4 r1 clean-with-notes
+- Last reviewed milestone: final holistic review
+- Review status: final holistic code-review r1 clean-with-notes
 - Remaining in-scope implementation milestones: none
 - Remaining completion gates after implementation milestones: M5 lifecycle closeout
-- Next stage: final holistic code-review
+- Next stage: explain-change
 - Final closeout readiness: not ready
-- Reason final closeout is or is not ready: Final holistic code-review, explain-change, verify, and PR handoff remain incomplete.
+- Reason final closeout is or is not ready: Explain-change, verify, and PR handoff remain incomplete.
 
 ## Milestones
 
@@ -273,6 +273,8 @@ No app runtime, backend, upload flow, AI critique, real-photo sample library, pr
   - Run final verification.
   - Update plan lifecycle state and change metadata.
   - Prepare PR handoff after verify passes.
+- Review evidence:
+  - Final holistic code-review R1 recorded `clean-with-notes`; no material findings remain.
 - Validation commands:
   - `python scripts/validate_all.py`
   - Any targeted validators added by M1-M4.
