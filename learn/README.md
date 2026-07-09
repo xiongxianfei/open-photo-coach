@@ -27,7 +27,7 @@ They are listed here before learner pages are published so the curriculum shape 
 014 [Timing, Gesture, and the Moment](014-timing-gesture-moment.md)
 015 [Motion: Freeze, Blur, Burst, and Pan](015-motion-freeze-blur-burst-pan.md)
 016 [Editing Basics for Phone Photos](016-editing-basics-phone-photos.md)
-017 Color, Contrast, Texture, and Pattern
+017 [Color, Contrast, Texture, and Pattern](017-color-contrast-texture-pattern.md)
 
 ## How to Practice
 

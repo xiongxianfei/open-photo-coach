@@ -1,0 +1,14 @@
+{
+  "lesson_id": "017-color-contrast-texture-pattern",
+  "overlays": [
+    {
+      "overlay_id": "opc-017-color-contrast-pattern-annotated",
+      "asset_ids": [
+        "opc-017-color-contrast-pattern-before",
+        "opc-017-color-contrast-pattern-after"
+      ],
+      "teaching_point": "Mark the subject, the color and tonal contrast around it, and the supporting repeated pattern so the learner can diagnose visual design choices."
+    }
+  ],
+  "notes": "Overlay text equivalents identify subject separation, tonal contrast, and supporting pattern without relying only on marker color."
+}

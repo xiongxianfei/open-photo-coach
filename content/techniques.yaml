@@ -79,6 +79,11 @@
       "id": "editing-basics-phone-photos",
       "category": "editing-judgment",
       "concept": "Use simple phone edits to clarify the subject and mood without trying to rescue a weak photo."
+    },
+    {
+      "id": "color-contrast-texture-pattern",
+      "category": "visual-design",
+      "concept": "Use color, tonal contrast, repetition, texture, and pattern to strengthen subject separation and mood."
     }
   ]
 }

@@ -371,6 +371,34 @@
       "lesson_refs": [
         "013-subject-selection-visual-hierarchy"
       ]
+    },
+    {
+      "id": "opc-017-color-contrast-pattern-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/017-color-contrast-texture-pattern/before.png",
+      "prompt_reference": "content/lessons/017-color-contrast-texture-pattern/prompts/before.md",
+      "provenance_notes": "Generated as a deterministic educational diagram for teaching weak color, tonal contrast, texture, and pattern choices in a phone composition frame.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational visual-design composition example where similar color, weak tonal contrast, busy texture, and competing pattern make the subject hard to separate in the frame.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "017-color-contrast-texture-pattern"
+      ]
+    },
+    {
+      "id": "opc-017-color-contrast-pattern-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/017-color-contrast-texture-pattern/after.png",
+      "prompt_reference": "content/lessons/017-color-contrast-texture-pattern/prompts/after.md",
+      "provenance_notes": "Generated as a deterministic educational diagram for teaching subject separation with color contrast, tonal contrast, quieter texture, and supporting pattern.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational visual-design composition example where stronger color contrast, tonal contrast, calmer texture, and organized pattern help the subject separate from the frame.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "017-color-contrast-texture-pattern"
+      ]
     }
   ],
   "overlays": [
@@ -532,6 +560,16 @@
       ],
       "alt_text": "Annotated generated hierarchy composition showing a primary subject frame, a secondary support object, and a competing distraction marker.",
       "text_equivalent": "The annotated image marks the large plant as the primary subject, marks a smaller blue object as secondary support, and marks a smaller bright object as a competing distraction so the hierarchy can be read without relying only on color.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-017-color-contrast-pattern-annotated",
+      "file_path": "assets/overlays/017-color-contrast-texture-pattern/color-contrast-pattern-annotated.png",
+      "lesson_refs": [
+        "017-color-contrast-texture-pattern"
+      ],
+      "alt_text": "Annotated generated visual-design composition showing subject separation, tonal contrast, and supporting pattern marks inside the frame.",
+      "text_equivalent": "The annotated image marks the subject with an outline, uses arrows to identify color and tonal contrast around the subject, and marks the repeated background pattern so the composition lesson can be understood without relying only on marker color.",
       "review_status": "needs-review"
     }
   ]

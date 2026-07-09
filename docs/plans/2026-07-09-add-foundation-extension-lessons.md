@@ -67,14 +67,14 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 ## Current Handoff Summary
 
 - Current milestone: M4. Color, Contrast, Texture, Pattern, and Curriculum Consistency
-- Current milestone state: planned
+- Current milestone state: review-requested
 - Last reviewed milestone: M3. Timing, Motion, and Editing Lessons
-- Review status: M3 code-review R1 recorded `clean-with-notes`; no review-resolution required.
+- Review status: M4 implementation complete and awaiting code-review.
 - Remaining in-scope implementation milestones: M4
 - Remaining completion gates after implementation milestones: final holistic code-review, explain-change, verify, PR handoff
-- Next stage: implement M4
+- Next stage: code-review M4
 - Final closeout readiness: not-ready
-- Reason final closeout is or is not ready: M3 is closed; M4 has not started.
+- Reason final closeout is or is not ready: M4 is implemented but not yet reviewed.
 
 ## Milestones
 
@@ -245,7 +245,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 
 ### M4. Color, Contrast, Texture, Pattern, and Curriculum Consistency
 
-- Milestone state: planned
+- Milestone state: review-requested
 - Goal: Complete lesson 017 and align the extension layer with the existing learner path.
 - Requirements: R1-R12, R19, R22-R30
 - Lessons:
@@ -271,6 +271,21 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 - Validation commands:
   - `python scripts/validate_all.py`
   - New targeted extension validator command.
+- Validation evidence:
+  - `python scripts/check_foundation_extensions.py` passed after lesson 017 was added with required learner sections, generated example pair, prompt references, overlay metadata, README link, related links, and scope-boundary checks.
+  - `python scripts/validate_lessons.py` passed after adding content-model files and technique metadata for lesson 017.
+  - `python scripts/check_asset_manifest.py` passed after adding two generated example records and one annotated overlay record for lesson 017.
+  - `python scripts/check_alt_text.py` passed after adding educational alt text and overlay text equivalents for lesson 017.
+  - `python scripts/optimize_images.py --check` passed for the new lesson 017 generated PNG assets and overlay.
+  - `python scripts/check_v1_lessons.py` passed.
+  - `python scripts/validate_repo_health.py` passed after linking completed lesson 017 from `learn/README.md`.
+  - `python scripts/validate_all.py` passed after the M4 updates.
+- Implementation notes:
+  - Completed learner-facing page and content-model files for lesson 017.
+  - Added prompt files, deterministic generated educational PNG diagrams, sparse annotated overlay, and asset manifest entries.
+  - Added technique metadata for the new visual-design technique so existing lesson validation recognizes the content-model files.
+  - Updated `learn/README.md` to link lesson 017 now that the learner page exists, completing the V1.1 extension navigation path.
+  - Root `README.md` was already modified before this milestone and remains unaffected by this implementation.
 - Expected observable result: the V1.1 extension path is complete and navigable from lesson 011 through lesson 017.
 - Risks:
   - Consistency edits could regress completed V1 Core lessons.
@@ -343,6 +358,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | M2 code-review recorded `clean-with-notes`; M2 closed and M3 implementation is next. |
 | 2026-07-09 | M3 implemented lessons 014-016 with text-based visual examples, practice drills, device-behavior caveats, metadata, and validation evidence; M3 moved to review-requested. |
 | 2026-07-09 | M3 code-review recorded `clean-with-notes`; M3 closed and M4 implementation is next. |
+| 2026-07-09 | M4 implemented lesson 017 with generated educational diagrams, one annotated overlay, prompt files, manifest metadata, and validation evidence; M4 moved to review-requested. |
 
 ## Decision log
 
@@ -354,6 +370,7 @@ No app runtime, backend, upload flow, AI critique, real-phone sample library, pr
 | 2026-07-09 | List planned extension lessons in `learn/README.md` without Markdown links during M1. | Repository health validates Markdown links, and lesson files 011-017 are not created until later milestones. | Linking to future missing files is rejected. |
 | 2026-07-09 | Use deterministic generated educational diagrams for M2 assets. | The diagrams keep a single teaching variable visible, avoid real-phone-capture claims, and avoid adding a new image-generation dependency. | Treating the images as real phone samples or device-behavior evidence is rejected. |
 | 2026-07-09 | Use text-based visual examples for M3 instead of generated assets. | Timing, motion, and editing are device- and practice-sensitive; text comparisons plus drills avoid misleading phone-processing claims. | Generated examples that imply exact timing, motion blur, or editing behavior are rejected for this milestone. |
+| 2026-07-09 | Use deterministic generated educational diagrams for lesson 017. | Color, tonal contrast, texture, and pattern benefit from controlled side-by-side visual comparison and sparse annotation. | Treating the diagrams as real phone samples or decorative gallery assets is rejected. |
 
 ## Surprises and discoveries
 
@@ -368,6 +385,10 @@ PIL is not installed in the local environment, so M2 generated the PNG teaching 
 Lessons 014-016 can now be linked because their learner pages exist.
 
 M3 intentionally adds no generated assets; the asset validators are still run to prove existing generated and annotated assets remain valid.
+
+Lesson 017 can now be linked because its learner page exists.
+
+The V1.1 extension path is now complete in `learn/README.md` from lessons 011 through 017.
 
 ## Validation notes
 
@@ -408,12 +429,25 @@ python scripts/check_v1_lessons.py
 python scripts/validate_all.py
 ```
 
+M4 validation passed:
+
+```sh
+python scripts/check_foundation_extensions.py
+python scripts/validate_lessons.py
+python scripts/check_asset_manifest.py
+python scripts/check_alt_text.py
+python scripts/optimize_images.py --check
+python scripts/check_v1_lessons.py
+python scripts/validate_repo_health.py
+python scripts/validate_all.py
+```
+
 ## Outcome and retrospective
 
 Not started.
 
 ## Readiness
 
-M4 is ready for implementation.
+M4 is ready for code-review.
 
-The plan is not ready for final closeout until M4 is implemented and reviewed.
+The plan is not ready for final closeout until M4 is reviewed and downstream lifecycle gates run.

@@ -72,3 +72,21 @@ Lesson 016 teaches `Clarify, Don't Rescue` editing with crop, straighten, exposu
 
 `learn/README.md` now links lessons 014-016 because those learner pages exist.
 Lesson 017 remains listed as planned and unlinked until M4 creates the page.
+
+## M4 Rationale
+
+M4 implements the final V1.1 content lesson: lesson 017 for color, contrast, texture, and pattern.
+
+This topic is a controlled visual-design comparison, so the change adds generated educational diagrams for a weak and improved frame plus one sparse annotated PNG.
+The assets are deterministic teaching diagrams rather than real phone captures, learner photos, or device-behavior evidence.
+The weak frame shows similar color, weak tonal contrast, busy texture, and competing pattern.
+The improved frame shows stronger subject separation through color contrast, tonal contrast, calmer texture, and supporting pattern.
+
+The lesson follows the extension lesson contract with concept, weak and improved examples, visual explanation, phone action, practice drill, self-check rubric, diagnostic questions, reshoot guidance, common mistakes, related lessons, and rule-breaking guidance.
+
+The new prompt files, asset manifest entries, alt text, overlay text equivalent, review status, provenance notes, and license notes keep the generated-asset workflow auditable.
+
+`content/techniques.yaml` now includes the lesson 017 technique so existing lesson schema validation recognizes the content-model files.
+
+`learn/README.md` now links lesson 017 because the learner page exists.
+That completes the V1.1 Foundation Extensions path from lessons 011 through 017.
