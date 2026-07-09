@@ -7,7 +7,7 @@ architecture: docs/changes/complete-v1-learner-lessons/architecture-assessment.m
 plan: docs/plans/2026-07-09-complete-v1-learner-lessons.md
 test_spec: specs/complete-v1-learner-lessons.test.md
 current_milestone: M1
-current_stage: code-review
+current_stage: review-resolution
 review_status:
   proposal_review: approved
   spec_review: approved
@@ -16,7 +16,7 @@ review_status:
   test_spec_review: approved
 implementation:
   M1:
-    status: review-requested
+    status: resolution-needed
     validation:
       - command: python scripts/check_v1_lessons.py
         result: failed-before-implementation
@@ -43,9 +43,9 @@ implementation:
         result: passed
         evidence: Aggregate validation passed with the V1 completion validator included.
     review:
-      record: pending
-      status: pending-code-review
-      findings: pending
+      record: docs/changes/complete-v1-learner-lessons/reviews/code-review-m1-r1.md
+      status: changes-requested
+      findings: CR-M1-001
   M2:
     status: planned
   M3:
@@ -55,11 +55,11 @@ implementation:
 final_reviews:
   code_review:
     record: pending
-    status: pending
+    status: pending-final-holistic-review
 explain_change:
   artifact: docs/changes/complete-v1-learner-lessons/explain-change.md
   status: m1-drafted
-  next_stage: code-review
+  next_stage: review-resolution
 verify:
   status: pending
 pr:
