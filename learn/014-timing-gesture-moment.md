@@ -4,30 +4,19 @@
 
 Timing is the choice to wait until the subject, background, light, and movement briefly work together.
 A stronger moment may be a hand gesture, expression, step, shadow, glance, or clean alignment at the edge of the frame.
-This lesson uses practice-driven visual examples because real timing has to be learned by watching and trying frames in real scenes.
+This lesson is a conceptual coaching aid that uses generated educational examples for visual judgment.
+Real timing still has to be learned by watching and trying frames in real scenes.
 
 ## Weak Example
 
-Visual example, described:
-
-```text
-A person is walking past a bright wall.
-Their foot is hidden behind a chair, their hand is between gestures, and a background pole touches their head.
-The scene is promising, but the moment feels unfinished.
-```
+![Generated educational timing example where a walking subject is caught with awkward gesture and background overlap.](../assets/generated/014-timing-gesture-moment/before.png)
 
 The weak frame was taken too early or too late.
 The subject exists, but gesture and background alignment do not support the photo yet.
 
 ## Improved Example
 
-Visual example, described:
-
-```text
-The same person takes one more step.
-The hand opens, the stride is visible, the head clears the pole, and the shadow points into the frame.
-The subject now has gesture, separation, and direction.
-```
+![Generated educational timing example where one step later creates cleaner gesture and background separation.](../assets/generated/014-timing-gesture-moment/after.png)
 
 The improved frame is not a different technique.
 It is the same scene with better timing.
@@ -40,7 +29,8 @@ Look for three timing signals:
 - alignment: subject separated from poles, signs, edges, or other people;
 - support: light, shadow, or movement direction adds energy to the frame.
 
-The visual comparison is text-based so you can practice it directly in real scenes instead of studying a simulated decisive moment.
+The generated examples show the idea, but they are not proof that real timing can be solved by simulation.
+Practice timing in real scenes by making and reviewing a short sequence.
 
 ## Phone Action
 

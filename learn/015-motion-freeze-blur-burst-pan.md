@@ -10,29 +10,17 @@ Real phones vary, and this lesson is not exact phone behavior, not a device test
 
 ## Weak Example
 
-Visual example, described:
-
-```text
-A runner crosses a dim sidewalk.
-The phone moves during the frame, the runner is smeared, the background is also smeared, and nothing looks intentional.
-The viewer cannot tell whether the blur was a choice or a mistake.
-```
+![Generated educational motion example where a toy car and background are blurred in an uncontrolled way.](../assets/generated/015-motion-freeze-blur-burst-pan/before.png)
 
 The weak frame has uncontrolled motion.
 Both the subject and the background are unclear, so the photo looks accidental.
 
 ## Improved Example
 
-Visual example, described:
-
-```text
-The same runner is photographed three ways.
-One frame freezes the runner with the phone held steady.
-One frame shows intentional motion blur while the background stays simple.
-One frame pans with the runner so the subject is more readable than the background.
-```
+![Generated educational motion example where a toy car remains readable while directional blur suggests movement.](../assets/generated/015-motion-freeze-blur-burst-pan/after.png)
 
 The improved approach starts with a decision: freeze, show blur, burst for timing, pan, or avoid blur.
+This conceptual toy-car example shows intentional motion more clearly than an exact phone-camera result.
 
 ## Visual Explanation
 

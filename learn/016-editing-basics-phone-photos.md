@@ -12,26 +12,14 @@ Treat the examples as editing judgment, not exact phone behavior or an app-speci
 
 ## Weak Example
 
-Visual example, described:
-
-```text
-A cafe table photo is slightly tilted, too bright in the window, and cluttered at the edge.
-The edit adds heavy contrast, strong saturation, and extra sharpening.
-The subject is louder, but the distractions are louder too.
-```
+![Generated educational editing example where an over-edited table photo has harsh contrast, strong saturation, and loud distractions.](../assets/generated/016-editing-basics-phone-photos/before.png)
 
 The weak edit tries to rescue the photo with intensity.
 It does not clarify what the viewer should notice.
 
 ## Improved Example
 
-Visual example, described:
-
-```text
-The same photo is straightened, cropped slightly to remove edge clutter, and exposure is lowered enough to protect the bright window.
-Shadows are lifted only enough to keep the subject readable.
-Color stays natural, and sharpening is restrained.
-```
+![Generated educational editing example where restrained crop, exposure, and color make the subject easier to read.](../assets/generated/016-editing-basics-phone-photos/after.png)
 
 The improved edit makes the subject easier to read while still looking like the same photo.
 

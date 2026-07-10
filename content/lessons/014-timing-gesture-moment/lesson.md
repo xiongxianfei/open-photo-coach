@@ -3,13 +3,16 @@
 ## Concept
 
 Timing means waiting until gesture, expression, alignment, light, or movement briefly improves the frame.
-This lesson uses practice-driven visual comparisons instead of generated images because real timing must be practiced in real scenes.
+This lesson is a conceptual coaching aid that uses generated examples for visual judgment; real timing must still be practiced in real scenes.
 
 ## Good and Bad Examples
 
-Weak described frame: a walking subject is between gestures, a pole touches the head, and the feet are hidden by a chair.
+![Generated educational timing example where a walking subject is caught with awkward gesture and background overlap.](../../../assets/generated/014-timing-gesture-moment/before.png)
 
-Improved described frame: one step later, the hand opens, the stride is visible, and the head clears the pole.
+![Generated educational timing example where one step later creates cleaner gesture and background separation.](../../../assets/generated/014-timing-gesture-moment/after.png)
+
+The weak example catches the subject with awkward gesture and overlap.
+The improved example waits for cleaner stride and background separation.
 
 ## Visual Explanation
 

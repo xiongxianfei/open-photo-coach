@@ -9,9 +9,12 @@ Real phones vary in app processing, HDR processing, sharpening, color science, n
 
 ## Good and Bad Examples
 
-Weak described edit: the photo is tilted and cluttered, then heavy contrast, saturation, and sharpening make every problem louder.
+![Generated educational editing example where an over-edited table photo has harsh contrast, strong saturation, and loud distractions.](../../../assets/generated/016-editing-basics-phone-photos/before.png)
 
-Improved described edit: the photo is straightened, edge clutter is cropped, highlights and shadows are adjusted gently, color remains believable, and sharpening stays restrained.
+![Generated educational editing example where restrained crop, exposure, and color make the subject easier to read.](../../../assets/generated/016-editing-basics-phone-photos/after.png)
+
+The weak example makes distractions louder with heavy editing.
+The improved example uses restrained edits to clarify the subject.
 
 ## Visual Explanation
 

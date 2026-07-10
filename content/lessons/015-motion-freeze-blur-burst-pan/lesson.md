@@ -8,9 +8,12 @@ Real phones vary, and this lesson is not exact phone behavior or proof of shutte
 
 ## Good and Bad Examples
 
-Weak described frame: a moving subject and background are both smeared, so the blur looks accidental.
+![Generated educational motion example where a toy car and background are blurred in an uncontrolled way.](../../../assets/generated/015-motion-freeze-blur-burst-pan/before.png)
 
-Improved described comparison: one frame freezes the subject, one frame uses blur intentionally, and one pan attempt keeps the subject more readable than the background.
+![Generated educational motion example where a toy car remains readable while directional blur suggests movement.](../../../assets/generated/015-motion-freeze-blur-burst-pan/after.png)
+
+The weak example shows accidental blur.
+The improved example keeps the moving subject readable while motion is still visible.
 
 ## Visual Explanation
 
