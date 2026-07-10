@@ -1,0 +1,36 @@
+{
+  "id": "017-color-contrast-texture-pattern",
+  "title": "Color, Contrast, Texture, and Pattern",
+  "level": "beginner",
+  "category": "visual-design",
+  "technique": "color-contrast-texture-pattern",
+  "primary_teaching_decision": "Use color, tonal contrast, repetition, texture, and pattern to strengthen subject separation and mood.",
+  "learning_goal": "Recognize when design elements help the subject stand out and when they become distractions.",
+  "phone_action": "Scan the frame for color, tonal contrast, texture, and pattern before moving the phone or simplifying the background.",
+  "practice_drill": "Photograph one subject three ways: weak competing design, improved subject separation, and an experimental pattern or texture frame.",
+  "self_check_rubric": [
+    "The subject separates from the background through a clear design choice.",
+    "Bright or saturated areas do not pull attention away from the subject.",
+    "Texture supports mood without becoming clutter.",
+    "Pattern feels intentional instead of accidental."
+  ],
+  "common_mistakes": [
+    "Choosing a colorful background that overpowers the subject.",
+    "Letting the brightest area become the accidental subject.",
+    "Treating texture as detail when it is really clutter.",
+    "Increasing saturation or contrast later instead of fixing separation while shooting."
+  ],
+  "review_status": "needs-review",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Use position, distance, and framing to choose calmer or more contrasting design elements before relying on editing."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}

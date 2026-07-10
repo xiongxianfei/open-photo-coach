@@ -1,0 +1,1 @@
+{"should_pass": false, "base_case": "valid", "target_lessons": ["011-perspective-camera-position"], "remove_paths": ["learn/011-perspective-camera-position.md"], "expected_codes": ["EXT_LEARN_PAGE"]}

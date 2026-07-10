@@ -287,6 +287,202 @@
       "lesson_refs": [
         "010-background-cleanup-lens-choice"
       ]
+    },
+    {
+      "id": "opc-011-perspective-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/011-perspective-camera-position/before.png",
+      "prompt_reference": "content/lessons/011-perspective-camera-position/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching how a high, distant phone position can weaken subject importance.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational perspective example where a high, distant phone frame makes a small plant feel less important on a large table.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "011-perspective-camera-position"
+      ]
+    },
+    {
+      "id": "opc-011-perspective-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/011-perspective-camera-position/after.png",
+      "prompt_reference": "content/lessons/011-perspective-camera-position/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching how a lower and closer phone position improves subject importance.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational perspective example where a lower closer phone frame makes the plant larger and clearer against a simple wall.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "011-perspective-camera-position"
+      ]
+    },
+    {
+      "id": "opc-012-shot-sizes-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/012-shot-sizes-storytelling/before.png",
+      "prompt_reference": "content/lessons/012-shot-sizes-storytelling/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching how a too-wide frame weakens story priority.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational shot-size example where a wide breakfast table frame includes too much room context for a clear story.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "012-shot-sizes-storytelling"
+      ]
+    },
+    {
+      "id": "opc-012-shot-sizes-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/012-shot-sizes-storytelling/after.png",
+      "prompt_reference": "content/lessons/012-shot-sizes-storytelling/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching a purposeful closer medium frame.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational shot-size example where a closer medium frame makes the breakfast work scene clearer.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "012-shot-sizes-storytelling"
+      ]
+    },
+    {
+      "id": "opc-013-hierarchy-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/013-subject-selection-visual-hierarchy/before.png",
+      "prompt_reference": "content/lessons/013-subject-selection-visual-hierarchy/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching weak visual hierarchy when several objects compete equally.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational hierarchy composition example where several similar objects compete and the main subject is unclear.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "013-subject-selection-visual-hierarchy"
+      ]
+    },
+    {
+      "id": "opc-013-hierarchy-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/013-subject-selection-visual-hierarchy/after.png",
+      "prompt_reference": "content/lessons/013-subject-selection-visual-hierarchy/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching a clear primary subject with quieter supporting elements.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational hierarchy composition example where one main subject is visually first and smaller support objects stay secondary.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "013-subject-selection-visual-hierarchy"
+      ]
+    },
+    {
+      "id": "opc-014-timing-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/014-timing-gesture-moment/before.png",
+      "prompt_reference": "content/lessons/014-timing-gesture-moment/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality conceptual educational image for teaching weak timing, awkward gesture, and background overlap.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational timing example where a walking subject is caught with awkward gesture and background overlap.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "014-timing-gesture-moment"
+      ]
+    },
+    {
+      "id": "opc-014-timing-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/014-timing-gesture-moment/after.png",
+      "prompt_reference": "content/lessons/014-timing-gesture-moment/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality conceptual educational image for teaching cleaner timing, readable stride, and background separation.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational timing example where one step later creates cleaner gesture and background separation.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "014-timing-gesture-moment"
+      ]
+    },
+    {
+      "id": "opc-015-motion-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/015-motion-freeze-blur-burst-pan/before.png",
+      "prompt_reference": "content/lessons/015-motion-freeze-blur-burst-pan/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality conceptual educational image for teaching uncontrolled accidental motion blur without making exact phone-device claims.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational motion example where a toy car and background are blurred in an uncontrolled way.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "015-motion-freeze-blur-burst-pan"
+      ]
+    },
+    {
+      "id": "opc-015-motion-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/015-motion-freeze-blur-burst-pan/after.png",
+      "prompt_reference": "content/lessons/015-motion-freeze-blur-burst-pan/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality conceptual educational image for teaching intentional motion judgment while avoiding exact phone-device claims.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational motion frame where the toy car subject remains readable while directional blur suggests movement.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "015-motion-freeze-blur-burst-pan"
+      ]
+    },
+    {
+      "id": "opc-016-editing-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/016-editing-basics-phone-photos/before.png",
+      "prompt_reference": "content/lessons/016-editing-basics-phone-photos/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality conceptual educational image for teaching how over-editing can make distractions louder.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational editing frame where the subject and background distractions are made louder by harsh contrast and strong saturation.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "016-editing-basics-phone-photos"
+      ]
+    },
+    {
+      "id": "opc-016-editing-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/016-editing-basics-phone-photos/after.png",
+      "prompt_reference": "content/lessons/016-editing-basics-phone-photos/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality conceptual educational image for teaching restrained editing that clarifies the subject without becoming the main event.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational editing example where restrained crop, exposure, and color make the subject easier to read.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "016-editing-basics-phone-photos"
+      ]
+    },
+    {
+      "id": "opc-017-color-contrast-pattern-before",
+      "source_type": "generated",
+      "file_path": "assets/generated/017-color-contrast-texture-pattern/before.png",
+      "prompt_reference": "content/lessons/017-color-contrast-texture-pattern/prompts/before.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching weak color, tonal contrast, texture, and pattern choices in a phone composition frame.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational visual-design composition example where similar color, weak tonal contrast, busy texture, and competing pattern make the subject hard to separate in the frame.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "017-color-contrast-texture-pattern"
+      ]
+    },
+    {
+      "id": "opc-017-color-contrast-pattern-after",
+      "source_type": "generated",
+      "file_path": "assets/generated/017-color-contrast-texture-pattern/after.png",
+      "prompt_reference": "content/lessons/017-color-contrast-texture-pattern/prompts/after.md",
+      "provenance_notes": "Generated with the imagegen skill as a high-quality educational image for teaching subject separation with color contrast, tonal contrast, quieter texture, and supporting pattern.",
+      "license_notes": "CC BY 4.0",
+      "review_status": "needs-review",
+      "alt_text": "Generated educational visual-design composition example where stronger color contrast, tonal contrast, calmer texture, and organized pattern help the subject separate from the frame.",
+      "label": "Generated educational example",
+      "lesson_refs": [
+        "017-color-contrast-texture-pattern"
+      ]
     }
   ],
   "overlays": [
@@ -418,6 +614,46 @@
       ],
       "alt_text": "Annotated generated comparison image showing background distractions, subject markers, and a tighter frame cue for phone lens choice.",
       "text_equivalent": "The annotated image marks distracting clutter in the weak wide frame, marks the subject in both frames, and shows that stepping closer or using a 2x phone lens can simplify the background and improve subject separation.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-011-perspective-annotated",
+      "file_path": "assets/overlays/011-perspective-camera-position/perspective-annotated.png",
+      "lesson_refs": [
+        "011-perspective-camera-position"
+      ],
+      "alt_text": "Annotated generated perspective frame showing the plant subject area and the simple supporting background area.",
+      "text_equivalent": "The annotated image marks the plant as the main subject and marks the simple wall area that supports it, showing that moving lower and closer makes the subject more important without relying only on color.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-012-shot-sizes-annotated",
+      "file_path": "assets/overlays/012-shot-sizes-storytelling/shot-sizes-annotated.png",
+      "lesson_refs": [
+        "012-shot-sizes-storytelling"
+      ],
+      "alt_text": "Annotated generated shot-size image showing the main breakfast story group and supporting notebook context in a closer medium frame.",
+      "text_equivalent": "The annotated image marks the mug and plate area as the main story group and the notebook as supporting context, showing that a closer medium frame can clarify what the viewer should understand.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-013-hierarchy-annotated",
+      "file_path": "assets/overlays/013-subject-selection-visual-hierarchy/hierarchy-annotated.png",
+      "lesson_refs": [
+        "013-subject-selection-visual-hierarchy"
+      ],
+      "alt_text": "Annotated generated hierarchy composition showing the plant as primary subject and nearby objects as supporting context.",
+      "text_equivalent": "The annotated image marks the large plant as the primary subject and marks nearby objects as secondary support, showing that hierarchy can be read without relying only on color.",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "opc-017-color-contrast-pattern-annotated",
+      "file_path": "assets/overlays/017-color-contrast-texture-pattern/color-contrast-pattern-annotated.png",
+      "lesson_refs": [
+        "017-color-contrast-texture-pattern"
+      ],
+      "alt_text": "Annotated generated visual-design composition showing subject separation, supporting texture, and repeated leaf pattern marks.",
+      "text_equivalent": "The annotated image marks the dark bowl as the subject, the cloth texture as supporting surface detail, and the repeated leaves as an organized pattern so the composition lesson can be understood without relying only on marker color.",
       "review_status": "needs-review"
     }
   ]

@@ -1,0 +1,7 @@
+{
+  "should_pass": false,
+  "base_case": "valid",
+  "target_lessons": ["011-perspective-camera-position"],
+  "remove_manifest_asset_ids": ["opc-011-perspective-before", "opc-011-perspective-after"],
+  "expected_codes": ["EXT_GENERATED_PAIR", "EXT_GENERATED_WEAK", "EXT_GENERATED_IMPROVED"]
+}

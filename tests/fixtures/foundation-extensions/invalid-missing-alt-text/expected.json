@@ -1,0 +1,12 @@
+{
+  "should_pass": false,
+  "base_case": "valid",
+  "target_lessons": ["011-perspective-camera-position"],
+  "set_manifest_asset_fields": [
+    {
+      "id": "opc-011-perspective-before",
+      "fields": {"alt_text": ""}
+    }
+  ],
+  "expected_codes": ["EXT_ASSET_FIELD"]
+}

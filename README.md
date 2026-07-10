@@ -17,6 +17,15 @@ The repository does not include an app, website, upload service, backend, person
 There are no user photo uploads in the first release.
 Core learning stays no-upload: learners practice with their own phone, but this project does not collect or store their photos.
 
+## Where to Start
+
+| You are... | Start here | Why |
+|---|---|---|
+| Learning photography with a phone | [Learn OpenPhotoCoach](learn/README.md) | Follow the ten V1 lessons, compare images, practice, and self-review privately. |
+| Adding or reviewing lesson content | [Contributing](CONTRIBUTING.md) and `content/` | Work with structured lesson source, prompts, rubrics, annotations, and metadata. |
+| Checking repository structure | [Project Map](docs/project-map.md) | See the current repository layout, validation surfaces, CI, boundaries, and known gaps. |
+| Checking release boundaries | [Release Readiness](docs/release-readiness.md) | Confirm the documentation-only, no-upload first-release scope. |
+
 ## Start Learning
 
 Start here: [Learn OpenPhotoCoach](learn/README.md).
@@ -36,6 +45,18 @@ The intended learning loop is:
 ```text
 Concept -> bad and good examples -> visual explanation -> phone action -> practice drill -> self-check rubric -> common mistakes
 ```
+
+## Curriculum Map
+
+The V1 curriculum is a phone-first path from basic capture control to intentional composition and light judgment.
+
+| Stage | Lessons | What the learner practices |
+|---|---|---|
+| Phone foundations | 001 | Clean the lens, tap to focus, and adjust exposure before judging composition. |
+| Subject placement | 002-003 | Choose off-center balance, centered composition, or symmetry based on the subject. |
+| Composition structure | 004-007 | Use lines, depth layers, frames, and negative space to guide attention. |
+| Light judgment | 008-009 | Notice light direction and choose or adapt to softer or harsher light. |
+| Scene cleanup and lens choice | 010 | Reduce background distractions and choose a phone lens or position that clarifies the subject. |
 
 For a first pass, use the V1 phone foundations lessons:
 
@@ -141,6 +162,8 @@ Teaching-content pull requests use normal GitHub review before merge.
 | `scripts/` | Maintainers | Validation tools for lessons, assets, links, metadata, and repository health. |
 | `docs/` | Maintainers | Vision support, proposals, architecture, plans, reviews, release readiness, and change records. |
 | `specs/` | Maintainers | Requirements and test specification. |
+
+For a fuller current-state orientation, see [docs/project-map.md](docs/project-map.md).
 
 ## Validation
 

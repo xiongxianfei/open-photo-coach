@@ -1,0 +1,14 @@
+{
+  "lesson_id": "012-shot-sizes-storytelling",
+  "overlays": [
+    {
+      "overlay_id": "opc-012-shot-sizes-annotated",
+      "asset_ids": [
+        "opc-012-shot-sizes-before",
+        "opc-012-shot-sizes-after"
+      ],
+      "teaching_point": "Mark the closer medium frame as a purposeful storytelling choice that keeps the main story group clear while retaining supporting context."
+    }
+  ],
+  "notes": "Overlay text equivalents name the main story group and supporting context so the lesson does not rely only on colored boxes."
+}

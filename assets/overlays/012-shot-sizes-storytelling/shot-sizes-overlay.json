@@ -1,0 +1,18 @@
+{
+  "overlay_schema_version": 1,
+  "lesson_id": "012-shot-sizes-storytelling",
+  "asset_ids": [
+    "opc-012-shot-sizes-before",
+    "opc-012-shot-sizes-after"
+  ],
+  "marks": [
+    {
+      "type": "too-wide-frame",
+      "description": "The weak frame includes too much room and table context for the viewer to know what matters most."
+    },
+    {
+      "type": "purposeful-medium-frame",
+      "description": "The improved frame moves closer so the mug, plate, and notebook carry the story while the room becomes secondary."
+    }
+  ]
+}

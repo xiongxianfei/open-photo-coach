@@ -49,6 +49,41 @@
       "id": "background-cleanup-lens-choice",
       "category": "composition",
       "concept": "Move, reframe, or choose a phone lens to reduce distractions behind the subject."
+    },
+    {
+      "id": "perspective-camera-position",
+      "category": "composition",
+      "concept": "Move the phone higher, lower, closer, farther, left, or right to change visual relationships before cropping."
+    },
+    {
+      "id": "shot-sizes-storytelling",
+      "category": "visual-storytelling",
+      "concept": "Choose wide, medium, close-up, and detail frames based on what the viewer needs to understand or feel."
+    },
+    {
+      "id": "subject-selection-visual-hierarchy",
+      "category": "composition",
+      "concept": "Decide what the photo is about and arrange supporting elements so the main subject stays visually clear."
+    },
+    {
+      "id": "timing-gesture-moment",
+      "category": "capture-decision",
+      "concept": "Wait for gesture, expression, alignment, light, or movement to make the frame stronger."
+    },
+    {
+      "id": "motion-freeze-blur-burst-pan",
+      "category": "capture-decision",
+      "concept": "Choose whether to freeze movement, show movement, use burst, pan, or avoid unwanted blur."
+    },
+    {
+      "id": "editing-basics-phone-photos",
+      "category": "editing-judgment",
+      "concept": "Use simple phone edits to clarify the subject and mood without trying to rescue a weak photo."
+    },
+    {
+      "id": "color-contrast-texture-pattern",
+      "category": "visual-design",
+      "concept": "Use color, tonal contrast, repetition, texture, and pattern to strengthen subject separation and mood."
     }
   ]
 }

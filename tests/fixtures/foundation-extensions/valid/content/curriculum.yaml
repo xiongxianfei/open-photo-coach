@@ -1,0 +1,25 @@
+{
+  "curriculum_id": "open-photo-coach-v1",
+  "title": "OpenPhotoCoach V1 Phone Foundations",
+  "v1_curriculum": [
+    {"lesson_id": "001-clean-lens-focus-exposure", "title": "Clean Lens, Focus, and Exposure"},
+    {"lesson_id": "002-rule-of-thirds", "title": "Rule of Thirds"},
+    {"lesson_id": "003-center-composition-symmetry", "title": "Center Composition and Symmetry"},
+    {"lesson_id": "004-leading-lines", "title": "Leading Lines"},
+    {"lesson_id": "005-foreground-depth", "title": "Foreground Depth"},
+    {"lesson_id": "006-framing-within-a-frame", "title": "Framing Within a Frame"},
+    {"lesson_id": "007-negative-space", "title": "Negative Space"},
+    {"lesson_id": "008-light-direction", "title": "Light Direction"},
+    {"lesson_id": "009-golden-hour-harsh-light", "title": "Golden Hour vs. Harsh Light"},
+    {"lesson_id": "010-background-cleanup-lens-choice", "title": "Background Cleanup and Lens Choice"}
+  ],
+  "v1_1_foundation_extensions": [
+    {"lesson_id": "011-perspective-camera-position", "title": "Perspective and Camera Position", "curriculum_layer": "foundation-extension"},
+    {"lesson_id": "012-shot-sizes-storytelling", "title": "Shot Sizes and Visual Storytelling", "curriculum_layer": "foundation-extension"},
+    {"lesson_id": "013-subject-selection-visual-hierarchy", "title": "Subject Selection and Visual Hierarchy", "curriculum_layer": "foundation-extension"},
+    {"lesson_id": "014-timing-gesture-moment", "title": "Timing, Gesture, and the Moment", "curriculum_layer": "foundation-extension"},
+    {"lesson_id": "015-motion-freeze-blur-burst-pan", "title": "Motion: Freeze, Blur, Burst, and Pan", "curriculum_layer": "foundation-extension"},
+    {"lesson_id": "016-editing-basics-phone-photos", "title": "Editing Basics for Phone Photos", "curriculum_layer": "foundation-extension"},
+    {"lesson_id": "017-color-contrast-texture-pattern", "title": "Color, Contrast, Texture, and Pattern", "curriculum_layer": "foundation-extension"}
+  ]
+}

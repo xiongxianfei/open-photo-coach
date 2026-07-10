@@ -1,0 +1,152 @@
+change_id: add-foundation-extension-lessons
+title: Add Foundation-Extension Lessons
+status: active
+proposal: docs/proposals/2026-07-09-add-foundation-extension-lessons.md
+spec: specs/add-foundation-extension-lessons.md
+architecture: docs/changes/add-foundation-extension-lessons/architecture-assessment.md
+plan: docs/plans/2026-07-09-add-foundation-extension-lessons.md
+test_spec: specs/add-foundation-extension-lessons.test.md
+current_milestone: M5
+current_stage: pr
+review_status:
+  proposal_review: approved
+  spec_review: approved
+  architecture_review: architecture-not-required
+  plan_review: approved
+  test_spec_review: approved
+implementation:
+  M1:
+    status: closed
+    validation:
+      - command: python scripts/check_foundation_extensions.py
+        result: failed-before-implementation
+        evidence: Missing navigation split and V1.1 curriculum metadata produced EXT_NAV_SECTION, EXT_NAV_EXTENSION, and EXT_CURRICULUM_LAYER before M1 implementation.
+      - command: python scripts/check_foundation_extensions.py
+        result: passed
+        evidence: Foundation extension contract and navigation checks passed after M1 implementation.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: Existing V1 lesson completion validation remained green.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Existing lesson schema and curriculum validation remained green after adding the V1.1 curriculum layer.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Repository health and Markdown link validation remained green.
+      - command: python -m py_compile scripts/check_foundation_extensions.py scripts/validate_all.py scripts/check_v1_lessons.py scripts/validate_lessons.py scripts/validate_repo_health.py
+        result: passed
+        evidence: Touched and related validation scripts compile.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed with foundation-extension validation included.
+    review:
+      status: clean-with-notes
+      record: docs/changes/add-foundation-extension-lessons/reviews/code-review-m1-r1.md
+      findings: none
+  M2:
+    status: closed
+    validation:
+      - command: python scripts/check_foundation_extensions.py
+        result: passed
+        evidence: Lessons 011-013 satisfied V1.1 completion, required sections, expected generated examples, prompt references, overlay metadata, navigation, and scope-boundary checks.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Content-model files for lessons 011-013 and new technique metadata passed lesson schema validation.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: New generated example and overlay manifest entries passed metadata, license, review-status, path, and file-existence checks.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: New generated examples and annotated overlays passed educational alt-text and text-equivalent checks.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: New generated PNG assets and overlays are valid image files within repository size limits.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: Existing V1 Core Foundation lesson completion remained green.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Repository health and Markdown link validation remained green after linking completed lessons 011-013.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed after M2 content, assets, manifest, and navigation updates.
+    review:
+      status: clean-with-notes
+      record: docs/changes/add-foundation-extension-lessons/reviews/code-review-m2-r1.md
+      findings: none
+  M3:
+    status: closed
+    validation:
+      - command: python scripts/check_foundation_extensions.py
+        result: passed
+        evidence: Lessons 014-016 satisfied V1.1 completion, required sections, text-based concrete visual examples, device-behavior caveats, navigation, and scope-boundary checks.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Content-model files for lessons 014-016 and new technique metadata passed lesson schema validation.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Repository health and Markdown link validation remained green after linking completed lessons 014-016.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: Existing generated-asset manifest remained valid; M3 intentionally added no new generated assets.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: Existing alt-text and overlay text-equivalent checks remained valid; M3 intentionally added no new image assets.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: Existing generated PNG assets remained within repository size limits; M3 intentionally added no new image assets.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: Existing V1 Core Foundation lesson completion remained green.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed after M3 timing, motion, editing, caveat, metadata, and navigation updates.
+    review:
+      status: clean-with-notes
+      record: docs/changes/add-foundation-extension-lessons/reviews/code-review-m3-r1.md
+      findings: none
+  M4:
+    status: closed
+    validation:
+      - command: python scripts/check_foundation_extensions.py
+        result: passed
+        evidence: Lesson 017 satisfied V1.1 completion, required sections, expected generated examples, prompt references, overlay metadata, navigation, link integrity, and scope-boundary checks.
+      - command: python scripts/validate_lessons.py
+        result: passed
+        evidence: Content-model files for lesson 017 and new technique metadata passed lesson schema validation.
+      - command: python scripts/check_asset_manifest.py
+        result: passed
+        evidence: New generated example and annotated overlay manifest entries passed metadata, license, review-status, path, and file-existence checks.
+      - command: python scripts/check_alt_text.py
+        result: passed
+        evidence: New lesson 017 generated examples and annotated overlay passed educational alt-text and text-equivalent checks.
+      - command: python scripts/optimize_images.py --check
+        result: passed
+        evidence: New generated PNG assets and overlay are valid image files within repository size limits.
+      - command: python scripts/check_v1_lessons.py
+        result: passed
+        evidence: Existing V1 Core Foundation lesson completion remained green.
+      - command: python scripts/validate_repo_health.py
+        result: passed
+        evidence: Repository health and Markdown link validation remained green after linking lesson 017.
+      - command: python scripts/validate_all.py
+        result: passed
+        evidence: Aggregate validation passed after M4 content, assets, manifest, and navigation updates.
+    review:
+      status: clean-with-notes
+      record: docs/changes/add-foundation-extension-lessons/reviews/code-review-m4-r1.md
+      findings: none
+final_reviews:
+  code_review:
+    status: clean-with-notes
+    record: docs/changes/add-foundation-extension-lessons/reviews/code-review-final-r1.md
+    findings: none
+explain_change:
+  status: complete
+  record: docs/changes/add-foundation-extension-lessons/explain-change.md
+verify:
+  status: complete
+  record: docs/changes/add-foundation-extension-lessons/verify-report.md
+  readiness: branch-ready
+pr:
+  status: not-started

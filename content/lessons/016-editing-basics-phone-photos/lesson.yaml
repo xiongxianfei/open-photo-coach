@@ -1,0 +1,37 @@
+{
+  "id": "016-editing-basics-phone-photos",
+  "title": "Editing Basics for Phone Photos",
+  "level": "beginner",
+  "category": "editing-judgment",
+  "technique": "editing-basics-phone-photos",
+  "primary_teaching_decision": "Use simple edits to clarify the subject and mood without trying to rescue a weak photo.",
+  "learning_goal": "Practice `Clarify, Don't Rescue` editing with crop, straighten, exposure, highlights, shadows, contrast, white balance, saturation restraint, sharpening restraint, and subject clarification.",
+  "phone_action": "Edit one photo one step at a time, keeping only changes that make the subject clearer.",
+  "practice_drill": "Create an original, restrained edit, and intentionally over-edited version of one phone photo, then compare subject clarity.",
+  "self_check_rubric": [
+    "The crop removes distractions without cutting important context.",
+    "The subject is readable without extreme exposure changes.",
+    "Color looks believable for the scene.",
+    "Saturation, contrast, and sharpening support the subject instead of drawing attention to the edit."
+  ],
+  "common_mistakes": [
+    "Editing before deciding what the photo is about.",
+    "Cropping so tightly that the subject loses context.",
+    "Raising saturation until color becomes the subject by accident.",
+    "Using sharpening to compensate for missed focus or motion blur.",
+    "Turning the lesson into a preset recipe instead of a judgment process."
+  ],
+  "review_status": "needs-review",
+  "device_behavior_dependency": false,
+  "device_notes": [
+    {
+      "device_profile": "phone",
+      "execution": "Real phones and editing apps vary; teach judgment without depending on exact app processing, HDR, sharpening, color science, noise handling, or preset behavior."
+    }
+  ],
+  "translation": {
+    "source_locale": "en",
+    "translation_ready": true,
+    "published_translations": []
+  }
+}
